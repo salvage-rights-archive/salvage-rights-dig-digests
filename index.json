@@ -49,7 +49,7 @@
   {
    "id": "armory/new-1031",
    "title": "Commercial Aeronautic's System's Intergrated(CASI)",
-   "bytes": 374
+   "bytes": 9737
   },
   {
    "id": "armory/new-1032",
@@ -89,7 +89,7 @@
   {
    "id": "armory/new-1050",
    "title": "Clan Land Shrike",
-   "bytes": 1640
+   "bytes": 9812
   },
   {
    "id": "armory/new-1053",
@@ -154,7 +154,7 @@
   {
    "id": "armory/new-1100",
    "title": "Cuthbert Commonality Defence Force",
-   "bytes": 11167
+   "bytes": 20449
   },
   {
    "id": "armory/new-111",
@@ -259,7 +259,7 @@
   {
    "id": "armory/new-1299",
    "title": "ViMH Designs",
-   "bytes": 1936
+   "bytes": 424289
   },
   {
    "id": "armory/new-1322",
@@ -399,7 +399,7 @@
   {
    "id": "armory/new-1562",
    "title": "Custom Naval TRO",
-   "bytes": 2655
+   "bytes": 94756
   },
   {
    "id": "armory/new-1563",
@@ -599,7 +599,7 @@
   {
    "id": "armory/new-1810",
    "title": "Madhouse Creations",
-   "bytes": 174
+   "bytes": 2153
   },
   {
    "id": "armory/new-182",
@@ -644,7 +644,7 @@
   {
    "id": "armory/new-1929",
    "title": "Transgal Astronautics",
-   "bytes": 188
+   "bytes": 28120
   },
   {
    "id": "armory/new-1930",
@@ -654,7 +654,7 @@
   {
    "id": "armory/new-1939",
    "title": "Taurus Military Industries",
-   "bytes": 4657
+   "bytes": 19585
   },
   {
    "id": "armory/new-194",
@@ -929,7 +929,7 @@
   {
    "id": "armory/new-400",
    "title": "Celsius Engineering",
-   "bytes": 161814
+   "bytes": 175148
   },
   {
    "id": "armory/new-401",
@@ -999,7 +999,7 @@
   {
    "id": "armory/new-53",
    "title": "Improbable Designs",
-   "bytes": 8194
+   "bytes": 21526
   },
   {
    "id": "armory/new-530",
@@ -1219,7 +1219,7 @@
   {
    "id": "armory/new-761",
    "title": "New Terran Republic Military forces",
-   "bytes": 19030
+   "bytes": 522984
   },
   {
    "id": "armory/new-765",
@@ -5475,6 +5475,21 @@
    "id": "sheet/solaris7-file-zues817",
    "title": "Zeus SOW-mod",
    "bytes": 1326
+  },
+  {
+   "id": "sheet/solaris7-ship-1166",
+   "title": "Space Ball One",
+   "bytes": 961001
+  },
+  {
+   "id": "sheet/solaris7-ship-1168",
+   "title": "Scorpion TroopShip",
+   "bytes": 9513
+  },
+  {
+   "id": "sheet/solaris7-ship-74",
+   "title": "Taskmaster TM-A3",
+   "bytes": 2115
   },
   {
    "id": "sheet/solaris7-vehicle-1580",
