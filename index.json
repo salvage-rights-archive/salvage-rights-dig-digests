@@ -114,7 +114,7 @@
   {
    "id": "armory/new-1062",
    "title": "Clan Willow Moth",
-   "bytes": 1194
+   "bytes": 1956
   },
   {
    "id": "armory/new-1064",
@@ -259,7 +259,7 @@
   {
    "id": "armory/new-1299",
    "title": "ViMH Designs",
-   "bytes": 425454
+   "bytes": 427065
   },
   {
    "id": "armory/new-1322",
@@ -1239,7 +1239,7 @@
   {
    "id": "armory/new-771",
    "title": "Lonely Coyote Stables",
-   "bytes": 74321
+   "bytes": 75072
   },
   {
    "id": "armory/new-772",
@@ -5475,6 +5475,11 @@
    "id": "sheet/solaris7-file-zues817",
    "title": "Zeus SOW-mod",
    "bytes": 1326
+  },
+  {
+   "id": "sheet/solaris7-proto-71",
+   "title": "Campe",
+   "bytes": 975
   },
   {
    "id": "sheet/solaris7-ship-1166",
