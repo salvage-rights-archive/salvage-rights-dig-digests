@@ -19,7 +19,7 @@
   {
    "id": "armory/new-1007",
    "title": "Pathfinder War Works",
-   "bytes": 532
+   "bytes": 1757
   },
   {
    "id": "armory/new-1010",
@@ -54,7 +54,7 @@
   {
    "id": "armory/new-1032",
    "title": "Computerized Assault Defense Systems",
-   "bytes": 187
+   "bytes": 1279
   },
   {
    "id": "armory/new-1034",
@@ -89,7 +89,7 @@
   {
    "id": "armory/new-1050",
    "title": "Clan Land Shrike",
-   "bytes": 9812
+   "bytes": 11036
   },
   {
    "id": "armory/new-1053",
@@ -124,7 +124,7 @@
   {
    "id": "armory/new-1069",
    "title": "Explorer Corps Report: Clan Star Skimmer",
-   "bytes": 188
+   "bytes": 2221
   },
   {
    "id": "armory/new-1073",
@@ -194,7 +194,7 @@
   {
    "id": "armory/new-1148",
    "title": "Robertson Mechworks",
-   "bytes": 6005
+   "bytes": 7378
   },
   {
    "id": "armory/new-1149",
@@ -259,7 +259,7 @@
   {
    "id": "armory/new-1299",
    "title": "ViMH Designs",
-   "bytes": 424289
+   "bytes": 425454
   },
   {
    "id": "armory/new-1322",
@@ -424,7 +424,7 @@
   {
    "id": "armory/new-16",
    "title": "MadDragon Modifications",
-   "bytes": 6393
+   "bytes": 7440
   },
   {
    "id": "armory/new-1610",
@@ -659,7 +659,7 @@
   {
    "id": "armory/new-194",
    "title": "S.P.E.C.T.R.E. Armories",
-   "bytes": 11921
+   "bytes": 16890
   },
   {
    "id": "armory/new-1956",
@@ -869,7 +869,7 @@
   {
    "id": "armory/new-345",
    "title": "Executive Outcomes, Manufacturing Divsion.",
-   "bytes": 1443
+   "bytes": 2695
   },
   {
    "id": "armory/new-348",
@@ -1099,7 +1099,7 @@
   {
    "id": "armory/new-649",
    "title": "Rusty's Crustys",
-   "bytes": 734
+   "bytes": 2405
   },
   {
    "id": "armory/new-65",
@@ -1174,7 +1174,7 @@
   {
    "id": "armory/new-697",
    "title": "New Syrtis Armor Works",
-   "bytes": 2828
+   "bytes": 3810
   },
   {
    "id": "armory/new-699",
@@ -1219,7 +1219,7 @@
   {
    "id": "armory/new-761",
    "title": "New Terran Republic Military forces",
-   "bytes": 522984
+   "bytes": 528771
   },
   {
    "id": "armory/new-765",
@@ -1289,12 +1289,12 @@
   {
    "id": "armory/new-810",
    "title": "Technical Readout: Battle Armor",
-   "bytes": 2062
+   "bytes": 55157
   },
   {
    "id": "armory/new-818",
    "title": "Quantum-Tech Industries",
-   "bytes": 9023
+   "bytes": 13098
   },
   {
    "id": "armory/new-828",
@@ -1314,7 +1314,7 @@
   {
    "id": "armory/new-849",
    "title": "Phalanx Armories Inc.",
-   "bytes": 1496
+   "bytes": 2715
   },
   {
    "id": "armory/new-851",
@@ -1484,7 +1484,7 @@
   {
    "id": "armory/new-960",
    "title": "Prometheus Armory",
-   "bytes": 194
+   "bytes": 1316
   },
   {
    "id": "armory/new-963",
@@ -5490,6 +5490,76 @@
    "id": "sheet/solaris7-ship-74",
    "title": "Taskmaster TM-A3",
    "bytes": 2115
+  },
+  {
+   "id": "sheet/solaris7-suit-146",
+   "title": "Bloodrite",
+   "bytes": 921
+  },
+  {
+   "id": "sheet/solaris7-suit-162",
+   "title": "Assassin ASN-1",
+   "bytes": 2183
+  },
+  {
+   "id": "sheet/solaris7-suit-186",
+   "title": "Nighthawk MK-1",
+   "bytes": 1311
+  },
+  {
+   "id": "sheet/solaris7-suit-208",
+   "title": "Sentinel SNT-1",
+   "bytes": 1108
+  },
+  {
+   "id": "sheet/solaris7-suit-215",
+   "title": "Star Raven",
+   "bytes": 1759
+  },
+  {
+   "id": "sheet/solaris7-suit-221",
+   "title": "Heavy Industrial Exoskeleton",
+   "bytes": 1242
+  },
+  {
+   "id": "sheet/solaris7-suit-222",
+   "title": "Nighthawk Mk. XXI",
+   "bytes": 1207
+  },
+  {
+   "id": "sheet/solaris7-suit-223",
+   "title": "Nighthawk Mk. XXII",
+   "bytes": 1588
+  },
+  {
+   "id": "sheet/solaris7-suit-225",
+   "title": "Kobold",
+   "bytes": 1450
+  },
+  {
+   "id": "sheet/solaris7-suit-229",
+   "title": "Ice Streak v5.0",
+   "bytes": 1368
+  },
+  {
+   "id": "sheet/solaris7-suit-238",
+   "title": "Archangel ABA-01",
+   "bytes": 1518
+  },
+  {
+   "id": "sheet/solaris7-suit-246",
+   "title": "Ranger Battle Suit Light",
+   "bytes": 994
+  },
+  {
+   "id": "sheet/solaris7-suit-406",
+   "title": "Zippy z3",
+   "bytes": 1317
+  },
+  {
+   "id": "sheet/solaris7-suit-407",
+   "title": "Grine M2",
+   "bytes": 1240
   },
   {
    "id": "sheet/solaris7-vehicle-1580",
