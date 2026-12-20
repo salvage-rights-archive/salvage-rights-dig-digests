@@ -1,0 +1,5635 @@
+{
+ "format": 1,
+ "digests": [
+  {
+   "id": "armory/new-1",
+   "title": "Armored Knights",
+   "bytes": 1540
+  },
+  {
+   "id": "armory/new-1000",
+   "title": "影の鬼 Industries",
+   "bytes": 2881
+  },
+  {
+   "id": "armory/new-1003",
+   "title": "The Eagles Nest",
+   "bytes": 254
+  },
+  {
+   "id": "armory/new-1007",
+   "title": "Pathfinder War Works",
+   "bytes": 532
+  },
+  {
+   "id": "armory/new-1010",
+   "title": "Hooverton Assembly",
+   "bytes": 214
+  },
+  {
+   "id": "armory/new-1019",
+   "title": "Taurus Majoris Engineering",
+   "bytes": 176
+  },
+  {
+   "id": "armory/new-102",
+   "title": "Crater MechWorks Ltd.",
+   "bytes": 7965
+  },
+  {
+   "id": "armory/new-1029",
+   "title": "Kuroi Kaze Refits",
+   "bytes": 237
+  },
+  {
+   "id": "armory/new-1030",
+   "title": "Armored System's Technologies",
+   "bytes": 1863
+  },
+  {
+   "id": "armory/new-1031",
+   "title": "Commercial Aeronautic's System's Intergrated(CASI)",
+   "bytes": 374
+  },
+  {
+   "id": "armory/new-1032",
+   "title": "Computerized Assault Defense Systems",
+   "bytes": 187
+  },
+  {
+   "id": "armory/new-1034",
+   "title": "Alliance Aerospace",
+   "bytes": 246
+  },
+  {
+   "id": "armory/new-1035",
+   "title": "Portland Aerospace Research Technologies Inc.(PART Inc.)",
+   "bytes": 1194
+  },
+  {
+   "id": "armory/new-104",
+   "title": "Iron Wings Naval Assets",
+   "bytes": 2974
+  },
+  {
+   "id": "armory/new-1044",
+   "title": "Dire Boar's Den",
+   "bytes": 400
+  },
+  {
+   "id": "armory/new-1047",
+   "title": "Wild n Wacky",
+   "bytes": 1056
+  },
+  {
+   "id": "armory/new-105",
+   "title": "Swift Intruders",
+   "bytes": 181
+  },
+  {
+   "id": "armory/new-1050",
+   "title": "Clan Land Shrike",
+   "bytes": 1640
+  },
+  {
+   "id": "armory/new-1053",
+   "title": "Starforge Industries",
+   "bytes": 300
+  },
+  {
+   "id": "armory/new-1055",
+   "title": "Duntulm Outfitters.",
+   "bytes": 169
+  },
+  {
+   "id": "armory/new-1058",
+   "title": "Base alpha",
+   "bytes": 244
+  },
+  {
+   "id": "armory/new-1061",
+   "title": "Super Muffin Mechs LTD.",
+   "bytes": 174
+  },
+  {
+   "id": "armory/new-1062",
+   "title": "Clan Willow Moth",
+   "bytes": 1194
+  },
+  {
+   "id": "armory/new-1064",
+   "title": "Daconian Enterprises(Revised LV 1)",
+   "bytes": 228
+  },
+  {
+   "id": "armory/new-1069",
+   "title": "Explorer Corps Report: Clan Star Skimmer",
+   "bytes": 188
+  },
+  {
+   "id": "armory/new-1073",
+   "title": "fbn",
+   "bytes": 153
+  },
+  {
+   "id": "armory/new-1077",
+   "title": "Hilltop Enterprises",
+   "bytes": 320
+  },
+  {
+   "id": "armory/new-1084",
+   "title": "Orestes Battlemechs Incorporated",
+   "bytes": 257
+  },
+  {
+   "id": "armory/new-1087",
+   "title": "NOIDS R&D Facility",
+   "bytes": 11237
+  },
+  {
+   "id": "armory/new-1097",
+   "title": "Stormwind's High Tech redesigns",
+   "bytes": 635
+  },
+  {
+   "id": "armory/new-1100",
+   "title": "Cuthbert Commonality Defence Force",
+   "bytes": 9268
+  },
+  {
+   "id": "armory/new-111",
+   "title": "Hunters' Mech Yard",
+   "bytes": 2359
+  },
+  {
+   "id": "armory/new-112",
+   "title": "Bacchus Heavy Industries",
+   "bytes": 3994
+  },
+  {
+   "id": "armory/new-1131",
+   "title": "Relada Vehicle Works",
+   "bytes": 242
+  },
+  {
+   "id": "armory/new-1136",
+   "title": "Star League Phoenix Shipyards",
+   "bytes": 408
+  },
+  {
+   "id": "armory/new-1139",
+   "title": "Duct Tape Mechworks",
+   "bytes": 391
+  },
+  {
+   "id": "armory/new-1140",
+   "title": "RavenWorks",
+   "bytes": 1374
+  },
+  {
+   "id": "armory/new-1142",
+   "title": "Dropship Accessories Ltd.",
+   "bytes": 262
+  },
+  {
+   "id": "armory/new-1148",
+   "title": "Robertson Mechworks",
+   "bytes": 6005
+  },
+  {
+   "id": "armory/new-1149",
+   "title": "Assault Technologies Ltd.",
+   "bytes": 3168
+  },
+  {
+   "id": "armory/new-115",
+   "title": "Bandit industries",
+   "bytes": 1005
+  },
+  {
+   "id": "armory/new-1164",
+   "title": "Kriegspferd Stable",
+   "bytes": 502
+  },
+  {
+   "id": "armory/new-1181",
+   "title": "102nd RBR Ordnance Branch",
+   "bytes": 510
+  },
+  {
+   "id": "armory/new-1184",
+   "title": "D.R.C (Drunken Rabbit Customs)",
+   "bytes": 249
+  },
+  {
+   "id": "armory/new-119",
+   "title": "Periphery Arms and Forge Works",
+   "bytes": 1989
+  },
+  {
+   "id": "armory/new-12",
+   "title": "Robertson Mechworks",
+   "bytes": 1332
+  },
+  {
+   "id": "armory/new-1217",
+   "title": "Bouncer Historical Archive",
+   "bytes": 178
+  },
+  {
+   "id": "armory/new-1220",
+   "title": "Black Rose Industries (Death Rose Incorporated)",
+   "bytes": 961
+  },
+  {
+   "id": "armory/new-1222",
+   "title": "Brighton & Rittermann Aerospace Starship Systems(BRASS)",
+   "bytes": 540
+  },
+  {
+   "id": "armory/new-124",
+   "title": "Nebelheim Kriegsindstrie",
+   "bytes": 1180
+  },
+  {
+   "id": "armory/new-1274",
+   "title": "Valhalla Battlemech Inc.",
+   "bytes": 1382
+  },
+  {
+   "id": "armory/new-1299",
+   "title": "ViMH Designs",
+   "bytes": 988
+  },
+  {
+   "id": "armory/new-1322",
+   "title": "RavenWolf Engineering",
+   "bytes": 1222
+  },
+  {
+   "id": "armory/new-1362",
+   "title": "Black Skulls vairants",
+   "bytes": 491
+  },
+  {
+   "id": "armory/new-1377",
+   "title": "Battleworthy Arms",
+   "bytes": 427
+  },
+  {
+   "id": "armory/new-1388",
+   "title": "RavenWolf Archives",
+   "bytes": 961
+  },
+  {
+   "id": "armory/new-1394",
+   "title": "Black Rose Industries (Shadow Rose Incorporated)",
+   "bytes": 817
+  },
+  {
+   "id": "armory/new-1397",
+   "title": "Miscellanious UnJunk",
+   "bytes": 22530
+  },
+  {
+   "id": "armory/new-1414",
+   "title": "PyroTechNix Skunk Works",
+   "bytes": 7777
+  },
+  {
+   "id": "armory/new-1418",
+   "title": "American Arms Incorparated",
+   "bytes": 25662
+  },
+  {
+   "id": "armory/new-1438",
+   "title": "DarkSword Industries",
+   "bytes": 262
+  },
+  {
+   "id": "armory/new-1449",
+   "title": "Ace's Armaments",
+   "bytes": 409
+  },
+  {
+   "id": "armory/new-1465",
+   "title": "MutatoMeka Design, Interstellar",
+   "bytes": 185
+  },
+  {
+   "id": "armory/new-1484",
+   "title": "SLDF Desgin and Drafting Board",
+   "bytes": 1511
+  },
+  {
+   "id": "armory/new-1488",
+   "title": "Wosmek Engering CO.",
+   "bytes": 195
+  },
+  {
+   "id": "armory/new-15",
+   "title": "Apharmd Industries",
+   "bytes": 22217
+  },
+  {
+   "id": "armory/new-1507",
+   "title": "Falcon's Nest",
+   "bytes": 193
+  },
+  {
+   "id": "armory/new-1509",
+   "title": "Blue Lizard Stables",
+   "bytes": 248
+  },
+  {
+   "id": "armory/new-1510",
+   "title": "Sirius Heavy Industries",
+   "bytes": 283
+  },
+  {
+   "id": "armory/new-1513",
+   "title": "Ravenna Polytechnic Industries",
+   "bytes": 305
+  },
+  {
+   "id": "armory/new-1518",
+   "title": "Nock Heavy Engineering Inc.",
+   "bytes": 1982
+  },
+  {
+   "id": "armory/new-1521",
+   "title": "Freedom Arms LTD.",
+   "bytes": 1049
+  },
+  {
+   "id": "armory/new-1531",
+   "title": "Ill Will Incorporated",
+   "bytes": 5126
+  },
+  {
+   "id": "armory/new-1533",
+   "title": "Garrett-Ericson",
+   "bytes": 32106
+  },
+  {
+   "id": "armory/new-1546",
+   "title": "the Nighstalker line of mechs",
+   "bytes": 363
+  },
+  {
+   "id": "armory/new-1550",
+   "title": "odd's an' ends",
+   "bytes": 1659
+  },
+  {
+   "id": "armory/new-1551",
+   "title": "Lightning squad",
+   "bytes": 356
+  },
+  {
+   "id": "armory/new-1557",
+   "title": "Vanaheim Industries",
+   "bytes": 12226
+  },
+  {
+   "id": "armory/new-1561",
+   "title": "Sweeper Group",
+   "bytes": 629
+  },
+  {
+   "id": "armory/new-1562",
+   "title": "Custom Naval TRO",
+   "bytes": 2655
+  },
+  {
+   "id": "armory/new-1563",
+   "title": "Future Tech",
+   "bytes": 162
+  },
+  {
+   "id": "armory/new-1582",
+   "title": "Taurus Developmental Industries",
+   "bytes": 427
+  },
+  {
+   "id": "armory/new-1591",
+   "title": "Ground Zero Salvage and Technology",
+   "bytes": 7436
+  },
+  {
+   "id": "armory/new-1593",
+   "title": "Deacon Technology",
+   "bytes": 484
+  },
+  {
+   "id": "armory/new-16",
+   "title": "MadDragon Modifications",
+   "bytes": 3259
+  },
+  {
+   "id": "armory/new-1610",
+   "title": "Draconis mech works",
+   "bytes": 99724
+  },
+  {
+   "id": "armory/new-1618",
+   "title": "Nock Heavy Engineering Inc: The Skunk Works",
+   "bytes": 1784
+  },
+  {
+   "id": "armory/new-1642",
+   "title": "Mayhem Weapons Works LLC",
+   "bytes": 289
+  },
+  {
+   "id": "armory/new-1643",
+   "title": "Morningstar Technologies",
+   "bytes": 617
+  },
+  {
+   "id": "armory/new-1644",
+   "title": "StarCorp Advanced Battlemech Division",
+   "bytes": 22740
+  },
+  {
+   "id": "armory/new-1661",
+   "title": "Waltech Assembly",
+   "bytes": 194
+  },
+  {
+   "id": "armory/new-1676",
+   "title": "Kit's Nuts and Bolts Armory",
+   "bytes": 2603
+  },
+  {
+   "id": "armory/new-1677",
+   "title": "PoD's N&B II armory",
+   "bytes": 2619
+  },
+  {
+   "id": "armory/new-1678",
+   "title": "Battle Technology Enterprises",
+   "bytes": 289
+  },
+  {
+   "id": "armory/new-1683",
+   "title": "Dragons of Fury",
+   "bytes": 170
+  },
+  {
+   "id": "armory/new-1684",
+   "title": "Westwind Battlewerks",
+   "bytes": 172
+  },
+  {
+   "id": "armory/new-169",
+   "title": "Undead Legion Armaments Corporation",
+   "bytes": 514
+  },
+  {
+   "id": "armory/new-1693",
+   "title": "Shade's Mercenary Unit",
+   "bytes": 238
+  },
+  {
+   "id": "armory/new-17",
+   "title": "Katana Advanced Research",
+   "bytes": 680
+  },
+  {
+   "id": "armory/new-1702",
+   "title": "Macross Manufacturing",
+   "bytes": 1551
+  },
+  {
+   "id": "armory/new-1704",
+   "title": "Crimson Battlemech Heralds",
+   "bytes": 3645
+  },
+  {
+   "id": "armory/new-1707",
+   "title": "Ravenheart's Rangers",
+   "bytes": 171
+  },
+  {
+   "id": "armory/new-1740",
+   "title": "OVERLORD UNION Stables",
+   "bytes": 266
+  },
+  {
+   "id": "armory/new-1744",
+   "title": "Skilpadde Armory Inc.",
+   "bytes": 8247
+  },
+  {
+   "id": "armory/new-1746",
+   "title": "Alpha Strike Unlimited Inc.",
+   "bytes": 317
+  },
+  {
+   "id": "armory/new-1747",
+   "title": "Einnod Defense Industries Ltd.",
+   "bytes": 1444
+  },
+  {
+   "id": "armory/new-1750",
+   "title": "Tactical Equipment And Munitions",
+   "bytes": 83663
+  },
+  {
+   "id": "armory/new-1753",
+   "title": "Fahrertuer's Mech Works",
+   "bytes": 1280
+  },
+  {
+   "id": "armory/new-1774",
+   "title": "Industrial Republic Armory",
+   "bytes": 12415
+  },
+  {
+   "id": "armory/new-1776",
+   "title": "G.E. BEYOND",
+   "bytes": 156
+  },
+  {
+   "id": "armory/new-1782",
+   "title": "Legion of Falconers",
+   "bytes": 483
+  },
+  {
+   "id": "armory/new-1788",
+   "title": "Northwind Armour Solutions",
+   "bytes": 30156
+  },
+  {
+   "id": "armory/new-1789",
+   "title": "Chamberlain Industries",
+   "bytes": 172
+  },
+  {
+   "id": "armory/new-179",
+   "title": "Emonkaki Kamikaze",
+   "bytes": 198
+  },
+  {
+   "id": "armory/new-1795",
+   "title": "Spartan 'Mech Systems Inc.",
+   "bytes": 176
+  },
+  {
+   "id": "armory/new-1798",
+   "title": "Strelkovy Armour Works",
+   "bytes": 17354
+  },
+  {
+   "id": "armory/new-1803",
+   "title": "Duck Works",
+   "bytes": 457
+  },
+  {
+   "id": "armory/new-1806",
+   "title": "The Age of War Museum",
+   "bytes": 1238
+  },
+  {
+   "id": "armory/new-1809",
+   "title": "Cosby Battlemech Research Firm",
+   "bytes": 2538
+  },
+  {
+   "id": "armory/new-1810",
+   "title": "Madhouse Creations",
+   "bytes": 174
+  },
+  {
+   "id": "armory/new-182",
+   "title": "Shadowswords Rangers Design Divison",
+   "bytes": 229
+  },
+  {
+   "id": "armory/new-1823",
+   "title": "snake custom chop shop",
+   "bytes": 2025
+  },
+  {
+   "id": "armory/new-183",
+   "title": "Deviant Mechworks",
+   "bytes": 566
+  },
+  {
+   "id": "armory/new-184",
+   "title": "New Caledonia Drift (Cal)",
+   "bytes": 382
+  },
+  {
+   "id": "armory/new-1849",
+   "title": "DeltaForces Special C3 Company Armory",
+   "bytes": 395
+  },
+  {
+   "id": "armory/new-1912",
+   "title": "Combined Armaments Manufacturing Inc.",
+   "bytes": 5288
+  },
+  {
+   "id": "armory/new-1920",
+   "title": "Chair of Military History",
+   "bytes": 2971
+  },
+  {
+   "id": "armory/new-1928",
+   "title": "The Subsidiaries of Chaos",
+   "bytes": 1399
+  },
+  {
+   "id": "armory/new-1929",
+   "title": "Transgal Astronautics",
+   "bytes": 188
+  },
+  {
+   "id": "armory/new-1930",
+   "title": "Lochridge-Clark Industries",
+   "bytes": 1357
+  },
+  {
+   "id": "armory/new-1939",
+   "title": "Taurus Military Industries",
+   "bytes": 3666
+  },
+  {
+   "id": "armory/new-194",
+   "title": "S.P.E.C.T.R.E. Armories",
+   "bytes": 11921
+  },
+  {
+   "id": "armory/new-1956",
+   "title": "Clan Piranha Rat",
+   "bytes": 493
+  },
+  {
+   "id": "armory/new-2007",
+   "title": "TRO: Infamous (Pirate 'Mechs)",
+   "bytes": 10579
+  },
+  {
+   "id": "armory/new-2034",
+   "title": "Rim Collection Heavy Industries",
+   "bytes": 1264
+  },
+  {
+   "id": "armory/new-206",
+   "title": "AJ's Odds and Ends",
+   "bytes": 1524
+  },
+  {
+   "id": "armory/new-2102",
+   "title": "Trellisane National Guard",
+   "bytes": 7200
+  },
+  {
+   "id": "armory/new-2110",
+   "title": "American mercenary development",
+   "bytes": 6745
+  },
+  {
+   "id": "armory/new-2147",
+   "title": "DarkStar Industries, LTD",
+   "bytes": 182
+  },
+  {
+   "id": "armory/new-22",
+   "title": "Mike's Mechworks",
+   "bytes": 579
+  },
+  {
+   "id": "armory/new-221",
+   "title": "Ace Company of Military Engineering",
+   "bytes": 202
+  },
+  {
+   "id": "armory/new-222",
+   "title": "Shadowhispers Junkyards",
+   "bytes": 7761
+  },
+  {
+   "id": "armory/new-2326",
+   "title": "Combined Armaments Manufacturing Inc.",
+   "bytes": 2993
+  },
+  {
+   "id": "armory/new-2358",
+   "title": "Developement Archive",
+   "bytes": 16365
+  },
+  {
+   "id": "armory/new-2359",
+   "title": "Jrn Rekkr Vigavinna",
+   "bytes": 1336
+  },
+  {
+   "id": "armory/new-2363",
+   "title": "Cameron Enterprises",
+   "bytes": 1453
+  },
+  {
+   "id": "armory/new-2368",
+   "title": "Those Damned Scallywags!!!",
+   "bytes": 954
+  },
+  {
+   "id": "armory/new-2369",
+   "title": "Fisher-Price Mechworks",
+   "bytes": 7048
+  },
+  {
+   "id": "armory/new-2370",
+   "title": "Wallace Metalworks",
+   "bytes": 1122
+  },
+  {
+   "id": "armory/new-2371",
+   "title": "Custom Assault Battlemechs",
+   "bytes": 1489
+  },
+  {
+   "id": "armory/new-2376",
+   "title": "Custom Medium Battlemechs",
+   "bytes": 1502
+  },
+  {
+   "id": "armory/new-2377",
+   "title": "Custom Heavy Battlemechs",
+   "bytes": 2847
+  },
+  {
+   "id": "armory/new-240",
+   "title": "Spanna Corp.",
+   "bytes": 154
+  },
+  {
+   "id": "armory/new-2406",
+   "title": "Republic Armory Systems",
+   "bytes": 695
+  },
+  {
+   "id": "armory/new-2408",
+   "title": "Arbiter of Simplicity Armory / Mainline",
+   "bytes": 4898
+  },
+  {
+   "id": "armory/new-242",
+   "title": "Revenge Masters Base",
+   "bytes": 326
+  },
+  {
+   "id": "armory/new-259",
+   "title": "Clan in the Sphere Armory",
+   "bytes": 198
+  },
+  {
+   "id": "armory/new-26",
+   "title": "Orochi Teppo - Juazeiro",
+   "bytes": 1377
+  },
+  {
+   "id": "armory/new-260",
+   "title": "hawk",
+   "bytes": 265
+  },
+  {
+   "id": "armory/new-263",
+   "title": "MacLeod U. Millitary Technology Dept.",
+   "bytes": 973
+  },
+  {
+   "id": "armory/new-2647",
+   "title": "Kokanee Consolidated Mechworks",
+   "bytes": 2648
+  },
+  {
+   "id": "armory/new-268",
+   "title": "Falco",
+   "bytes": 144
+  },
+  {
+   "id": "armory/new-27",
+   "title": "Orochi Teppo - Marshdale",
+   "bytes": 20182
+  },
+  {
+   "id": "armory/new-2709",
+   "title": "Dreamworks Inc.",
+   "bytes": 3384
+  },
+  {
+   "id": "armory/new-2710",
+   "title": "Ronco",
+   "bytes": 3822
+  },
+  {
+   "id": "armory/new-2726",
+   "title": "Tartarus Station",
+   "bytes": 1276
+  },
+  {
+   "id": "armory/new-273",
+   "title": "Outer Sphere Industries",
+   "bytes": 2242
+  },
+  {
+   "id": "armory/new-28",
+   "title": "Sons of the Dragon R&D",
+   "bytes": 4452
+  },
+  {
+   "id": "armory/new-283",
+   "title": "SureShot Inc.",
+   "bytes": 241
+  },
+  {
+   "id": "armory/new-3",
+   "title": "Caterpillar Heavy Industries",
+   "bytes": 1059
+  },
+  {
+   "id": "armory/new-32",
+   "title": "Urbanmech Paradise",
+   "bytes": 788
+  },
+  {
+   "id": "armory/new-340",
+   "title": "Omega Tech",
+   "bytes": 322
+  },
+  {
+   "id": "armory/new-344",
+   "title": "Kronos Battle Systems- Monsterous Mech Garage [KBS-MMG]",
+   "bytes": 1130
+  },
+  {
+   "id": "armory/new-345",
+   "title": "Executive Outcomes, Manufacturing Divsion.",
+   "bytes": 1443
+  },
+  {
+   "id": "armory/new-348",
+   "title": "Lars Corp",
+   "bytes": 4050
+  },
+  {
+   "id": "armory/new-351",
+   "title": "Oz Manufacturing",
+   "bytes": 165
+  },
+  {
+   "id": "armory/new-355",
+   "title": "Factory Of the InnerSphere(FOIS)",
+   "bytes": 1551
+  },
+  {
+   "id": "armory/new-364",
+   "title": "Lionsgate Battlemechs Ltd. of Arcturus",
+   "bytes": 560
+  },
+  {
+   "id": "armory/new-368",
+   "title": "Rico Heavy Industries",
+   "bytes": 355
+  },
+  {
+   "id": "armory/new-37",
+   "title": "Hawker Defence Technologies Inc",
+   "bytes": 498
+  },
+  {
+   "id": "armory/new-371",
+   "title": "MercWorks",
+   "bytes": 450
+  },
+  {
+   "id": "armory/new-374",
+   "title": "Prophetwerks Inc.",
+   "bytes": 287
+  },
+  {
+   "id": "armory/new-379",
+   "title": "Vehicles of Vision",
+   "bytes": 254
+  },
+  {
+   "id": "armory/new-385",
+   "title": "Bander Mech Works - St. Ives",
+   "bytes": 295
+  },
+  {
+   "id": "armory/new-391",
+   "title": "Inverness' Allied Industries Product Line",
+   "bytes": 819
+  },
+  {
+   "id": "armory/new-400",
+   "title": "Celsius Engineering",
+   "bytes": 90329
+  },
+  {
+   "id": "armory/new-401",
+   "title": "Awesome Mechs",
+   "bytes": 557
+  },
+  {
+   "id": "armory/new-409",
+   "title": "Warlocks Collection",
+   "bytes": 7549
+  },
+  {
+   "id": "armory/new-42",
+   "title": "Kronos Battle Systems [KBS]",
+   "bytes": 1538
+  },
+  {
+   "id": "armory/new-447",
+   "title": "Heavy Horse Mech Works",
+   "bytes": 424
+  },
+  {
+   "id": "armory/new-47",
+   "title": "Clan Coyote Military Engineering",
+   "bytes": 562
+  },
+  {
+   "id": "armory/new-486",
+   "title": "Warhawk's Happy Fun Place & Grill",
+   "bytes": 2270
+  },
+  {
+   "id": "armory/new-492",
+   "title": "Red Skye Armament Inc.",
+   "bytes": 1793
+  },
+  {
+   "id": "armory/new-495",
+   "title": "Sunset Pleasure Craft",
+   "bytes": 966
+  },
+  {
+   "id": "armory/new-496",
+   "title": "Various Designs by Verian",
+   "bytes": 175
+  },
+  {
+   "id": "armory/new-505",
+   "title": "PyroTechNix",
+   "bytes": 4253
+  },
+  {
+   "id": "armory/new-519",
+   "title": "DisturbedOne1328",
+   "bytes": 240
+  },
+  {
+   "id": "armory/new-524",
+   "title": "Tactical Applications, Inc.",
+   "bytes": 415
+  },
+  {
+   "id": "armory/new-529",
+   "title": "Coventry AFFC Depot",
+   "bytes": 10725
+  },
+  {
+   "id": "armory/new-53",
+   "title": "Improbable Designs",
+   "bytes": 8194
+  },
+  {
+   "id": "armory/new-530",
+   "title": "Dynamic Orbit Horde Armor Works",
+   "bytes": 267
+  },
+  {
+   "id": "armory/new-532",
+   "title": "All about Griffins",
+   "bytes": 15512
+  },
+  {
+   "id": "armory/new-535",
+   "title": "Laughing Skulls Armory",
+   "bytes": 1303
+  },
+  {
+   "id": "armory/new-539",
+   "title": "Demolition Lab",
+   "bytes": 394
+  },
+  {
+   "id": "armory/new-543",
+   "title": "Trollmiir Technology Incorporated",
+   "bytes": 413
+  },
+  {
+   "id": "armory/new-545",
+   "title": "Hannover Mekwerken",
+   "bytes": 15914
+  },
+  {
+   "id": "armory/new-569",
+   "title": "Kensuki's Krazy Works",
+   "bytes": 184
+  },
+  {
+   "id": "armory/new-570",
+   "title": "The Scrapyard",
+   "bytes": 371
+  },
+  {
+   "id": "armory/new-571",
+   "title": "Rogue's Repository",
+   "bytes": 2161
+  },
+  {
+   "id": "armory/new-58",
+   "title": "Clan New Technology Forum",
+   "bytes": 6555
+  },
+  {
+   "id": "armory/new-586",
+   "title": "Challenger Technologies",
+   "bytes": 264
+  },
+  {
+   "id": "armory/new-59",
+   "title": "Things And Stuff",
+   "bytes": 159
+  },
+  {
+   "id": "armory/new-593",
+   "title": "Lars Corp. X",
+   "bytes": 238
+  },
+  {
+   "id": "armory/new-619",
+   "title": "Aozora Technical Records",
+   "bytes": 285
+  },
+  {
+   "id": "armory/new-625",
+   "title": "Darkfire Industries",
+   "bytes": 280
+  },
+  {
+   "id": "armory/new-63",
+   "title": "Last Post Armory",
+   "bytes": 396
+  },
+  {
+   "id": "armory/new-635",
+   "title": "Russell Military Technologies",
+   "bytes": 511
+  },
+  {
+   "id": "armory/new-639",
+   "title": "The Kashmir Eye",
+   "bytes": 167
+  },
+  {
+   "id": "armory/new-640",
+   "title": "Dragon Industries",
+   "bytes": 206
+  },
+  {
+   "id": "armory/new-649",
+   "title": "Rusty's Crustys",
+   "bytes": 734
+  },
+  {
+   "id": "armory/new-65",
+   "title": "ESM, Inc.",
+   "bytes": 162
+  },
+  {
+   "id": "armory/new-66",
+   "title": "ReiCom Eve Technologies",
+   "bytes": 164
+  },
+  {
+   "id": "armory/new-665",
+   "title": "Outpost Works",
+   "bytes": 205
+  },
+  {
+   "id": "armory/new-666",
+   "title": "Mechs Unlimited",
+   "bytes": 316
+  },
+  {
+   "id": "armory/new-667",
+   "title": "Leviathan Defence Industries",
+   "bytes": 553
+  },
+  {
+   "id": "armory/new-675",
+   "title": "Amirault's Avengers",
+   "bytes": 551
+  },
+  {
+   "id": "armory/new-683",
+   "title": "Phoenix Technologies",
+   "bytes": 181
+  },
+  {
+   "id": "armory/new-684",
+   "title": "Takana Oni Inc.",
+   "bytes": 161
+  },
+  {
+   "id": "armory/new-685",
+   "title": "Knightmare Battle Technology Incorporated",
+   "bytes": 1455
+  },
+  {
+   "id": "armory/new-686",
+   "title": "Skeletor Industries",
+   "bytes": 408
+  },
+  {
+   "id": "armory/new-687",
+   "title": "Skunk Works",
+   "bytes": 167
+  },
+  {
+   "id": "armory/new-692",
+   "title": "Garrison Warrior Technologies",
+   "bytes": 229
+  },
+  {
+   "id": "armory/new-693",
+   "title": "Victory 7",
+   "bytes": 288
+  },
+  {
+   "id": "armory/new-694",
+   "title": "Raven Biomeric Robotics Corp.",
+   "bytes": 412
+  },
+  {
+   "id": "armory/new-697",
+   "title": "New Syrtis Armor Works",
+   "bytes": 2828
+  },
+  {
+   "id": "armory/new-699",
+   "title": "Royal Customs",
+   "bytes": 516
+  },
+  {
+   "id": "armory/new-70",
+   "title": "Axe Armories",
+   "bytes": 364
+  },
+  {
+   "id": "armory/new-703",
+   "title": "Endless Dreams Inc.",
+   "bytes": 568
+  },
+  {
+   "id": "armory/new-704",
+   "title": "Big j's hanger",
+   "bytes": 325
+  },
+  {
+   "id": "armory/new-706",
+   "title": "506th wolf dragoon reg.",
+   "bytes": 283
+  },
+  {
+   "id": "armory/new-710",
+   "title": "Devonshire Heavy Aerospace Incorporated of Marlette",
+   "bytes": 2151
+  },
+  {
+   "id": "armory/new-711",
+   "title": "Dionysus Light Industries (DLI)",
+   "bytes": 8752
+  },
+  {
+   "id": "armory/new-759",
+   "title": "Navajo Industries",
+   "bytes": 170
+  },
+  {
+   "id": "armory/new-761",
+   "title": "New Terran Republic Military forces",
+   "bytes": 5758
+  },
+  {
+   "id": "armory/new-765",
+   "title": "Canopian Retrofitted Designs",
+   "bytes": 1416
+  },
+  {
+   "id": "armory/new-766",
+   "title": "Diemaco",
+   "bytes": 194
+  },
+  {
+   "id": "armory/new-77",
+   "title": "Armington Munitions",
+   "bytes": 6428
+  },
+  {
+   "id": "armory/new-771",
+   "title": "Lonely Coyote Stables",
+   "bytes": 73029
+  },
+  {
+   "id": "armory/new-772",
+   "title": "Bane Battletechnology (dba Nth Mechs)",
+   "bytes": 324
+  },
+  {
+   "id": "armory/new-776",
+   "title": "Doc's Emporium",
+   "bytes": 376
+  },
+  {
+   "id": "armory/new-78",
+   "title": "Vinson Industries",
+   "bytes": 642
+  },
+  {
+   "id": "armory/new-781",
+   "title": "Repair yard of the Blood Dragons",
+   "bytes": 334
+  },
+  {
+   "id": "armory/new-787",
+   "title": "Black Hawk Mechworks",
+   "bytes": 10829
+  },
+  {
+   "id": "armory/new-788",
+   "title": "Malach's Lair",
+   "bytes": 184
+  },
+  {
+   "id": "armory/new-792",
+   "title": "Macleod University Military Tech, Taurus Campus",
+   "bytes": 375
+  },
+  {
+   "id": "armory/new-797",
+   "title": "StarLine Industries",
+   "bytes": 293
+  },
+  {
+   "id": "armory/new-800",
+   "title": "CAT/Komatsu Heavy Industries",
+   "bytes": 487
+  },
+  {
+   "id": "armory/new-810",
+   "title": "Technical Readout: Battle Armor",
+   "bytes": 2062
+  },
+  {
+   "id": "armory/new-818",
+   "title": "Quantum-Tech Industries",
+   "bytes": 9023
+  },
+  {
+   "id": "armory/new-828",
+   "title": "Armory of the Southern Cross",
+   "bytes": 222
+  },
+  {
+   "id": "armory/new-84",
+   "title": "Keystone Industrial Technologies",
+   "bytes": 389
+  },
+  {
+   "id": "armory/new-848",
+   "title": "Anderson Corporation Solaris VII Facility",
+   "bytes": 198
+  },
+  {
+   "id": "armory/new-849",
+   "title": "Phalanx Armories Inc.",
+   "bytes": 1496
+  },
+  {
+   "id": "armory/new-851",
+   "title": "McKenna-Lightspeed Naval Design & Review Group",
+   "bytes": 520
+  },
+  {
+   "id": "armory/new-853",
+   "title": "COLDSTEEL SERVICES",
+   "bytes": 2906
+  },
+  {
+   "id": "armory/new-855",
+   "title": "Dragon Scale Armory",
+   "bytes": 191
+  },
+  {
+   "id": "armory/new-860",
+   "title": "War Toy / 4 Horsemen Combine",
+   "bytes": 302
+  },
+  {
+   "id": "armory/new-862",
+   "title": "Russell Military Technologies, R&D Division",
+   "bytes": 231
+  },
+  {
+   "id": "armory/new-866",
+   "title": "Banzai Custom Battlemechs",
+   "bytes": 717
+  },
+  {
+   "id": "armory/new-872",
+   "title": "Terran Heavy Industries",
+   "bytes": 239
+  },
+  {
+   "id": "armory/new-873",
+   "title": "Monolith Yards",
+   "bytes": 2288
+  },
+  {
+   "id": "armory/new-874",
+   "title": "Natural Selection Shipyards",
+   "bytes": 441
+  },
+  {
+   "id": "armory/new-875",
+   "title": "Spectre Mechworks",
+   "bytes": 1384
+  },
+  {
+   "id": "armory/new-876",
+   "title": "New Colony Consortium",
+   "bytes": 395
+  },
+  {
+   "id": "armory/new-877",
+   "title": "Acetech Productions",
+   "bytes": 167
+  },
+  {
+   "id": "armory/new-878",
+   "title": "Atlantis Productions",
+   "bytes": 212
+  },
+  {
+   "id": "armory/new-886",
+   "title": "Gurevich Aerospace Industries",
+   "bytes": 178
+  },
+  {
+   "id": "armory/new-897",
+   "title": "Firefox Ltd",
+   "bytes": 639
+  },
+  {
+   "id": "armory/new-898",
+   "title": "AHML-K9 Design Innovations",
+   "bytes": 9760
+  },
+  {
+   "id": "armory/new-903",
+   "title": "Marshall Devempment",
+   "bytes": 221
+  },
+  {
+   "id": "armory/new-904",
+   "title": "FreakyTek Incorporated",
+   "bytes": 373
+  },
+  {
+   "id": "armory/new-905",
+   "title": "Tech Center",
+   "bytes": 287
+  },
+  {
+   "id": "armory/new-906",
+   "title": "Saber Industries Ltd.",
+   "bytes": 207
+  },
+  {
+   "id": "armory/new-909",
+   "title": "ROM Archive 04191974-08162004",
+   "bytes": 331
+  },
+  {
+   "id": "armory/new-912",
+   "title": "J.B. Mech Works",
+   "bytes": 183
+  },
+  {
+   "id": "armory/new-913",
+   "title": "Backwater Battle Equipment",
+   "bytes": 344
+  },
+  {
+   "id": "armory/new-917",
+   "title": "Specialized Armoured Works",
+   "bytes": 818
+  },
+  {
+   "id": "armory/new-921",
+   "title": "Micheliche Arms Manufacturing",
+   "bytes": 403
+  },
+  {
+   "id": "armory/new-931",
+   "title": "A. E. V.",
+   "bytes": 315
+  },
+  {
+   "id": "armory/new-936",
+   "title": "Cross Industries",
+   "bytes": 160
+  },
+  {
+   "id": "armory/new-938",
+   "title": "Triad Legion Engineering Division",
+   "bytes": 186
+  },
+  {
+   "id": "armory/new-942",
+   "title": "MythBusters Depot",
+   "bytes": 1017
+  },
+  {
+   "id": "armory/new-948",
+   "title": "Stormwind Heavy Industries.",
+   "bytes": 5197
+  },
+  {
+   "id": "armory/new-951",
+   "title": "SDI Thunder Horses' Testing Stables",
+   "bytes": 297
+  },
+  {
+   "id": "armory/new-956",
+   "title": "Kizan Mechworks",
+   "bytes": 232
+  },
+  {
+   "id": "armory/new-958",
+   "title": "Mech Origins Database",
+   "bytes": 41221
+  },
+  {
+   "id": "armory/new-960",
+   "title": "Prometheus Armory",
+   "bytes": 194
+  },
+  {
+   "id": "armory/new-963",
+   "title": "Invisable Horseman",
+   "bytes": 162
+  },
+  {
+   "id": "armory/new-970",
+   "title": "Mechwerx, Ltd.",
+   "bytes": 497
+  },
+  {
+   "id": "armory/new-973",
+   "title": "Warhammer Battle-Works Armoury A-II",
+   "bytes": 246
+  },
+  {
+   "id": "armory/new-974",
+   "title": "MotionWorks Industrial Corporation",
+   "bytes": 277
+  },
+  {
+   "id": "armory/new-975",
+   "title": "Crown Heavy Industries",
+   "bytes": 383
+  },
+  {
+   "id": "armory/new-976",
+   "title": "Blood Wolves' Armory",
+   "bytes": 176
+  },
+  {
+   "id": "armory/new-977",
+   "title": "Battlecraze Warfare Industries",
+   "bytes": 225
+  },
+  {
+   "id": "armory/new-978",
+   "title": "Daconian Enterprises",
+   "bytes": 527
+  },
+  {
+   "id": "armory/new-981",
+   "title": "Abakar Unlimited",
+   "bytes": 7390
+  },
+  {
+   "id": "armory/new-982",
+   "title": "Reids Incorporated",
+   "bytes": 291
+  },
+  {
+   "id": "armory/new-983",
+   "title": "Taurian Arms Conglomerate",
+   "bytes": 293
+  },
+  {
+   "id": "armory/new-984",
+   "title": "Steel Research and Arms Fabrication Enterprises(STRAFE)",
+   "bytes": 635
+  },
+  {
+   "id": "armory/new-987",
+   "title": "Osalian Technologies",
+   "bytes": 172
+  },
+  {
+   "id": "armory/new-989",
+   "title": "Kensai Designs",
+   "bytes": 159
+  },
+  {
+   "id": "armory/new-990",
+   "title": "Malthus Mechworks",
+   "bytes": 346
+  },
+  {
+   "id": "armory/new-993",
+   "title": "wraith tech",
+   "bytes": 159
+  },
+  {
+   "id": "armory/new-994",
+   "title": "Blitz Battle Armory",
+   "bytes": 1759
+  },
+  {
+   "id": "armory/old-1004",
+   "title": "Knight's of Fire",
+   "bytes": 2322
+  },
+  {
+   "id": "armory/old-1006",
+   "title": "Larrian Industries",
+   "bytes": 4919
+  },
+  {
+   "id": "armory/old-1007",
+   "title": "Harris Battleworks Technologies inc.",
+   "bytes": 239
+  },
+  {
+   "id": "armory/old-1020",
+   "title": "Blizzard Ind.",
+   "bytes": 3639
+  },
+  {
+   "id": "armory/old-1043",
+   "title": "Boeing Aerospace Technolgies",
+   "bytes": 182
+  },
+  {
+   "id": "armory/old-1049",
+   "title": "Crane Battlemechs",
+   "bytes": 298
+  },
+  {
+   "id": "armory/old-1051",
+   "title": "Roughneck Customize/Repair Clinic",
+   "bytes": 349
+  },
+  {
+   "id": "armory/old-1054",
+   "title": "Colliers Mech Mods",
+   "bytes": 189
+  },
+  {
+   "id": "armory/old-1055",
+   "title": "TOC",
+   "bytes": 1382
+  },
+  {
+   "id": "armory/old-1061",
+   "title": "Canadian Metal of Death Manufacturers",
+   "bytes": 422
+  },
+  {
+   "id": "armory/old-1063",
+   "title": "Hell Blazer Mech-Works Inc.",
+   "bytes": 343
+  },
+  {
+   "id": "armory/old-1069",
+   "title": "Chaos Dragons/Chaos Works",
+   "bytes": 259
+  },
+  {
+   "id": "armory/old-1071",
+   "title": "Outer Sphere Industries",
+   "bytes": 2050
+  },
+  {
+   "id": "armory/old-1078",
+   "title": "TBInc. Technologies",
+   "bytes": 1715
+  },
+  {
+   "id": "armory/old-1079",
+   "title": "The Charon Brigade Design Division",
+   "bytes": 250
+  },
+  {
+   "id": "armory/old-1086",
+   "title": "Alpha Star Mechworks",
+   "bytes": 4144
+  },
+  {
+   "id": "armory/old-1090",
+   "title": "SaxxTech Mfg. UnLtd.",
+   "bytes": 244
+  },
+  {
+   "id": "armory/old-1092",
+   "title": "Armor Craft inc.",
+   "bytes": 242
+  },
+  {
+   "id": "armory/old-1093",
+   "title": "Anorien industries",
+   "bytes": 1748
+  },
+  {
+   "id": "armory/old-1100",
+   "title": "Ghost Bear Research & Developement Center",
+   "bytes": 256
+  },
+  {
+   "id": "armory/old-1102",
+   "title": "Alpha Vega Industries",
+   "bytes": 161
+  },
+  {
+   "id": "armory/old-1104",
+   "title": "Shimatsu Enterprises",
+   "bytes": 247
+  },
+  {
+   "id": "armory/old-1105",
+   "title": "Fireball Heavy Industries",
+   "bytes": 2606
+  },
+  {
+   "id": "armory/old-1106",
+   "title": "Shinohara Heavy Industies",
+   "bytes": 249
+  },
+  {
+   "id": "armory/old-1108",
+   "title": "Blood Reaver Mech Design Corps",
+   "bytes": 1634
+  },
+  {
+   "id": "armory/old-1112",
+   "title": "Osinski Armory",
+   "bytes": 238
+  },
+  {
+   "id": "armory/old-1116",
+   "title": "Wolverine Armor Works",
+   "bytes": 813
+  },
+  {
+   "id": "armory/old-1119",
+   "title": "Wakizashi Mechworks",
+   "bytes": 264
+  },
+  {
+   "id": "armory/old-1120",
+   "title": "Ground Zone, Ltd.",
+   "bytes": 22958
+  },
+  {
+   "id": "armory/old-1121",
+   "title": "Marian Arms, Inc",
+   "bytes": 225
+  },
+  {
+   "id": "armory/old-1123",
+   "title": "Clan Wolf Metal Works",
+   "bytes": 340
+  },
+  {
+   "id": "armory/old-1129",
+   "title": "Morgan and Murdock Ltd",
+   "bytes": 191
+  },
+  {
+   "id": "armory/old-1130",
+   "title": "MeKWerKs II Corporation",
+   "bytes": 510
+  },
+  {
+   "id": "armory/old-1133",
+   "title": "Pheonix Armamemts Limited.",
+   "bytes": 5330
+  },
+  {
+   "id": "armory/old-1134",
+   "title": "New Syrtis Armor Works",
+   "bytes": 646
+  },
+  {
+   "id": "armory/old-1137",
+   "title": "The Dark Sand Box Co",
+   "bytes": 386
+  },
+  {
+   "id": "armory/old-1144",
+   "title": "Brandon Mechworks, Ltd.",
+   "bytes": 553
+  },
+  {
+   "id": "armory/old-1147",
+   "title": "AlphaTech Weapons Division",
+   "bytes": 299
+  },
+  {
+   "id": "armory/old-1148",
+   "title": "Swift Intruders Incorperated",
+   "bytes": 1523
+  },
+  {
+   "id": "armory/old-1156",
+   "title": "Sunyata Industries",
+   "bytes": 344
+  },
+  {
+   "id": "armory/old-1157",
+   "title": "Celsius Engineering Inc.",
+   "bytes": 1424
+  },
+  {
+   "id": "armory/old-117",
+   "title": "Galatic Cove BattleMechs Plus Unlimited",
+   "bytes": 299
+  },
+  {
+   "id": "armory/old-1177",
+   "title": "MechLite Industries",
+   "bytes": 332
+  },
+  {
+   "id": "armory/old-1180",
+   "title": "Quintus Memorial Mech Works",
+   "bytes": 235
+  },
+  {
+   "id": "armory/old-119",
+   "title": "Antipathy Inc.",
+   "bytes": 217
+  },
+  {
+   "id": "armory/old-1191",
+   "title": "Genius Enterprises",
+   "bytes": 373
+  },
+  {
+   "id": "armory/old-1196",
+   "title": "Bright Horse Ind.",
+   "bytes": 8707
+  },
+  {
+   "id": "armory/old-1197",
+   "title": "BlackStorm Mechworks",
+   "bytes": 5317
+  },
+  {
+   "id": "armory/old-1199",
+   "title": "Nightstalker Arms",
+   "bytes": 233
+  },
+  {
+   "id": "armory/old-1202",
+   "title": "ACME Aerospace Industries",
+   "bytes": 2875
+  },
+  {
+   "id": "armory/old-1204",
+   "title": "Apollo Industries",
+   "bytes": 202
+  },
+  {
+   "id": "armory/old-1209",
+   "title": "Firetech Industries",
+   "bytes": 420
+  },
+  {
+   "id": "armory/old-1215",
+   "title": "Electronic Countermeasures, Inc.",
+   "bytes": 665
+  },
+  {
+   "id": "armory/old-1217",
+   "title": "Red Sky",
+   "bytes": 212
+  },
+  {
+   "id": "armory/old-1224",
+   "title": "MercWorks",
+   "bytes": 1337
+  },
+  {
+   "id": "armory/old-1225",
+   "title": "Helfire Industries",
+   "bytes": 244
+  },
+  {
+   "id": "armory/old-1230",
+   "title": "TOC Refits",
+   "bytes": 359
+  },
+  {
+   "id": "armory/old-1233",
+   "title": "The Haven Cartel",
+   "bytes": 520
+  },
+  {
+   "id": "armory/old-1236",
+   "title": "Atlantis Mech Works",
+   "bytes": 431
+  },
+  {
+   "id": "armory/old-1238",
+   "title": "Free Worlds Defense Industries",
+   "bytes": 2788
+  },
+  {
+   "id": "armory/old-124",
+   "title": "Armored Knights, Inc.",
+   "bytes": 216
+  },
+  {
+   "id": "armory/old-1241",
+   "title": "Cyclops Assemblies Unlimited",
+   "bytes": 550
+  },
+  {
+   "id": "armory/old-1245",
+   "title": "Wolfhawk Technology INC",
+   "bytes": 243
+  },
+  {
+   "id": "armory/old-1246",
+   "title": "Yellow Moon Ind.",
+   "bytes": 819
+  },
+  {
+   "id": "armory/old-125",
+   "title": "Shogunate Technologies",
+   "bytes": 245
+  },
+  {
+   "id": "armory/old-1271",
+   "title": "Lennex Production Studios",
+   "bytes": 1456
+  },
+  {
+   "id": "armory/old-1280",
+   "title": "Clan Wolf in Exile, Design Group Phi",
+   "bytes": 442
+  },
+  {
+   "id": "armory/old-1282",
+   "title": "1st JagerMech Depot",
+   "bytes": 1670
+  },
+  {
+   "id": "armory/old-1289",
+   "title": "Red Sector A Research Facility",
+   "bytes": 1538
+  },
+  {
+   "id": "armory/old-1306",
+   "title": "MACROSS  & Rifts",
+   "bytes": 343
+  },
+  {
+   "id": "armory/old-1317",
+   "title": "Rolling Thunder Armaments",
+   "bytes": 758
+  },
+  {
+   "id": "armory/old-1319",
+   "title": "Wolf-in-exile tech",
+   "bytes": 251
+  },
+  {
+   "id": "armory/old-1325",
+   "title": "Starwind and Hawking",
+   "bytes": 333
+  },
+  {
+   "id": "armory/old-1335",
+   "title": "Improbable designs",
+   "bytes": 2844
+  },
+  {
+   "id": "armory/old-1338",
+   "title": "Little Dragon Tech",
+   "bytes": 372
+  },
+  {
+   "id": "armory/old-1340",
+   "title": "Sumerian Federation",
+   "bytes": 249
+  },
+  {
+   "id": "armory/old-1350",
+   "title": "Clan New Technology Forum",
+   "bytes": 1692
+  },
+  {
+   "id": "armory/old-1369",
+   "title": "Bucket of Blood Industries",
+   "bytes": 1791
+  },
+  {
+   "id": "armory/old-1384",
+   "title": "Luthien Combatworks",
+   "bytes": 1660
+  },
+  {
+   "id": "armory/old-1385",
+   "title": "CITI Technology",
+   "bytes": 386
+  },
+  {
+   "id": "armory/old-1399",
+   "title": "Appocalipse Productions",
+   "bytes": 479
+  },
+  {
+   "id": "armory/old-14",
+   "title": "On-Line Technologies",
+   "bytes": 571
+  },
+  {
+   "id": "armory/old-1406",
+   "title": "Majesty Metals & Manufacturing (The new 3M)",
+   "bytes": 1484
+  },
+  {
+   "id": "armory/old-1407",
+   "title": "StormRider Coventry Incorporated",
+   "bytes": 234
+  },
+  {
+   "id": "armory/old-1412",
+   "title": "Sword Works",
+   "bytes": 197
+  },
+  {
+   "id": "armory/old-1414",
+   "title": "Black Talon Werks/Research &dev.",
+   "bytes": 391
+  },
+  {
+   "id": "armory/old-1421",
+   "title": "ACME-Vertol Division",
+   "bytes": 856
+  },
+  {
+   "id": "armory/old-1422",
+   "title": "Evans Corp",
+   "bytes": 207
+  },
+  {
+   "id": "armory/old-1423",
+   "title": "Ceres Polytechnic Institute",
+   "bytes": 612
+  },
+  {
+   "id": "armory/old-1424",
+   "title": "Assassin Industries",
+   "bytes": 273
+  },
+  {
+   "id": "armory/old-1425",
+   "title": "Zoar Unlimited Industrial",
+   "bytes": 1570
+  },
+  {
+   "id": "armory/old-1429",
+   "title": "Ghost Bear Scientist & Technician Castes",
+   "bytes": 5966
+  },
+  {
+   "id": "armory/old-1434",
+   "title": "Orochi Teppo",
+   "bytes": 249
+  },
+  {
+   "id": "armory/old-1435",
+   "title": "Norfolk Naval Designs",
+   "bytes": 897
+  },
+  {
+   "id": "armory/old-1436",
+   "title": "Keller Experimental",
+   "bytes": 289
+  },
+  {
+   "id": "armory/old-1443",
+   "title": "NeoTech Industries",
+   "bytes": 167
+  },
+  {
+   "id": "armory/old-1446",
+   "title": "unknown",
+   "bytes": 174
+  },
+  {
+   "id": "armory/old-1448",
+   "title": "Irian Battlemechs Unlimited",
+   "bytes": 431
+  },
+  {
+   "id": "armory/old-1455",
+   "title": "Clan Grizzly Manufacturing",
+   "bytes": 491
+  },
+  {
+   "id": "armory/old-1457",
+   "title": "Wraith Systems Incorporated",
+   "bytes": 247
+  },
+  {
+   "id": "armory/old-1462",
+   "title": "Raging Grizzly Productions",
+   "bytes": 257
+  },
+  {
+   "id": "armory/old-1465",
+   "title": "Akira Industries",
+   "bytes": 5291
+  },
+  {
+   "id": "armory/old-1468",
+   "title": "WarTech Systems",
+   "bytes": 299
+  },
+  {
+   "id": "armory/old-1470",
+   "title": "Masamune Inc.",
+   "bytes": 352
+  },
+  {
+   "id": "armory/old-1472",
+   "title": "ExperiMENTAL Designs and Tech",
+   "bytes": 403
+  },
+  {
+   "id": "armory/old-1474",
+   "title": "Zodiac Designs, Ltd.",
+   "bytes": 210
+  },
+  {
+   "id": "armory/old-1475",
+   "title": "Prometheus Inc.",
+   "bytes": 206
+  },
+  {
+   "id": "armory/old-1476",
+   "title": "T.W. Enterprise (TWE)",
+   "bytes": 1285
+  },
+  {
+   "id": "armory/old-1478",
+   "title": "Star Moon Ent.",
+   "bytes": 183
+  },
+  {
+   "id": "armory/old-1479",
+   "title": "Ghost Rider Armarment Inc.",
+   "bytes": 234
+  },
+  {
+   "id": "armory/old-1481",
+   "title": "New Roman Legion Armory",
+   "bytes": 234
+  },
+  {
+   "id": "armory/old-1485",
+   "title": "Silent Death Legion & Co.",
+   "bytes": 783
+  },
+  {
+   "id": "armory/old-1488",
+   "title": "Renhaw Shipworks",
+   "bytes": 193
+  },
+  {
+   "id": "armory/old-1489",
+   "title": "Animal Vehicles Co.",
+   "bytes": 372
+  },
+  {
+   "id": "armory/old-1491",
+   "title": "the NEW Apocalypse Inc.",
+   "bytes": 518
+  },
+  {
+   "id": "armory/old-1492",
+   "title": "Ghost Bear  Armory",
+   "bytes": 202
+  },
+  {
+   "id": "armory/old-1495",
+   "title": "Black Owl Works",
+   "bytes": 425
+  },
+  {
+   "id": "armory/old-1498",
+   "title": "Ares Space",
+   "bytes": 158
+  },
+  {
+   "id": "armory/old-1499",
+   "title": "Things and Stuff",
+   "bytes": 320
+  },
+  {
+   "id": "armory/old-15",
+   "title": "Golden Horde Military Research and Development",
+   "bytes": 499
+  },
+  {
+   "id": "armory/old-1502",
+   "title": "The Ghost's Ire",
+   "bytes": 206
+  },
+  {
+   "id": "armory/old-1503",
+   "title": "Corps Manufacturing Arm",
+   "bytes": 828
+  },
+  {
+   "id": "armory/old-1506",
+   "title": "Rivan Technolagies",
+   "bytes": 284
+  },
+  {
+   "id": "armory/old-1508",
+   "title": "Black Hawk Mechworks",
+   "bytes": 849
+  },
+  {
+   "id": "armory/old-1514",
+   "title": "Federated Suns Mech Surplus",
+   "bytes": 488
+  },
+  {
+   "id": "armory/old-1519",
+   "title": "Thrax Industries",
+   "bytes": 539
+  },
+  {
+   "id": "armory/old-1521",
+   "title": "Mech Tech",
+   "bytes": 169
+  },
+  {
+   "id": "armory/old-1523",
+   "title": "Knight Industries",
+   "bytes": 1136
+  },
+  {
+   "id": "armory/old-1526",
+   "title": "Arakis unlimited",
+   "bytes": 194
+  },
+  {
+   "id": "armory/old-1529",
+   "title": "Apharmd Industries",
+   "bytes": 5638
+  },
+  {
+   "id": "armory/old-1531",
+   "title": "Antiequilibrium",
+   "bytes": 159
+  },
+  {
+   "id": "armory/old-1536",
+   "title": "New Age Designs Ltd.",
+   "bytes": 444
+  },
+  {
+   "id": "armory/old-1539",
+   "title": "Newhart Industries",
+   "bytes": 275
+  },
+  {
+   "id": "armory/old-1542",
+   "title": "Periphery Defence Manufacturers",
+   "bytes": 334
+  },
+  {
+   "id": "armory/old-1543",
+   "title": "Redwood Weapons Industries",
+   "bytes": 290
+  },
+  {
+   "id": "armory/old-1546",
+   "title": "HTI- HiTech Inc.",
+   "bytes": 540
+  },
+  {
+   "id": "armory/old-1550",
+   "title": "Red Fangz Inc.",
+   "bytes": 221
+  },
+  {
+   "id": "armory/old-1551",
+   "title": "Urbanmech Paradise",
+   "bytes": 490
+  },
+  {
+   "id": "armory/old-1553",
+   "title": "Point Barrow Mech Works",
+   "bytes": 728
+  },
+  {
+   "id": "armory/old-1554",
+   "title": "Asgard Armor",
+   "bytes": 1704
+  },
+  {
+   "id": "armory/old-1557",
+   "title": "Armored Core Industries",
+   "bytes": 588
+  },
+  {
+   "id": "armory/old-1558",
+   "title": "BTech inc.",
+   "bytes": 217
+  },
+  {
+   "id": "armory/old-1559",
+   "title": "wolf inc",
+   "bytes": 168
+  },
+  {
+   "id": "armory/old-1560",
+   "title": "Annihilation industry",
+   "bytes": 343
+  },
+  {
+   "id": "armory/old-1564",
+   "title": "Raven Industries",
+   "bytes": 159
+  },
+  {
+   "id": "armory/old-1565",
+   "title": "Klinshai Experimental",
+   "bytes": 236
+  },
+  {
+   "id": "armory/old-1566",
+   "title": "Catttech Armories",
+   "bytes": 290
+  },
+  {
+   "id": "armory/old-1567",
+   "title": "Fallen Angel Industries",
+   "bytes": 276
+  },
+  {
+   "id": "armory/old-1569",
+   "title": "Overtech Industries",
+   "bytes": 195
+  },
+  {
+   "id": "armory/old-1572",
+   "title": "Personal Computer Sys.",
+   "bytes": 186
+  },
+  {
+   "id": "armory/old-1573",
+   "title": "Advanced Battle Technologies",
+   "bytes": 465
+  },
+  {
+   "id": "armory/old-1576",
+   "title": "AEROSPACE WORKS LTM.",
+   "bytes": 181
+  },
+  {
+   "id": "armory/old-1578",
+   "title": "Clan Wolf Military Design",
+   "bytes": 248
+  },
+  {
+   "id": "armory/old-1579",
+   "title": "Bob inc.",
+   "bytes": 163
+  },
+  {
+   "id": "armory/old-1581",
+   "title": "Wolf-in-Exile Ltd.",
+   "bytes": 191
+  },
+  {
+   "id": "armory/old-1583",
+   "title": "Bluestream Mechworks",
+   "bytes": 183
+  },
+  {
+   "id": "armory/old-1585",
+   "title": "BLACKMECH CO.",
+   "bytes": 260
+  },
+  {
+   "id": "armory/old-1586",
+   "title": "Stalking Wolf Industries",
+   "bytes": 315
+  },
+  {
+   "id": "armory/old-1588",
+   "title": "Knights Guild Armory",
+   "bytes": 160
+  },
+  {
+   "id": "armory/old-1590",
+   "title": "First Bear Galatic Industries",
+   "bytes": 209
+  },
+  {
+   "id": "armory/old-1591",
+   "title": "Advanced Wolf Omni Design Bureau",
+   "bytes": 2191
+  },
+  {
+   "id": "armory/old-1592",
+   "title": "Edwin's Eradicators",
+   "bytes": 360
+  },
+  {
+   "id": "armory/old-1594",
+   "title": "Clan Tech \"R\" Us",
+   "bytes": 240
+  },
+  {
+   "id": "armory/old-1599",
+   "title": "Old Terra Defense Works",
+   "bytes": 366
+  },
+  {
+   "id": "armory/old-1600",
+   "title": "Phoenix Frunaces",
+   "bytes": 156
+  },
+  {
+   "id": "armory/old-1601",
+   "title": "Clan Snow Raven Black Naval Star R&D",
+   "bytes": 200
+  },
+  {
+   "id": "armory/old-1603",
+   "title": "Ergar Security",
+   "bytes": 320
+  },
+  {
+   "id": "armory/old-1604",
+   "title": "TechnoMech Inc.",
+   "bytes": 356
+  },
+  {
+   "id": "armory/old-1608",
+   "title": "Allison Morgan Mechworks",
+   "bytes": 638
+  },
+  {
+   "id": "armory/old-1612",
+   "title": "Irving Designs Inc.",
+   "bytes": 192
+  },
+  {
+   "id": "armory/old-1613",
+   "title": "Pastor & Moby Mech Industries",
+   "bytes": 321
+  },
+  {
+   "id": "armory/old-1614",
+   "title": "Roaming Revenge, Inc.",
+   "bytes": 189
+  },
+  {
+   "id": "armory/old-1645",
+   "title": "GyrFalcon Armaments",
+   "bytes": 187
+  },
+  {
+   "id": "armory/old-1646",
+   "title": "Serenity Corps Refits Inc.",
+   "bytes": 171
+  },
+  {
+   "id": "armory/old-1647",
+   "title": "Black Wolf Industries",
+   "bytes": 224
+  },
+  {
+   "id": "armory/old-1648",
+   "title": "General Weaponry",
+   "bytes": 459
+  },
+  {
+   "id": "armory/old-1649",
+   "title": "Mobile Fire 'Mech Makers",
+   "bytes": 258
+  },
+  {
+   "id": "armory/old-1650",
+   "title": "Aucara Military Manufacturers",
+   "bytes": 1362
+  },
+  {
+   "id": "armory/old-1651",
+   "title": "Gunma Systems Integration",
+   "bytes": 193
+  },
+  {
+   "id": "armory/old-1654",
+   "title": "Star League Defense Industries",
+   "bytes": 176
+  },
+  {
+   "id": "armory/old-1656",
+   "title": "Sky Mechs Incorperated",
+   "bytes": 160
+  },
+  {
+   "id": "armory/old-1658",
+   "title": "The New Illumanatis association's R&D",
+   "bytes": 193
+  },
+  {
+   "id": "armory/old-166",
+   "title": "Blazing Chain Inc.",
+   "bytes": 2268
+  },
+  {
+   "id": "armory/old-1660",
+   "title": "Fly By Night Industries",
+   "bytes": 209
+  },
+  {
+   "id": "armory/old-1662",
+   "title": "Rising Sun Shipyards",
+   "bytes": 623
+  },
+  {
+   "id": "armory/old-1664",
+   "title": "Sienar Dark Blue",
+   "bytes": 296
+  },
+  {
+   "id": "armory/old-1667",
+   "title": "Hell Diver Outfitters",
+   "bytes": 159
+  },
+  {
+   "id": "armory/old-1670",
+   "title": "VariTech Incorporated",
+   "bytes": 221
+  },
+  {
+   "id": "armory/old-1671",
+   "title": "Alshain Mech Works",
+   "bytes": 223
+  },
+  {
+   "id": "armory/old-17",
+   "title": "Foggy London Times-Battletechnology Division Ltd.",
+   "bytes": 275
+  },
+  {
+   "id": "armory/old-183",
+   "title": "Barrett Engineering & Armaments Research,Inc.",
+   "bytes": 832
+  },
+  {
+   "id": "armory/old-194",
+   "title": "Light-bringer Battlemechs",
+   "bytes": 232
+  },
+  {
+   "id": "armory/old-207",
+   "title": "VicStar",
+   "bytes": 344
+  },
+  {
+   "id": "armory/old-218",
+   "title": "Bat's Battlemechs",
+   "bytes": 213
+  },
+  {
+   "id": "armory/old-230",
+   "title": "Iron Dragon Technologies Corporation",
+   "bytes": 257
+  },
+  {
+   "id": "armory/old-236",
+   "title": "Larshan Armaments",
+   "bytes": 236
+  },
+  {
+   "id": "armory/old-273",
+   "title": "Bane Battletechnology",
+   "bytes": 2261
+  },
+  {
+   "id": "armory/old-275",
+   "title": "Triad Spectrum Technologies",
+   "bytes": 338
+  },
+  {
+   "id": "armory/old-28",
+   "title": "Hilton 'Mechs, Incorporated",
+   "bytes": 680
+  },
+  {
+   "id": "armory/old-286",
+   "title": "Tycho Defensive Systems",
+   "bytes": 269
+  },
+  {
+   "id": "armory/old-29",
+   "title": "LeoTech",
+   "bytes": 381
+  },
+  {
+   "id": "armory/old-291",
+   "title": "GyrFalcon Inc.",
+   "bytes": 683
+  },
+  {
+   "id": "armory/old-299",
+   "title": "Crater Mechworks",
+   "bytes": 385
+  },
+  {
+   "id": "armory/old-300",
+   "title": "Widowmaker's Factory",
+   "bytes": 364
+  },
+  {
+   "id": "armory/old-31",
+   "title": "CAT Arms",
+   "bytes": 587
+  },
+  {
+   "id": "armory/old-318",
+   "title": "Random Tanx Inc.",
+   "bytes": 1348
+  },
+  {
+   "id": "armory/old-32",
+   "title": "Lupine Industries",
+   "bytes": 1136
+  },
+  {
+   "id": "armory/old-33",
+   "title": "Budget Knight Industries",
+   "bytes": 232
+  },
+  {
+   "id": "armory/old-333",
+   "title": "Blue Devil's Workshop",
+   "bytes": 354
+  },
+  {
+   "id": "armory/old-339",
+   "title": "Clan Wolf 'Mech Works",
+   "bytes": 346
+  },
+  {
+   "id": "armory/old-349",
+   "title": "Enduring Spirits R&D",
+   "bytes": 710
+  },
+  {
+   "id": "armory/old-367",
+   "title": "NightStar Irregulars/Swords of Exile Custom Mechs",
+   "bytes": 979
+  },
+  {
+   "id": "armory/old-382",
+   "title": "Rogues of Kerensky Armory",
+   "bytes": 385
+  },
+  {
+   "id": "armory/old-385",
+   "title": "MISFIT",
+   "bytes": 1729
+  },
+  {
+   "id": "armory/old-392",
+   "title": "McAlister BattleMechs and Refits, Inc.",
+   "bytes": 237
+  },
+  {
+   "id": "armory/old-397",
+   "title": "Swabs Marauders Merc Construction Corps",
+   "bytes": 573
+  },
+  {
+   "id": "armory/old-405",
+   "title": "Star League Nova Cats-BattleMech Division",
+   "bytes": 293
+  },
+  {
+   "id": "armory/old-410",
+   "title": "Paladin Armaments",
+   "bytes": 854
+  },
+  {
+   "id": "armory/old-417",
+   "title": "Black Thorns Inc.",
+   "bytes": 248
+  },
+  {
+   "id": "armory/old-427",
+   "title": "SteelTech Industries",
+   "bytes": 237
+  },
+  {
+   "id": "armory/old-431",
+   "title": "Black Knights 'Mech Works Inc.",
+   "bytes": 566
+  },
+  {
+   "id": "armory/old-436",
+   "title": "AAA Battlefield Technologies, Unlimited",
+   "bytes": 898
+  },
+  {
+   "id": "armory/old-438",
+   "title": "Avalon Knights Mech Facility",
+   "bytes": 371
+  },
+  {
+   "id": "armory/old-44",
+   "title": "Smoke Cobra -- ComTek Factory Inc.",
+   "bytes": 430
+  },
+  {
+   "id": "armory/old-444",
+   "title": "Kireaji Research Institute",
+   "bytes": 292
+  },
+  {
+   "id": "armory/old-447",
+   "title": "Keystone Industrial Technologies",
+   "bytes": 857
+  },
+  {
+   "id": "armory/old-452",
+   "title": "Rivcon R&D",
+   "bytes": 930
+  },
+  {
+   "id": "armory/old-454",
+   "title": "UltraTech Industries",
+   "bytes": 294
+  },
+  {
+   "id": "armory/old-474",
+   "title": "Chancern's Cuthroats Inc.",
+   "bytes": 531
+  },
+  {
+   "id": "armory/old-48",
+   "title": "Knightmechs 3050-3058:  The New Breed",
+   "bytes": 1508
+  },
+  {
+   "id": "armory/old-488",
+   "title": "Irish Republican Armorers",
+   "bytes": 411
+  },
+  {
+   "id": "armory/old-492",
+   "title": "Hephaestus's Forge",
+   "bytes": 393
+  },
+  {
+   "id": "armory/old-493",
+   "title": "Viper Specialty Enterprises (VSE)",
+   "bytes": 248
+  },
+  {
+   "id": "armory/old-495",
+   "title": "IRA - St. Petersburg Division",
+   "bytes": 570
+  },
+  {
+   "id": "armory/old-513",
+   "title": "Ed's Garage",
+   "bytes": 622
+  },
+  {
+   "id": "armory/old-526",
+   "title": "Iron Warrior Design Facility",
+   "bytes": 371
+  },
+  {
+   "id": "armory/old-528",
+   "title": "Freedom Fireworks",
+   "bytes": 300
+  },
+  {
+   "id": "armory/old-533",
+   "title": "Firestorm Weapons",
+   "bytes": 483
+  },
+  {
+   "id": "armory/old-550",
+   "title": "Combat Technologies LOTRS",
+   "bytes": 367
+  },
+  {
+   "id": "armory/old-56",
+   "title": "Blazing Sons Inc.",
+   "bytes": 453
+  },
+  {
+   "id": "armory/old-569",
+   "title": "Federated Sunburst",
+   "bytes": 1515
+  },
+  {
+   "id": "armory/old-577",
+   "title": "packrat ind.",
+   "bytes": 885
+  },
+  {
+   "id": "armory/old-588",
+   "title": "Vision Of disorder",
+   "bytes": 455
+  },
+  {
+   "id": "armory/old-590",
+   "title": "Mistwraith 'Mechworks",
+   "bytes": 809
+  },
+  {
+   "id": "armory/old-591",
+   "title": "Lindquist Weaponworks Limited",
+   "bytes": 254
+  },
+  {
+   "id": "armory/old-592",
+   "title": "Core Battlemechs (CBM)",
+   "bytes": 322
+  },
+  {
+   "id": "armory/old-593",
+   "title": "WolfPack Technologies",
+   "bytes": 329
+  },
+  {
+   "id": "armory/old-602",
+   "title": "Arc-royal metal works",
+   "bytes": 247
+  },
+  {
+   "id": "armory/old-611",
+   "title": "Jakal Technologies",
+   "bytes": 294
+  },
+  {
+   "id": "armory/old-613",
+   "title": "Metal Master's",
+   "bytes": 532
+  },
+  {
+   "id": "armory/old-614",
+   "title": "WolfTech Conglomerate (3065)",
+   "bytes": 1645
+  },
+  {
+   "id": "armory/old-616",
+   "title": "Marauders Unlimited",
+   "bytes": 835
+  },
+  {
+   "id": "armory/old-621",
+   "title": "Clan Ghost Bear 'Project Fathom' Designs",
+   "bytes": 288
+  },
+  {
+   "id": "armory/old-622",
+   "title": "Undertaker",
+   "bytes": 837
+  },
+  {
+   "id": "armory/old-627",
+   "title": "Trinity Systems, Ltd.",
+   "bytes": 224
+  },
+  {
+   "id": "armory/old-629",
+   "title": "Hegemony Guard BattleMechs",
+   "bytes": 526
+  },
+  {
+   "id": "armory/old-632",
+   "title": "H.A.R.D. Corps",
+   "bytes": 532
+  },
+  {
+   "id": "armory/old-637",
+   "title": "Inner Sphere/Clan/Periphery Mechs Limited",
+   "bytes": 302
+  },
+  {
+   "id": "armory/old-650",
+   "title": "Red Wolf Mechworks",
+   "bytes": 361
+  },
+  {
+   "id": "armory/old-653",
+   "title": "Atlas IIC's Armory",
+   "bytes": 212
+  },
+  {
+   "id": "armory/old-659",
+   "title": "Blacklabel Ind.",
+   "bytes": 1099
+  },
+  {
+   "id": "armory/old-665",
+   "title": "Wolvine Heavy Industries",
+   "bytes": 668
+  },
+  {
+   "id": "armory/old-669",
+   "title": "The \"People-Removers\" Corporation",
+   "bytes": 314
+  },
+  {
+   "id": "armory/old-683",
+   "title": "Snakeskin Technology",
+   "bytes": 279
+  },
+  {
+   "id": "armory/old-684",
+   "title": "New Ferris Industries",
+   "bytes": 218
+  },
+  {
+   "id": "armory/old-688",
+   "title": "Chansey Matt's Marauders",
+   "bytes": 309
+  },
+  {
+   "id": "armory/old-703",
+   "title": "Night Hawk Industries",
+   "bytes": 1608
+  },
+  {
+   "id": "armory/old-704",
+   "title": "Hell's Savants",
+   "bytes": 495
+  },
+  {
+   "id": "armory/old-745",
+   "title": "Orcan BattleMechs",
+   "bytes": 360
+  },
+  {
+   "id": "armory/old-750",
+   "title": "Sopko Battlemech Designs (SBD)",
+   "bytes": 1141
+  },
+  {
+   "id": "armory/old-756",
+   "title": "Valhalla Industries",
+   "bytes": 248
+  },
+  {
+   "id": "armory/old-760",
+   "title": "Proton BattleMech Industries",
+   "bytes": 354
+  },
+  {
+   "id": "armory/old-763",
+   "title": "Commanders mech design co",
+   "bytes": 243
+  },
+  {
+   "id": "armory/old-769",
+   "title": "Hessian Weapon Systems/Mercenaries, Inc.",
+   "bytes": 604
+  },
+  {
+   "id": "armory/old-772",
+   "title": "Utopian Electronics and Space Industry",
+   "bytes": 280
+  },
+  {
+   "id": "armory/old-776",
+   "title": "KyleCom Industries",
+   "bytes": 204
+  },
+  {
+   "id": "armory/old-778",
+   "title": "BUSHIDO",
+   "bytes": 484
+  },
+  {
+   "id": "armory/old-783",
+   "title": "Excaliber Weapons & Armor Works",
+   "bytes": 358
+  },
+  {
+   "id": "armory/old-785",
+   "title": "Rhadamanthus Industries",
+   "bytes": 331
+  },
+  {
+   "id": "armory/old-79",
+   "title": "Gray Talons Fog Inc.",
+   "bytes": 380
+  },
+  {
+   "id": "armory/old-795",
+   "title": "Marine Systems International",
+   "bytes": 867
+  },
+  {
+   "id": "armory/old-796",
+   "title": "psycho sorceors, ltd.",
+   "bytes": 174
+  },
+  {
+   "id": "armory/old-800",
+   "title": "MVC Mech Facilities",
+   "bytes": 1348
+  },
+  {
+   "id": "armory/old-813",
+   "title": "N.Y.T. Corporation",
+   "bytes": 252
+  },
+  {
+   "id": "armory/old-821",
+   "title": "OkitaKanchou BattleMechWerke",
+   "bytes": 353
+  },
+  {
+   "id": "armory/old-834",
+   "title": "NAAW",
+   "bytes": 383
+  },
+  {
+   "id": "armory/old-835",
+   "title": "Fyrebird Motors",
+   "bytes": 672
+  },
+  {
+   "id": "armory/old-845",
+   "title": "1st Viper Dragoons  Variants",
+   "bytes": 499
+  },
+  {
+   "id": "armory/old-847",
+   "title": "IIC Industries",
+   "bytes": 327
+  },
+  {
+   "id": "armory/old-851",
+   "title": "Star League Weapons Reasearch and Technologies",
+   "bytes": 446
+  },
+  {
+   "id": "armory/old-852",
+   "title": "GreyRose Industries",
+   "bytes": 519
+  },
+  {
+   "id": "armory/old-854",
+   "title": "Whiz Kidz, Inc.",
+   "bytes": 546
+  },
+  {
+   "id": "armory/old-866",
+   "title": "Right Side Minds Battlefield Technology",
+   "bytes": 684
+  },
+  {
+   "id": "armory/old-871",
+   "title": "MISFIT Technical Archives",
+   "bytes": 544
+  },
+  {
+   "id": "armory/old-874",
+   "title": "Taurian Mech Industries",
+   "bytes": 410
+  },
+  {
+   "id": "armory/old-88",
+   "title": "Montgomery Munitions",
+   "bytes": 343
+  },
+  {
+   "id": "armory/old-889",
+   "title": "Trinity Alliance BattleMechs",
+   "bytes": 247
+  },
+  {
+   "id": "armory/old-905",
+   "title": "Wolven Chaos Mechyards",
+   "bytes": 441
+  },
+  {
+   "id": "armory/old-915",
+   "title": "Kell Mew Teck",
+   "bytes": 763
+  },
+  {
+   "id": "armory/old-918",
+   "title": "Wolf Metal Works Ltd",
+   "bytes": 374
+  },
+  {
+   "id": "armory/old-92",
+   "title": "Fianna Wolf BattleWorks",
+   "bytes": 216
+  },
+  {
+   "id": "armory/old-925",
+   "title": "RS&W Heavy Industries",
+   "bytes": 277
+  },
+  {
+   "id": "armory/old-940",
+   "title": "Blackened Industires",
+   "bytes": 344
+  },
+  {
+   "id": "armory/old-941",
+   "title": "Lancer Customizing",
+   "bytes": 1628
+  },
+  {
+   "id": "armory/old-95",
+   "title": "Golden Knight Manufacturing",
+   "bytes": 365
+  },
+  {
+   "id": "armory/old-958",
+   "title": "Coyote Warworks",
+   "bytes": 1140
+  },
+  {
+   "id": "armory/old-96",
+   "title": "S & M Industries",
+   "bytes": 283
+  },
+  {
+   "id": "armory/old-962",
+   "title": "FireJade WarMech Indistruies",
+   "bytes": 313
+  },
+  {
+   "id": "armory/old-967",
+   "title": "Fire and Brimstone Tech",
+   "bytes": 210
+  },
+  {
+   "id": "armory/old-970",
+   "title": "Nuts & Bolts Armoury",
+   "bytes": 782
+  },
+  {
+   "id": "armory/old-972",
+   "title": "Clan Star Adder Industrial Mech production",
+   "bytes": 612
+  },
+  {
+   "id": "armory/old-976",
+   "title": "Robertson Mechworks",
+   "bytes": 578
+  },
+  {
+   "id": "armory/old-979",
+   "title": "Optimus Design Systems",
+   "bytes": 631
+  },
+  {
+   "id": "armory/old-99",
+   "title": "O.R.B.Tech Industries",
+   "bytes": 245
+  },
+  {
+   "id": "armory/old-993",
+   "title": "wargear",
+   "bytes": 711
+  },
+  {
+   "id": "bay/captain",
+   "title": "Captain, Solaris7",
+   "bytes": 4763
+  },
+  {
+   "id": "bay/captain-wulfson",
+   "title": "Captain Wulfson, Solaris7",
+   "bytes": 616
+  },
+  {
+   "id": "bay/cavalcanti",
+   "title": "cavalcanti, Solaris7",
+   "bytes": 2299
+  },
+  {
+   "id": "bay/cmdr-kronos-riker",
+   "title": "Cmdr_Kronos_Riker, Solaris7",
+   "bytes": 692
+  },
+  {
+   "id": "bay/cowboy",
+   "title": "Cowboy, Solaris7",
+   "bytes": 570
+  },
+  {
+   "id": "bay/cypher-himura",
+   "title": "Cypher Himura, Solaris7",
+   "bytes": 2416
+  },
+  {
+   "id": "bay/dark-1-2",
+   "title": "Dark-1-2, Solaris7",
+   "bytes": 2942
+  },
+  {
+   "id": "bay/donteras",
+   "title": "Donteras, Solaris7",
+   "bytes": 621
+  },
+  {
+   "id": "bay/dragon",
+   "title": ".Dragon, Solaris7",
+   "bytes": 3607
+  },
+  {
+   "id": "bay/fabrizo",
+   "title": "Fabrizo, Solaris7",
+   "bytes": 1987
+  },
+  {
+   "id": "bay/gauntlet",
+   "title": "Gauntlet, Solaris7",
+   "bytes": 1136
+  },
+  {
+   "id": "bay/ghost-bear",
+   "title": "Ghost_Bear, Solaris7",
+   "bytes": 678
+  },
+  {
+   "id": "bay/headhunter",
+   "title": "Headhunter, Solaris7",
+   "bytes": 1344
+  },
+  {
+   "id": "bay/icehellion",
+   "title": "icehellion, Solaris7",
+   "bytes": 4218
+  },
+  {
+   "id": "bay/ironraven",
+   "title": "Ironraven, Solaris7",
+   "bytes": 1191
+  },
+  {
+   "id": "bay/jadewolf",
+   "title": "JadeWolf, Solaris7",
+   "bytes": 734
+  },
+  {
+   "id": "bay/knightmare",
+   "title": "Knightmare, Solaris7",
+   "bytes": 2688
+  },
+  {
+   "id": "bay/lasergunner",
+   "title": "Lasergunner, Solaris7",
+   "bytes": 1277
+  },
+  {
+   "id": "bay/lonely-coyote",
+   "title": "Lonely Coyote, Solaris7",
+   "bytes": 3477
+  },
+  {
+   "id": "bay/lonewolf",
+   "title": "LoneWolf, Solaris7",
+   "bytes": 70720
+  },
+  {
+   "id": "bay/luxan",
+   "title": "Luxan, Solaris7",
+   "bytes": 5708
+  },
+  {
+   "id": "bay/lycaon",
+   "title": "Lycaon, Solaris7",
+   "bytes": 2385
+  },
+  {
+   "id": "bay/madlizardx",
+   "title": "Madlizardx, Solaris7",
+   "bytes": 2881
+  },
+  {
+   "id": "bay/magermh",
+   "title": "magermh, Solaris7",
+   "bytes": 960
+  },
+  {
+   "id": "bay/majortom",
+   "title": "MajorTom, Solaris7",
+   "bytes": 1005
+  },
+  {
+   "id": "bay/mechwarrior-hajime-saito",
+   "title": "Mechwarrior Hajime Saito, Solaris7",
+   "bytes": 640
+  },
+  {
+   "id": "bay/nightstalker666",
+   "title": "Nightstalker666, Solaris7",
+   "bytes": 2605
+  },
+  {
+   "id": "bay/nuts-and-bolts-catalog",
+   "title": "Nuts and Bolts catalog, Solaris7",
+   "bytes": 69288
+  },
+  {
+   "id": "bay/odmagnus",
+   "title": "OdMagnus, Solaris7",
+   "bytes": 1880
+  },
+  {
+   "id": "bay/original-lucho",
+   "title": "Original_Lucho, Solaris7",
+   "bytes": 1571
+  },
+  {
+   "id": "bay/prince",
+   "title": "Prince, Solaris7",
+   "bytes": 10722
+  },
+  {
+   "id": "bay/prometheus-fire",
+   "title": "Prometheus Fire, Solaris7",
+   "bytes": 1250
+  },
+  {
+   "id": "bay/questia",
+   "title": "Questia, Solaris7",
+   "bytes": 2460
+  },
+  {
+   "id": "bay/rage-mage",
+   "title": "Rage Mage, Solaris7",
+   "bytes": 667
+  },
+  {
+   "id": "bay/samak",
+   "title": "Samak, Solaris7",
+   "bytes": 4020
+  },
+  {
+   "id": "bay/skyhigh",
+   "title": "Skyhigh, Solaris7",
+   "bytes": 653
+  },
+  {
+   "id": "bay/snowjeepney",
+   "title": "Snowjeepney, Solaris7",
+   "bytes": 16043
+  },
+  {
+   "id": "bay/stolen-thunder",
+   "title": "Stolen Thunder, Solaris7",
+   "bytes": 680
+  },
+  {
+   "id": "bay/sturmkrahe",
+   "title": "SturmKrahe, Solaris7",
+   "bytes": 690
+  },
+  {
+   "id": "bay/super-pika",
+   "title": "Super Pika, Solaris7",
+   "bytes": 668
+  },
+  {
+   "id": "bay/teufelhund",
+   "title": "Teufelhund, Solaris7",
+   "bytes": 791
+  },
+  {
+   "id": "bay/thunder",
+   "title": "Thunder, Solaris7",
+   "bytes": 13139
+  },
+  {
+   "id": "bay/tiedhog",
+   "title": "Tiedhog, Solaris7",
+   "bytes": 542
+  },
+  {
+   "id": "bay/tigershark",
+   "title": "Tigershark, Solaris7",
+   "bytes": 854
+  },
+  {
+   "id": "bay/true-grit",
+   "title": "true grit, Solaris7",
+   "bytes": 6894
+  },
+  {
+   "id": "bay/vejut",
+   "title": "Vejut, Solaris7",
+   "bytes": 645
+  },
+  {
+   "id": "bay/warhawk",
+   "title": "Warhawk, Solaris7",
+   "bytes": 3174
+  },
+  {
+   "id": "bay/warlock",
+   "title": "warlock, Solaris7",
+   "bytes": 1403
+  },
+  {
+   "id": "bay/wolfcannon",
+   "title": "wolfcannon, Solaris7",
+   "bytes": 1225
+  },
+  {
+   "id": "bay/yeden",
+   "title": "Yeden, Solaris7",
+   "bytes": 642
+  },
+  {
+   "id": "lead/aanhet",
+   "title": "Denebola's Warriors and Open-TRO",
+   "bytes": 474
+  },
+  {
+   "id": "lead/ajfroggie",
+   "title": "Froggie's BattleTech Page",
+   "bytes": 125
+  },
+  {
+   "id": "lead/anet-spheretech",
+   "title": "Inner Sphere TRO (users.anet.com/~cplkagan)",
+   "bytes": 672
+  },
+  {
+   "id": "lead/antian",
+   "title": "Antian / 図書館同盟 (Library Alliance)",
+   "bytes": 949
+  },
+  {
+   "id": "lead/archiveorg-fan",
+   "title": "Fan files on the Internet Archive",
+   "bytes": 194
+  },
+  {
+   "id": "lead/avatorss",
+   "title": "MechWarrior: Mercenaries (avatorss.narod.ru)",
+   "bytes": 152
+  },
+  {
+   "id": "lead/battlebunker",
+   "title": "BattleBunker (Mallorca)",
+   "bytes": 188
+  },
+  {
+   "id": "lead/battleint",
+   "title": "BattleInt fan wiki - MFUK and ComNet pages",
+   "bytes": 387
+  },
+  {
+   "id": "lead/battletech-force-builder",
+   "title": "BattleTech Spreadsheet Force Builder (TaupeLeader)",
+   "bytes": 169
+  },
+  {
+   "id": "lead/battletech-info",
+   "title": "BattleTech Deutschland",
+   "bytes": 158
+  },
+  {
+   "id": "lead/battletechesp",
+   "title": "Battletech ESP blog",
+   "bytes": 254
+  },
+  {
+   "id": "lead/battletechfuture",
+   "title": "Battletech Into The Future - Resources",
+   "bytes": 151
+  },
+  {
+   "id": "lead/battletechhq",
+   "title": "BattleTech HQ (BattleTech Down Under community, Australia)",
+   "bytes": 779
+  },
+  {
+   "id": "lead/battletechlive",
+   "title": "Battletech Live",
+   "bytes": 360
+  },
+  {
+   "id": "lead/battletechmemorial",
+   "title": "The Battletech Memorial",
+   "bytes": 525
+  },
+  {
+   "id": "lead/battletechmercenaries",
+   "title": "BattleTech Mercenaries archive",
+   "bytes": 379
+  },
+  {
+   "id": "lead/battletechreader",
+   "title": "The Battletech Reader (TRO: 3063 blog)",
+   "bytes": 240
+  },
+  {
+   "id": "lead/bcg3025",
+   "title": "BCG3025 (Battle Commander Guide 3025)",
+   "bytes": 1663
+  },
+  {
+   "id": "lead/bmdframe",
+   "title": "BattleMech Designer 9.7",
+   "bytes": 113
+  },
+  {
+   "id": "lead/btbooks-ru",
+   "title": "Библиотека Battletech (btbooks.ru) and forum workshop",
+   "bytes": 1781
+  },
+  {
+   "id": "lead/btbr-club",
+   "title": "Battletech Brasil (btbr.club)",
+   "bytes": 1248
+  },
+  {
+   "id": "lead/btkurgan",
+   "title": "Курганский BattleTech (Kurgan BattleTech)",
+   "bytes": 172
+  },
+  {
+   "id": "lead/builtforwar",
+   "title": "Built for War fan TRO",
+   "bytes": 276
+  },
+  {
+   "id": "lead/campbthist",
+   "title": "Campanha Battletech Histórias",
+   "bytes": 545
+  },
+  {
+   "id": "lead/cbt-italia",
+   "title": "CBT Italia",
+   "bytes": 122
+  },
+  {
+   "id": "lead/clanhall",
+   "title": "Clanhall - The Trueborn Information Center",
+   "bytes": 134
+  },
+  {
+   "id": "lead/clanwolf-net",
+   "title": "ClanWolf Netzwerk (Clan Wolf Germany)",
+   "bytes": 158
+  },
+  {
+   "id": "lead/comstar-home-blog",
+   "title": "ComStar blog - Strategos Level 3 fan blog",
+   "bytes": 2209
+  },
+  {
+   "id": "lead/conclave-aventura",
+   "title": "Conclave da Aventura - BattleTech Brasil",
+   "bytes": 367
+  },
+  {
+   "id": "lead/explorers-column",
+   "title": "Explorer's Column",
+   "bytes": 200
+  },
+  {
+   "id": "lead/falconhussars",
+   "title": "Clan Jade Falcon / 1st Falcon Hussars (falconhussars.narod.ru)",
+   "bytes": 528
+  },
+  {
+   "id": "lead/fanonwiki",
+   "title": "BattleTech Fanon Wiki",
+   "bytes": 14027
+  },
+  {
+   "id": "lead/flames-of-vengence",
+   "title": "Flames of Vengence (MechForce UK chapter, Crawley)",
+   "bytes": 1488
+  },
+  {
+   "id": "lead/fnoor-bos",
+   "title": "BattleTech Online Sourcebook",
+   "bytes": 863
+  },
+  {
+   "id": "lead/geo-battlecalc",
+   "title": "BattleCalc3055: A BattleTech Utility",
+   "bytes": 123
+  },
+  {
+   "id": "lead/geo-bofh-tk",
+   "title": "bofh_tk BattleTech Archives",
+   "bytes": 465
+  },
+  {
+   "id": "lead/geo-cgo",
+   "title": "CGO BattleTech (online league)",
+   "bytes": 176
+  },
+  {
+   "id": "lead/geo-crossmanfsc2003",
+   "title": "Esskay Industries 'Mech Warehouse",
+   "bytes": 145
+  },
+  {
+   "id": "lead/geo-darkknights",
+   "title": "Dark Knights",
+   "bytes": 158
+  },
+  {
+   "id": "lead/geo-edgerunner-sf",
+   "title": "Northern California BattleTech Game Group",
+   "bytes": 249
+  },
+  {
+   "id": "lead/geo-elbola1",
+   "title": "BattleTech Diplomacy",
+   "bytes": 110
+  },
+  {
+   "id": "lead/geo-evermore",
+   "title": "MERC-NET / Battletech-Mercenaries 3069 (Evermore)",
+   "bytes": 469
+  },
+  {
+   "id": "lead/geo-fmhomebrew",
+   "title": "Field Manual: Homebrew",
+   "bytes": 163
+  },
+  {
+   "id": "lead/geo-hyperaviator",
+   "title": "Hyperaviator BattleTech pages",
+   "bytes": 247
+  },
+  {
+   "id": "lead/geo-jrients",
+   "title": "Jeff's BattleTech Page",
+   "bytes": 122
+  },
+  {
+   "id": "lead/geo-kioshii",
+   "title": "Kioshi Net (Ishitandai MechWyrks)",
+   "bytes": 1480
+  },
+  {
+   "id": "lead/geo-lazerus",
+   "title": "Lazerus's Emporium of Battletech",
+   "bytes": 144
+  },
+  {
+   "id": "lead/geo-lonewolf",
+   "title": "Lone Wolf's Battletech Den",
+   "bytes": 288
+  },
+  {
+   "id": "lead/geo-lordjim13",
+   "title": "LordJim13 BattleTech pages",
+   "bytes": 261
+  },
+  {
+   "id": "lead/geo-mwrpg",
+   "title": "MechWarrior: Role-Playing In The Battletech Universe",
+   "bytes": 158
+  },
+  {
+   "id": "lead/geo-saratin",
+   "title": "Battletech (German Ghost Bear and Steiner chapter site)",
+   "bytes": 255
+  },
+  {
+   "id": "lead/geo-sasjhwa",
+   "title": "Sasjhwa's BattleTech House Rules and Linfield's Company",
+   "bytes": 239
+  },
+  {
+   "id": "lead/geo-simpod",
+   "title": "BattleTech SimPod: Ronin Wars",
+   "bytes": 124
+  },
+  {
+   "id": "lead/geo-starbase102",
+   "title": "Starbase 102: BattleTech Section",
+   "bytes": 338
+  },
+  {
+   "id": "lead/geo-telatheon",
+   "title": "Telatheon's BattleTech scenarios",
+   "bytes": 196
+  },
+  {
+   "id": "lead/geo-tgsofgc",
+   "title": "The Great Slayer of Gelatinous Cubes",
+   "bytes": 955
+  },
+  {
+   "id": "lead/geo-the-devillin",
+   "title": "Designs of Old and An Alternate Future",
+   "bytes": 684
+  },
+  {
+   "id": "lead/geo-timesquare7105",
+   "title": "Crossfire Commando's (TimesSquare)",
+   "bytes": 453
+  },
+  {
+   "id": "lead/geo-toadsky",
+   "title": "Toadsky's Battletech TCG War Campaign",
+   "bytes": 154
+  },
+  {
+   "id": "lead/irregulars-jp",
+   "title": "Irregulars (Japanese BattleTech site)",
+   "bytes": 545
+  },
+  {
+   "id": "lead/iscs",
+   "title": "ISCS Map Archive",
+   "bytes": 714
+  },
+  {
+   "id": "lead/jadefalcon-by",
+   "title": "Moscow Clan Jade Falcon (Russian BattleTech League)",
+   "bytes": 161
+  },
+  {
+   "id": "lead/jadefalconclan",
+   "title": "Clan Jade Falcon Nest",
+   "bytes": 128
+  },
+  {
+   "id": "lead/jadefalcons",
+   "title": "Clan Jade Falcon (jadefalcons.com)",
+   "bytes": 132
+  },
+  {
+   "id": "lead/jaredblando",
+   "title": "Jared Blando - BattleTech",
+   "bytes": 146
+  },
+  {
+   "id": "lead/jeremylt",
+   "title": "jeremylt BattleTech sites",
+   "bytes": 821
+  },
+  {
+   "id": "lead/kerlin-chapters",
+   "title": "BT-Chapterhomepage Hamburg Husaren / Death Bringer / The Reivers",
+   "bytes": 636
+  },
+  {
+   "id": "lead/kieran-sheets",
+   "title": "Custom record sheets (public Google Drive folder)",
+   "bytes": 174
+  },
+  {
+   "id": "lead/klargia-battletech",
+   "title": "The Battletech Memorial (old Klargia host)",
+   "bytes": 299
+  },
+  {
+   "id": "lead/lostastronaut",
+   "title": "Lost Astronaut Studios - BattleTech maps",
+   "bytes": 459
+  },
+  {
+   "id": "lead/magpage-company-store",
+   "title": "The Company Store / Flynn's Home Page",
+   "bytes": 207
+  },
+  {
+   "id": "lead/masterful-creations",
+   "title": "Masterful Creations",
+   "bytes": 128
+  },
+  {
+   "id": "lead/mechforce-germany",
+   "title": "MechForce Germany",
+   "bytes": 188
+  },
+  {
+   "id": "lead/mechforceuk",
+   "title": "MechForce UK (official BattleTech fan club)",
+   "bytes": 323
+  },
+  {
+   "id": "lead/mechwarrior-ru",
+   "title": "Russian Death Legion HQ (mechwarrior.ru)",
+   "bytes": 291
+  },
+  {
+   "id": "lead/mechwarriorda",
+   "title": "MechWarrior DA (AOL member page)",
+   "bytes": 172
+  },
+  {
+   "id": "lead/mercs-star-jp",
+   "title": "Mercenary's Star (old Infoseek site)",
+   "bytes": 646
+  },
+  {
+   "id": "lead/oldbattletech",
+   "title": "Old BattleTech (oldbattletech.de)",
+   "bytes": 717
+  },
+  {
+   "id": "lead/operation-lancaster",
+   "title": "BattleTech: Operation Lancaster",
+   "bytes": 207
+  },
+  {
+   "id": "lead/ourbattletech",
+   "title": "Our BattleTech (OBT)",
+   "bytes": 1570
+  },
+  {
+   "id": "lead/outworlds-wastes",
+   "title": "BattleTech: Outworlds Wastes",
+   "bytes": 169
+  },
+  {
+   "id": "lead/prideanthology",
+   "title": "BattleTech Pride Anthology",
+   "bytes": 156
+  },
+  {
+   "id": "lead/psbwar",
+   "title": "Borsuczy warsztat (Poland)",
+   "bytes": 321
+  },
+  {
+   "id": "lead/puntonadir",
+   "title": "Puntonadir Spanish BattleTech forum",
+   "bytes": 1030
+  },
+  {
+   "id": "lead/rdl-nemo",
+   "title": "RDL_NEMO BattleTech card page",
+   "bytes": 161
+  },
+  {
+   "id": "lead/reggnet-darkphoenix",
+   "title": "ReggNet Dark Phoenix Headquarters",
+   "bytes": 272
+  },
+  {
+   "id": "lead/scottsgameroom",
+   "title": "Scott's Game Room - BattleTech custom units",
+   "bytes": 222
+  },
+  {
+   "id": "lead/sldf-mapping",
+   "title": "Star League Defense Forces Mapping Agency",
+   "bytes": 171
+  },
+  {
+   "id": "lead/smallrealities",
+   "title": "Small Realities BattleTech maps",
+   "bytes": 296
+  },
+  {
+   "id": "lead/snordirregulars",
+   "title": "Irregulares de Cranston Snord",
+   "bytes": 497
+  },
+  {
+   "id": "lead/solaris7-pl",
+   "title": "Solaris VII Poland",
+   "bytes": 139
+  },
+  {
+   "id": "lead/talesperiphery",
+   "title": "Tales From The Periphery",
+   "bytes": 416
+  },
+  {
+   "id": "lead/thedragonstears",
+   "title": "The Dragons Tears (MechForce UK chapter)",
+   "bytes": 545
+  },
+  {
+   "id": "lead/twobt",
+   "title": "TWoBT: The World of BattleTech",
+   "bytes": 106
+  },
+  {
+   "id": "lead/victorypoint",
+   "title": "Victory Point Productions",
+   "bytes": 482
+  },
+  {
+   "id": "lead/waypointzero",
+   "title": "WaypointZero - BattleTech scenarios",
+   "bytes": 206
+  },
+  {
+   "id": "lead/whitehole-bme",
+   "title": "BattleTech Map Editor (BME)",
+   "bytes": 118
+  },
+  {
+   "id": "lead/wolfsdragoons",
+   "title": "Wolf's Dragoons",
+   "bytes": 121
+  },
+  {
+   "id": "lead/wolvesau",
+   "title": "Armageddon Unlimited (wolvesau.net)",
+   "bytes": 469
+  },
+  {
+   "id": "lead/zhukov-au",
+   "title": "The Zhukov AU",
+   "bytes": 263
+  },
+  {
+   "id": "list/solaris7-commands",
+   "title": "Solaris7 commands",
+   "bytes": 47230
+  },
+  {
+   "id": "sheet/solaris7-10008",
+   "title": "Battlemaster BLR-3D",
+   "bytes": 1289
+  },
+  {
+   "id": "sheet/solaris7-10014",
+   "title": "Cavalier CV-3W",
+   "bytes": 1383
+  },
+  {
+   "id": "sheet/solaris7-10018",
+   "title": "Badger WHT-67",
+   "bytes": 1226
+  },
+  {
+   "id": "sheet/solaris7-10019",
+   "title": "Marauder MAD-3RR",
+   "bytes": 1253
+  },
+  {
+   "id": "sheet/solaris7-10020",
+   "title": "Orion ON1-KR",
+   "bytes": 1256
+  },
+  {
+   "id": "sheet/solaris7-10021",
+   "title": "Khopesh KPS-0H",
+   "bytes": 1222
+  },
+  {
+   "id": "sheet/solaris7-10022",
+   "title": "Stone Rhino (Behemoth) X",
+   "bytes": 1538
+  },
+  {
+   "id": "sheet/solaris7-10023",
+   "title": "Mini Marauder MAD-2R",
+   "bytes": 1324
+  },
+  {
+   "id": "sheet/solaris7-10027",
+   "title": "Kittsune Ryuu RYU-2",
+   "bytes": 1400
+  },
+  {
+   "id": "sheet/solaris7-10039",
+   "title": "Bel Air BA-S7",
+   "bytes": 1206
+  },
+  {
+   "id": "sheet/solaris7-10146",
+   "title": "Stinger STG-4G",
+   "bytes": 1327
+  },
+  {
+   "id": "sheet/solaris7-10322-alpha",
+   "title": "Marauder MAD-10A Alpha",
+   "bytes": 1371
+  },
+  {
+   "id": "sheet/solaris7-10322-bravo",
+   "title": "Marauder MAD-10A Bravo",
+   "bytes": 1369
+  },
+  {
+   "id": "sheet/solaris7-10322-charlie",
+   "title": "Marauder MAD-10A Charlie",
+   "bytes": 1275
+  },
+  {
+   "id": "sheet/solaris7-10322-delta",
+   "title": "Marauder MAD-10A delta",
+   "bytes": 1291
+  },
+  {
+   "id": "sheet/solaris7-10322-echo",
+   "title": "Marauder MAD-10A Echo",
+   "bytes": 1300
+  },
+  {
+   "id": "sheet/solaris7-10322-nightmare",
+   "title": "Marauder MAD-10A Nightmare",
+   "bytes": 1400
+  },
+  {
+   "id": "sheet/solaris7-10322-prime",
+   "title": "Marauder MAD-10A Prime",
+   "bytes": 1325
+  },
+  {
+   "id": "sheet/solaris7-1078",
+   "title": "Rambler RBL-1A",
+   "bytes": 1273
+  },
+  {
+   "id": "sheet/solaris7-11152",
+   "title": "Annihilator ANH-3NAR",
+   "bytes": 1386
+  },
+  {
+   "id": "sheet/solaris7-11409",
+   "title": "Shredder SRD-01",
+   "bytes": 1300
+  },
+  {
+   "id": "sheet/solaris7-12179",
+   "title": "Weasel WSL-24",
+   "bytes": 1204
+  },
+  {
+   "id": "sheet/solaris7-12180",
+   "title": "Li T'ien L1-T10",
+   "bytes": 1537
+  },
+  {
+   "id": "sheet/solaris7-12181",
+   "title": "UrbanMech UM-FK61",
+   "bytes": 1167
+  },
+  {
+   "id": "sheet/solaris7-12182-configuration-a",
+   "title": "Sand Devil Omni Configuration A",
+   "bytes": 1454
+  },
+  {
+   "id": "sheet/solaris7-12182-configuration-b",
+   "title": "Sand Devil Omni Configuration B",
+   "bytes": 1448
+  },
+  {
+   "id": "sheet/solaris7-12182-configuration-c",
+   "title": "Sand Devil Omni Configuration C",
+   "bytes": 1566
+  },
+  {
+   "id": "sheet/solaris7-12182-configuration-d",
+   "title": "Sand Devil Omni Configuration D",
+   "bytes": 1412
+  },
+  {
+   "id": "sheet/solaris7-12182-configuration-e",
+   "title": "Sand Devil Omni Configuration E",
+   "bytes": 1443
+  },
+  {
+   "id": "sheet/solaris7-12182-configuration-f",
+   "title": "Sand Devil Omni Configuration F",
+   "bytes": 1441
+  },
+  {
+   "id": "sheet/solaris7-12182-configuration-g",
+   "title": "Sand Devil Omni Configuration G",
+   "bytes": 1496
+  },
+  {
+   "id": "sheet/solaris7-12182-prime",
+   "title": "Sand Devil Omni Prime",
+   "bytes": 1426
+  },
+  {
+   "id": "sheet/solaris7-12183-configuration-a",
+   "title": "Desert Tiger Omni Configuration A",
+   "bytes": 1468
+  },
+  {
+   "id": "sheet/solaris7-12183-configuration-b",
+   "title": "Desert Tiger Omni Configuration B",
+   "bytes": 1388
+  },
+  {
+   "id": "sheet/solaris7-12183-configuration-c",
+   "title": "Desert Tiger Omni Configuration C",
+   "bytes": 1651
+  },
+  {
+   "id": "sheet/solaris7-12183-configuration-d",
+   "title": "Desert Tiger Omni Configuration D",
+   "bytes": 1445
+  },
+  {
+   "id": "sheet/solaris7-12183-configuration-e",
+   "title": "Desert Tiger Omni Configuration E",
+   "bytes": 1528
+  },
+  {
+   "id": "sheet/solaris7-12183-configuration-f",
+   "title": "Desert Tiger Omni Configuration F",
+   "bytes": 1403
+  },
+  {
+   "id": "sheet/solaris7-12183-configuration-g",
+   "title": "Desert Tiger Omni Configuration G",
+   "bytes": 1446
+  },
+  {
+   "id": "sheet/solaris7-12183-prime",
+   "title": "Desert Tiger Omni Prime",
+   "bytes": 1411
+  },
+  {
+   "id": "sheet/solaris7-12187-configuration-a",
+   "title": "Goliath Scorpion Omni Configuration A",
+   "bytes": 1378
+  },
+  {
+   "id": "sheet/solaris7-12187-configuration-b",
+   "title": "Goliath Scorpion Omni Configuration B",
+   "bytes": 1475
+  },
+  {
+   "id": "sheet/solaris7-12187-configuration-c",
+   "title": "Goliath Scorpion Omni Configuration C",
+   "bytes": 1514
+  },
+  {
+   "id": "sheet/solaris7-12187-configuration-d",
+   "title": "Goliath Scorpion Omni Configuration D",
+   "bytes": 1509
+  },
+  {
+   "id": "sheet/solaris7-12187-configuration-e",
+   "title": "Goliath Scorpion Omni Configuration E",
+   "bytes": 1418
+  },
+  {
+   "id": "sheet/solaris7-12187-configuration-f",
+   "title": "Goliath Scorpion Omni Configuration F",
+   "bytes": 1514
+  },
+  {
+   "id": "sheet/solaris7-12187-configuration-g",
+   "title": "Goliath Scorpion Omni Configuration G",
+   "bytes": 1494
+  },
+  {
+   "id": "sheet/solaris7-12187-prime",
+   "title": "Goliath Scorpion Omni Prime",
+   "bytes": 1370
+  },
+  {
+   "id": "sheet/solaris7-12188-configuration-a",
+   "title": "Dune Stalker Omni Configuration A",
+   "bytes": 1363
+  },
+  {
+   "id": "sheet/solaris7-12188-configuration-b",
+   "title": "Dune Stalker Omni Configuration B",
+   "bytes": 1397
+  },
+  {
+   "id": "sheet/solaris7-12188-configuration-c",
+   "title": "Dune Stalker Omni Configuration C",
+   "bytes": 1461
+  },
+  {
+   "id": "sheet/solaris7-12188-configuration-d",
+   "title": "Dune Stalker Omni Configuration D",
+   "bytes": 1549
+  },
+  {
+   "id": "sheet/solaris7-12188-prime",
+   "title": "Dune Stalker Omni Prime",
+   "bytes": 1430
+  },
+  {
+   "id": "sheet/solaris7-12189",
+   "title": "Vorhees VRH-3S",
+   "bytes": 1402
+  },
+  {
+   "id": "sheet/solaris7-12190",
+   "title": "Goliath TRN-01",
+   "bytes": 1268
+  },
+  {
+   "id": "sheet/solaris7-12191-configuration-a",
+   "title": "Ghost Moth Configuration A",
+   "bytes": 1448
+  },
+  {
+   "id": "sheet/solaris7-12191-configuration-b",
+   "title": "Ghost Moth Configuration B",
+   "bytes": 1452
+  },
+  {
+   "id": "sheet/solaris7-12191-configuration-c",
+   "title": "Ghost Moth Configuration C",
+   "bytes": 1449
+  },
+  {
+   "id": "sheet/solaris7-12191-configuration-d",
+   "title": "Ghost Moth Configuration D",
+   "bytes": 1440
+  },
+  {
+   "id": "sheet/solaris7-12191-configuration-e",
+   "title": "Ghost Moth Configuration E",
+   "bytes": 1425
+  },
+  {
+   "id": "sheet/solaris7-12191-configuration-f",
+   "title": "Ghost Moth Configuration F",
+   "bytes": 1430
+  },
+  {
+   "id": "sheet/solaris7-12191-configuration-g",
+   "title": "Ghost Moth Configuration G",
+   "bytes": 1438
+  },
+  {
+   "id": "sheet/solaris7-12191-configuration-h",
+   "title": "Ghost Moth Configuration H",
+   "bytes": 1471
+  },
+  {
+   "id": "sheet/solaris7-12191-prime",
+   "title": "Ghost Moth Prime",
+   "bytes": 1375
+  },
+  {
+   "id": "sheet/solaris7-12195",
+   "title": "Asmodai ASM-1X",
+   "bytes": 1328
+  },
+  {
+   "id": "sheet/solaris7-12196",
+   "title": "Ettin ET-T1N",
+   "bytes": 1394
+  },
+  {
+   "id": "sheet/solaris7-12197",
+   "title": "Sunder SD2-O (Scourge Variant)",
+   "bytes": 1436
+  },
+  {
+   "id": "sheet/solaris7-12531",
+   "title": "Highlander HGN-732c",
+   "bytes": 1353
+  },
+  {
+   "id": "sheet/solaris7-1364",
+   "title": "Highlander IIC",
+   "bytes": 1406
+  },
+  {
+   "id": "sheet/solaris7-14496-alternate-a",
+   "title": "Executioner EXC-1S Configuration A",
+   "bytes": 1312
+  },
+  {
+   "id": "sheet/solaris7-14496-alternate-b",
+   "title": "Executioner EXC-1S Configuration B",
+   "bytes": 1291
+  },
+  {
+   "id": "sheet/solaris7-14496-alternate-c",
+   "title": "Executioner EXC-1S Configuration C",
+   "bytes": 1239
+  },
+  {
+   "id": "sheet/solaris7-14496-alternate-d",
+   "title": "Executioner EXC-1S Configuration D",
+   "bytes": 1384
+  },
+  {
+   "id": "sheet/solaris7-14496-alternate-e",
+   "title": "Executioner EXC-1S Configuration E",
+   "bytes": 1346
+  },
+  {
+   "id": "sheet/solaris7-14496-alternate-f",
+   "title": "Executioner EXC-1S Configuration F",
+   "bytes": 1319
+  },
+  {
+   "id": "sheet/solaris7-14496-primary",
+   "title": "Executioner EXC-1S Prime",
+   "bytes": 1334
+  },
+  {
+   "id": "sheet/solaris7-14505",
+   "title": "Top Fuel TPF-1",
+   "bytes": 1304
+  },
+  {
+   "id": "sheet/solaris7-14506-alternate-a",
+   "title": "Night Gyr NGR-1M Configuration A",
+   "bytes": 1412
+  },
+  {
+   "id": "sheet/solaris7-14506-alternate-b",
+   "title": "Night Gyr NGR-1M Configuration B",
+   "bytes": 1348
+  },
+  {
+   "id": "sheet/solaris7-14506-alternate-c",
+   "title": "Night Gyr NGR-1M Configuration C",
+   "bytes": 1409
+  },
+  {
+   "id": "sheet/solaris7-14506-alternate-d",
+   "title": "Night Gyr NGR-1M Configuration D",
+   "bytes": 1442
+  },
+  {
+   "id": "sheet/solaris7-14506-alternate-e",
+   "title": "Night Gyr NGR-1M Configuration E",
+   "bytes": 1586
+  },
+  {
+   "id": "sheet/solaris7-14506-alternate-f",
+   "title": "Night Gyr NGR-1M Configuration F",
+   "bytes": 1377
+  },
+  {
+   "id": "sheet/solaris7-14506-primary",
+   "title": "Night Gyr NGR-1M Prime",
+   "bytes": 1400
+  },
+  {
+   "id": "sheet/solaris7-14507",
+   "title": "Kriegsrauber KGB-2A",
+   "bytes": 1379
+  },
+  {
+   "id": "sheet/solaris7-14508-configuration-a",
+   "title": "Cross Bow CSB-1O Configuration A",
+   "bytes": 1385
+  },
+  {
+   "id": "sheet/solaris7-14508-configuration-b",
+   "title": "Cross Bow CSB-1O Configuration B",
+   "bytes": 1480
+  },
+  {
+   "id": "sheet/solaris7-14508-configuration-c",
+   "title": "Cross Bow CSB-1O Configuration C",
+   "bytes": 1475
+  },
+  {
+   "id": "sheet/solaris7-14508-configuration-d",
+   "title": "Cross Bow CSB-1O Configuration D",
+   "bytes": 1424
+  },
+  {
+   "id": "sheet/solaris7-14508-configuration-e",
+   "title": "Cross Bow CSB-1O Configuration E",
+   "bytes": 1466
+  },
+  {
+   "id": "sheet/solaris7-14508-configuration-f",
+   "title": "Cross Bow CSB-1O Configuration F",
+   "bytes": 1433
+  },
+  {
+   "id": "sheet/solaris7-14508-configuration-g",
+   "title": "Cross Bow CSB-1O Configuration G",
+   "bytes": 1442
+  },
+  {
+   "id": "sheet/solaris7-14508-prime",
+   "title": "Cross Bow CSB-1O Prime",
+   "bytes": 1355
+  },
+  {
+   "id": "sheet/solaris7-14509-alternate-a",
+   "title": "Thor THR-1S Configuration A",
+   "bytes": 1355
+  },
+  {
+   "id": "sheet/solaris7-14509-alternate-b",
+   "title": "Thor THR-1S Configuration B",
+   "bytes": 1467
+  },
+  {
+   "id": "sheet/solaris7-14509-alternate-c",
+   "title": "Thor THR-1S Configuration C",
+   "bytes": 1354
+  },
+  {
+   "id": "sheet/solaris7-14509-alternate-d",
+   "title": "Thor THR-1S Configuration D",
+   "bytes": 1445
+  },
+  {
+   "id": "sheet/solaris7-14509-alternate-e",
+   "title": "Thor THR-1S Configuration E",
+   "bytes": 1471
+  },
+  {
+   "id": "sheet/solaris7-14509-alternate-f",
+   "title": "Thor THR-1S Configuration F",
+   "bytes": 1380
+  },
+  {
+   "id": "sheet/solaris7-14509-configuration-kell",
+   "title": "Thor THR-1S Configuration Kell",
+   "bytes": 1416
+  },
+  {
+   "id": "sheet/solaris7-14509-primary",
+   "title": "Thor THR-1S Prime",
+   "bytes": 1362
+  },
+  {
+   "id": "sheet/solaris7-14513-alternate-a",
+   "title": "Marauder MAD-7O Configuration A",
+   "bytes": 1423
+  },
+  {
+   "id": "sheet/solaris7-14513-alternate-b",
+   "title": "Marauder MAD-7O Configuration B",
+   "bytes": 1414
+  },
+  {
+   "id": "sheet/solaris7-14513-alternate-c",
+   "title": "Marauder MAD-7O Configuration C",
+   "bytes": 1450
+  },
+  {
+   "id": "sheet/solaris7-14513-alternate-d",
+   "title": "Marauder MAD-7O Configuration D",
+   "bytes": 1393
+  },
+  {
+   "id": "sheet/solaris7-14513-alternate-e",
+   "title": "Marauder MAD-7O Configuration E",
+   "bytes": 1516
+  },
+  {
+   "id": "sheet/solaris7-14513-configuration-carlyle",
+   "title": "Marauder MAD-7O Configuration Carlyle",
+   "bytes": 1454
+  },
+  {
+   "id": "sheet/solaris7-14513-primary",
+   "title": "Marauder MAD-7O Prime",
+   "bytes": 1413
+  },
+  {
+   "id": "sheet/solaris7-14617",
+   "title": "Sky high SKY",
+   "bytes": 1486
+  },
+  {
+   "id": "sheet/solaris7-14623-configuration-hurt",
+   "title": "Code Monkey Configuration Hurt",
+   "bytes": 1303
+  },
+  {
+   "id": "sheet/solaris7-14624",
+   "title": "Lonely Coyote LC-1",
+   "bytes": 1405
+  },
+  {
+   "id": "sheet/solaris7-15067",
+   "title": "Hellcat HLCT",
+   "bytes": 1269
+  },
+  {
+   "id": "sheet/solaris7-15070",
+   "title": "Saber",
+   "bytes": 1321
+  },
+  {
+   "id": "sheet/solaris7-15071",
+   "title": "Kodiak III",
+   "bytes": 1587
+  },
+  {
+   "id": "sheet/solaris7-15072",
+   "title": "Doppelganger DPL-5GR",
+   "bytes": 1371
+  },
+  {
+   "id": "sheet/solaris7-15074-alternate-a",
+   "title": "Lao Hu LHU-3L Configuration A",
+   "bytes": 1279
+  },
+  {
+   "id": "sheet/solaris7-15074-alternate-b",
+   "title": "Lao Hu LHU-3L Configuration B",
+   "bytes": 1373
+  },
+  {
+   "id": "sheet/solaris7-15074-alternate-c",
+   "title": "Lao Hu LHU-3L Configuration C",
+   "bytes": 1302
+  },
+  {
+   "id": "sheet/solaris7-15074-alternate-d",
+   "title": "Lao Hu LHU-3L Configuration D",
+   "bytes": 1353
+  },
+  {
+   "id": "sheet/solaris7-15074-primary",
+   "title": "Lao Hu LHU-3L Prime",
+   "bytes": 1298
+  },
+  {
+   "id": "sheet/solaris7-15075",
+   "title": "Pain",
+   "bytes": 1264
+  },
+  {
+   "id": "sheet/solaris7-15077",
+   "title": "Victor VTR-12A",
+   "bytes": 1389
+  },
+  {
+   "id": "sheet/solaris7-15078",
+   "title": "Commando COM-2MX",
+   "bytes": 1142
+  },
+  {
+   "id": "sheet/solaris7-15079",
+   "title": "Nightmare Prime",
+   "bytes": 1360
+  },
+  {
+   "id": "sheet/solaris7-15080",
+   "title": "Vega",
+   "bytes": 1361
+  },
+  {
+   "id": "sheet/solaris7-15081",
+   "title": "Gavel GVL-6H",
+   "bytes": 1346
+  },
+  {
+   "id": "sheet/solaris7-15082",
+   "title": "Labrys LBS-1MC",
+   "bytes": 1229
+  },
+  {
+   "id": "sheet/solaris7-15100",
+   "title": "Protector PRT-7BLI",
+   "bytes": 1325
+  },
+  {
+   "id": "sheet/solaris7-15105",
+   "title": "Grenadier GND-3R",
+   "bytes": 1339
+  },
+  {
+   "id": "sheet/solaris7-15108",
+   "title": "General Havoc",
+   "bytes": 1506
+  },
+  {
+   "id": "sheet/solaris7-15109-configuration-binary-laser",
+   "title": "Protector PRT-14X Configuration Binary Laser",
+   "bytes": 1433
+  },
+  {
+   "id": "sheet/solaris7-15109-configuration-ppc",
+   "title": "Protector PRT-14X Configuration PPC",
+   "bytes": 1342
+  },
+  {
+   "id": "sheet/solaris7-15110",
+   "title": "Quickdraw QKDL-L-4T",
+   "bytes": 1544
+  },
+  {
+   "id": "sheet/solaris7-15113",
+   "title": "Hussar IIC",
+   "bytes": 1183
+  },
+  {
+   "id": "sheet/solaris7-15114",
+   "title": "Stealth Rifleman Mk 3",
+   "bytes": 1396
+  },
+  {
+   "id": "sheet/solaris7-15116-configuration-electronic",
+   "title": "Pisces PIC-XII Configuration Electronic",
+   "bytes": 1542
+  },
+  {
+   "id": "sheet/solaris7-15116-configuration-heavy",
+   "title": "Pisces PIC-XII Configuration Heavy",
+   "bytes": 1307
+  },
+  {
+   "id": "sheet/solaris7-15116-configuration-sniper",
+   "title": "Pisces PIC-XII Configuration Sniper",
+   "bytes": 1378
+  },
+  {
+   "id": "sheet/solaris7-15116-configuration-squad",
+   "title": "Pisces PIC-XII Configuration Squad",
+   "bytes": 1324
+  },
+  {
+   "id": "sheet/solaris7-15116-prime",
+   "title": "Pisces PIC-XII Prime",
+   "bytes": 1397
+  },
+  {
+   "id": "sheet/solaris7-15665",
+   "title": "Exterminator II EXT-4Db",
+   "bytes": 1301
+  },
+  {
+   "id": "sheet/solaris7-16356",
+   "title": "Thug THG-11i",
+   "bytes": 1284
+  },
+  {
+   "id": "sheet/solaris7-16357",
+   "title": "Thug THG-11a",
+   "bytes": 1357
+  },
+  {
+   "id": "sheet/solaris7-16358",
+   "title": "Crockett CRK-5003-1C",
+   "bytes": 1396
+  },
+  {
+   "id": "sheet/solaris7-16360",
+   "title": "Locust LCT-PR",
+   "bytes": 1318
+  },
+  {
+   "id": "sheet/solaris7-16361-alternate-a",
+   "title": "Orion II ON3-M Configuration A",
+   "bytes": 1370
+  },
+  {
+   "id": "sheet/solaris7-16361-alternate-b",
+   "title": "Orion II ON3-M Configuration B",
+   "bytes": 1331
+  },
+  {
+   "id": "sheet/solaris7-16361-alternate-c",
+   "title": "Orion II ON3-M Configuration C",
+   "bytes": 1294
+  },
+  {
+   "id": "sheet/solaris7-16361-alternate-d",
+   "title": "Orion II ON3-M Configuration D",
+   "bytes": 1322
+  },
+  {
+   "id": "sheet/solaris7-16361-alternate-e",
+   "title": "Orion II ON3-M Configuration E",
+   "bytes": 1333
+  },
+  {
+   "id": "sheet/solaris7-16361-primary",
+   "title": "Orion II ON3-M Prime",
+   "bytes": 1362
+  },
+  {
+   "id": "sheet/solaris7-16362",
+   "title": "Battlemaster BLR-PR",
+   "bytes": 1440
+  },
+  {
+   "id": "sheet/solaris7-16366-table-0",
+   "title": "Holocaust HOL-SE2 (version 2)",
+   "bytes": 1525
+  },
+  {
+   "id": "sheet/solaris7-16366-table-1",
+   "title": "Holocaust HOL-SE2",
+   "bytes": 1358
+  },
+  {
+   "id": "sheet/solaris7-16368",
+   "title": "Ostscout OTT-PR",
+   "bytes": 1264
+  },
+  {
+   "id": "sheet/solaris7-16370",
+   "title": "Cicada CDA-4A",
+   "bytes": 1296
+  },
+  {
+   "id": "sheet/solaris7-16371",
+   "title": "Cicada CDA-4B",
+   "bytes": 1290
+  },
+  {
+   "id": "sheet/solaris7-16373",
+   "title": "Soviet SVT-01",
+   "bytes": 1225
+  },
+  {
+   "id": "sheet/solaris7-16374",
+   "title": "MIGDE",
+   "bytes": 1209
+  },
+  {
+   "id": "sheet/solaris7-17938",
+   "title": "Lightning Strike JBM-LS4",
+   "bytes": 1488
+  },
+  {
+   "id": "sheet/solaris7-17939",
+   "title": "Locust IIC 10",
+   "bytes": 1195
+  },
+  {
+   "id": "sheet/solaris7-17940",
+   "title": "Zend-hapet JBM-ZH5",
+   "bytes": 1387
+  },
+  {
+   "id": "sheet/solaris7-17943",
+   "title": "Decanus DEC-1D",
+   "bytes": 1313
+  },
+  {
+   "id": "sheet/solaris7-17944",
+   "title": "War Elephant JBM-WE6",
+   "bytes": 1475
+  },
+  {
+   "id": "sheet/solaris7-17945",
+   "title": "Black Hawk Little Mac",
+   "bytes": 1535
+  },
+  {
+   "id": "sheet/solaris7-17947",
+   "title": "Gallowglas Cooper GAL-1GLS",
+   "bytes": 1414
+  },
+  {
+   "id": "sheet/solaris7-17948",
+   "title": "Locust IIC M1-C",
+   "bytes": 1216
+  },
+  {
+   "id": "sheet/solaris7-17950",
+   "title": "Griffin IIC M1-C",
+   "bytes": 1324
+  },
+  {
+   "id": "sheet/solaris7-17952-configuration-alpha",
+   "title": "Oaf oaf-0o Configuration ALPHA",
+   "bytes": 1365
+  },
+  {
+   "id": "sheet/solaris7-17952-configuration-beta",
+   "title": "Oaf oaf-0o Configuration BETA",
+   "bytes": 1317
+  },
+  {
+   "id": "sheet/solaris7-17952-configuration-c",
+   "title": "Oaf oaf-0o Configuration C",
+   "bytes": 1247
+  },
+  {
+   "id": "sheet/solaris7-17952-configuration-prime",
+   "title": "Oaf oaf-0o Prime",
+   "bytes": 1280
+  },
+  {
+   "id": "sheet/solaris7-17954-configuration-alpha",
+   "title": "Fathom FAH-1m Configuration ALPHA",
+   "bytes": 1392
+  },
+  {
+   "id": "sheet/solaris7-17954-configuration-beta",
+   "title": "Fathom FAH-1m Configuration BETA",
+   "bytes": 1457
+  },
+  {
+   "id": "sheet/solaris7-17954-configuration-c",
+   "title": "Fathom FAH-1m Configuration C",
+   "bytes": 1470
+  },
+  {
+   "id": "sheet/solaris7-17954-configuration-delta",
+   "title": "Fathom FAH-1m Configuration DELTA",
+   "bytes": 1529
+  },
+  {
+   "id": "sheet/solaris7-17954-configuration-prime",
+   "title": "Fathom FAH-1m Prime",
+   "bytes": 1477
+  },
+  {
+   "id": "sheet/solaris7-18451",
+   "title": "Forlorn Hope Omega",
+   "bytes": 1156
+  },
+  {
+   "id": "sheet/solaris7-18453",
+   "title": "Marshal MHL-3",
+   "bytes": 1316
+  },
+  {
+   "id": "sheet/solaris7-18454-alternate-a",
+   "title": "Daikyu DAI-01K Configuration A",
+   "bytes": 1381
+  },
+  {
+   "id": "sheet/solaris7-18454-alternate-b",
+   "title": "Daikyu DAI-01K Configuration B",
+   "bytes": 1317
+  },
+  {
+   "id": "sheet/solaris7-18454-alternate-c",
+   "title": "Daikyu DAI-01K Configuration C",
+   "bytes": 1418
+  },
+  {
+   "id": "sheet/solaris7-18454-alternate-d",
+   "title": "Daikyu DAI-01K Configuration D",
+   "bytes": 1350
+  },
+  {
+   "id": "sheet/solaris7-18454-alternate-e",
+   "title": "Daikyu DAI-01K Configuration E",
+   "bytes": 1402
+  },
+  {
+   "id": "sheet/solaris7-18454-primary",
+   "title": "Daikyu DAI-01K Prime",
+   "bytes": 1337
+  },
+  {
+   "id": "sheet/solaris7-18456",
+   "title": "Cutthroat CTH-5T",
+   "bytes": 1433
+  },
+  {
+   "id": "sheet/solaris7-18457",
+   "title": "Ceratops CRT-P5",
+   "bytes": 1226
+  },
+  {
+   "id": "sheet/solaris7-18458",
+   "title": "Numbuh 3.1",
+   "bytes": 1419
+  },
+  {
+   "id": "sheet/solaris7-18459",
+   "title": "Hello Kitty HLK-T4",
+   "bytes": 1328
+  },
+  {
+   "id": "sheet/solaris7-18460",
+   "title": "SHitaki SH-TK1A",
+   "bytes": 1318
+  },
+  {
+   "id": "sheet/solaris7-18461",
+   "title": "Marksman MRK-L",
+   "bytes": 1274
+  },
+  {
+   "id": "sheet/solaris7-18463",
+   "title": "Ballista BL-1T",
+   "bytes": 1200
+  },
+  {
+   "id": "sheet/solaris7-18790",
+   "title": "Mackie 2C",
+   "bytes": 1290
+  },
+  {
+   "id": "sheet/solaris7-18791",
+   "title": "Spider 2C",
+   "bytes": 1383
+  },
+  {
+   "id": "sheet/solaris7-18792",
+   "title": "Maruda 2C",
+   "bytes": 1320
+  },
+  {
+   "id": "sheet/solaris7-18793",
+   "title": "Catapult 2C",
+   "bytes": 1149
+  },
+  {
+   "id": "sheet/solaris7-18794",
+   "title": "Blackjack 2C",
+   "bytes": 1235
+  },
+  {
+   "id": "sheet/solaris7-18795",
+   "title": "Hollander 2C",
+   "bytes": 1313
+  },
+  {
+   "id": "sheet/solaris7-18796",
+   "title": "Wolverine 2C",
+   "bytes": 1301
+  },
+  {
+   "id": "sheet/solaris7-18797-configuration-a",
+   "title": "Apocolypse Configuration A",
+   "bytes": 1259
+  },
+  {
+   "id": "sheet/solaris7-18797-configuration-d",
+   "title": "Apocolypse Configuration D",
+   "bytes": 1394
+  },
+  {
+   "id": "sheet/solaris7-18797-configuration-e",
+   "title": "Apocolypse Configuration E",
+   "bytes": 1319
+  },
+  {
+   "id": "sheet/solaris7-18798-configuration-a",
+   "title": "King Slayer Configuration A",
+   "bytes": 1474
+  },
+  {
+   "id": "sheet/solaris7-18798-configuration-b",
+   "title": "King Slayer Configuration B",
+   "bytes": 1463
+  },
+  {
+   "id": "sheet/solaris7-18798-configuration-c",
+   "title": "King Slayer Configuration C",
+   "bytes": 1493
+  },
+  {
+   "id": "sheet/solaris7-18798-configuration-d",
+   "title": "King Slayer Configuration D",
+   "bytes": 1477
+  },
+  {
+   "id": "sheet/solaris7-18798-configuration-e",
+   "title": "King Slayer Configuration E",
+   "bytes": 1441
+  },
+  {
+   "id": "sheet/solaris7-18799-configuration-a",
+   "title": "Wolf Hound Configuration A",
+   "bytes": 1468
+  },
+  {
+   "id": "sheet/solaris7-18799-configuration-b",
+   "title": "Wolf Hound Configuration B",
+   "bytes": 1558
+  },
+  {
+   "id": "sheet/solaris7-18799-configuration-c",
+   "title": "Wolf Hound Configuration C",
+   "bytes": 1483
+  },
+  {
+   "id": "sheet/solaris7-18799-configuration-d",
+   "title": "Wolf Hound Configuration D",
+   "bytes": 1436
+  },
+  {
+   "id": "sheet/solaris7-18799-configuration-e",
+   "title": "Wolf Hound Configuration E",
+   "bytes": 1422
+  },
+  {
+   "id": "sheet/solaris7-18799-configuration-f",
+   "title": "Wolf Hound Configuration F",
+   "bytes": 1402
+  },
+  {
+   "id": "sheet/solaris7-18799-prime",
+   "title": "Wolf Hound Prime",
+   "bytes": 1469
+  },
+  {
+   "id": "sheet/solaris7-18800-configuration-a",
+   "title": "Fox Hound Configuration A",
+   "bytes": 1347
+  },
+  {
+   "id": "sheet/solaris7-18800-configuration-b",
+   "title": "Fox Hound Configuration B",
+   "bytes": 1332
+  },
+  {
+   "id": "sheet/solaris7-18800-configuration-c",
+   "title": "Fox Hound Configuration C",
+   "bytes": 1375
+  },
+  {
+   "id": "sheet/solaris7-18800-configuration-d",
+   "title": "Fox Hound Configuration D",
+   "bytes": 1422
+  },
+  {
+   "id": "sheet/solaris7-18800-configuration-e",
+   "title": "Fox Hound Configuration E",
+   "bytes": 1358
+  },
+  {
+   "id": "sheet/solaris7-18800-prime",
+   "title": "Fox Hound Prime",
+   "bytes": 1369
+  },
+  {
+   "id": "sheet/solaris7-18801-configuration-a",
+   "title": "Thunder God Configuration A",
+   "bytes": 1281
+  },
+  {
+   "id": "sheet/solaris7-18801-configuration-b",
+   "title": "Thunder God Configuration B",
+   "bytes": 1298
+  },
+  {
+   "id": "sheet/solaris7-18801-prime",
+   "title": "Thunder God Prime",
+   "bytes": 1275
+  },
+  {
+   "id": "sheet/solaris7-18808",
+   "title": "Tora TRA-06",
+   "bytes": 1247
+  },
+  {
+   "id": "sheet/solaris7-18919",
+   "title": "Mammut MAUT-3E",
+   "bytes": 1277
+  },
+  {
+   "id": "sheet/solaris7-18920",
+   "title": "Singe S1N-J",
+   "bytes": 1339
+  },
+  {
+   "id": "sheet/solaris7-18921",
+   "title": "Gatecrasher GTS-C1",
+   "bytes": 1346
+  },
+  {
+   "id": "sheet/solaris7-18922",
+   "title": "Hammerfist HRF-1T",
+   "bytes": 1384
+  },
+  {
+   "id": "sheet/solaris7-18923",
+   "title": "Thresher THS-1R",
+   "bytes": 1441
+  },
+  {
+   "id": "sheet/solaris7-18924",
+   "title": "Thresher THS-3R",
+   "bytes": 1456
+  },
+  {
+   "id": "sheet/solaris7-18925",
+   "title": "Ogre 01-GRR",
+   "bytes": 1390
+  },
+  {
+   "id": "sheet/solaris7-18926",
+   "title": "Ogre 02-GRR",
+   "bytes": 1394
+  },
+  {
+   "id": "sheet/solaris7-18927",
+   "title": "Fireburst CLP-1G",
+   "bytes": 1374
+  },
+  {
+   "id": "sheet/solaris7-18928",
+   "title": "Grinder SNS-T4R",
+   "bytes": 1334
+  },
+  {
+   "id": "sheet/solaris7-18934",
+   "title": "Phoenix Hawk IIC (Seahawk)",
+   "bytes": 1466
+  },
+  {
+   "id": "sheet/solaris7-19370",
+   "title": "Azathoth",
+   "bytes": 1265
+  },
+  {
+   "id": "sheet/solaris7-19373",
+   "title": "Shub-Niggurath",
+   "bytes": 1309
+  },
+  {
+   "id": "sheet/solaris7-19376",
+   "title": "Shadow Hawk I (Snowjeepney Style)",
+   "bytes": 1531
+  },
+  {
+   "id": "sheet/solaris7-19378",
+   "title": "Metal Gear MG-REX",
+   "bytes": 1393
+  },
+  {
+   "id": "sheet/solaris7-2412-a",
+   "title": "Nobori-nin Omni A",
+   "bytes": 1385
+  },
+  {
+   "id": "sheet/solaris7-2412-b",
+   "title": "Nobori-nin Omni B",
+   "bytes": 1345
+  },
+  {
+   "id": "sheet/solaris7-2412-c",
+   "title": "Nobori-nin Omni C",
+   "bytes": 1413
+  },
+  {
+   "id": "sheet/solaris7-2412-prime",
+   "title": "Nobori-nin Omni Prime",
+   "bytes": 1501
+  },
+  {
+   "id": "sheet/solaris7-2416",
+   "title": "Night Hawk NTK-2Q",
+   "bytes": 1181
+  },
+  {
+   "id": "sheet/solaris7-3280",
+   "title": "MilkMech MILK",
+   "bytes": 1245
+  },
+  {
+   "id": "sheet/solaris7-3493",
+   "title": "Flashpoint FPNT-1X",
+   "bytes": 1171
+  },
+  {
+   "id": "sheet/solaris7-414-alpha",
+   "title": "Titan Omni Alpha",
+   "bytes": 1283
+  },
+  {
+   "id": "sheet/solaris7-414-charlie",
+   "title": "Titan Omni Charlie",
+   "bytes": 1414
+  },
+  {
+   "id": "sheet/solaris7-414-lyran-2",
+   "title": "Titan Omni Lyran 2",
+   "bytes": 1223
+  },
+  {
+   "id": "sheet/solaris7-425-charlie",
+   "title": "Rattlesnake Omni Charlie",
+   "bytes": 1377
+  },
+  {
+   "id": "sheet/solaris7-427",
+   "title": "Tarantula II LQ-1",
+   "bytes": 1380
+  },
+  {
+   "id": "sheet/solaris7-4718",
+   "title": "Sasha SIGB-SSH",
+   "bytes": 1382
+  },
+  {
+   "id": "sheet/solaris7-5801",
+   "title": "Dirge DR5-G43",
+   "bytes": 1455
+  },
+  {
+   "id": "sheet/solaris7-8268",
+   "title": "Teufel TEF-1L",
+   "bytes": 1177
+  },
+  {
+   "id": "sheet/solaris7-9354",
+   "title": "Peng TJS-1HP",
+   "bytes": 1143
+  },
+  {
+   "id": "sheet/solaris7-9872",
+   "title": "Arctic Wolf Y",
+   "bytes": 1473
+  },
+  {
+   "id": "sheet/solaris7-9876",
+   "title": "Snow Crab CR-A8",
+   "bytes": 1247
+  },
+  {
+   "id": "sheet/solaris7-9877",
+   "title": "Haste HAS-TE",
+   "bytes": 1247
+  },
+  {
+   "id": "sheet/solaris7-9879",
+   "title": "Creme de Menthe GHR-7c",
+   "bytes": 1614
+  },
+  {
+   "id": "sheet/solaris7-file-acer938",
+   "title": "Acer",
+   "bytes": 1444
+  },
+  {
+   "id": "sheet/solaris7-file-apoc3781",
+   "title": "Apoc ZS",
+   "bytes": 1348
+  },
+  {
+   "id": "sheet/solaris7-file-attila1288",
+   "title": "Attila",
+   "bytes": 1328
+  },
+  {
+   "id": "sheet/solaris7-file-backfire6445",
+   "title": "Backfire BKF-2A",
+   "bytes": 1370
+  },
+  {
+   "id": "sheet/solaris7-file-bahamut1871",
+   "title": "Bahamut BAH-M0T",
+   "bytes": 1246
+  },
+  {
+   "id": "sheet/solaris7-file-buzzsaw1841",
+   "title": "Buzzsaw BSL-1A",
+   "bytes": 1221
+  },
+  {
+   "id": "sheet/solaris7-file-cfn-2a6331",
+   "title": "Chieftain CFN-2A",
+   "bytes": 1378
+  },
+  {
+   "id": "sheet/solaris7-file-coyote3782",
+   "title": "Coyote S",
+   "bytes": 1143
+  },
+  {
+   "id": "sheet/solaris7-file-dauntless6529",
+   "title": "Dauntless DLS-2A",
+   "bytes": 1320
+  },
+  {
+   "id": "sheet/solaris7-file-dharaaona6714",
+   "title": "Dharaaona DAA-2MK (version 2)",
+   "bytes": 1327
+  },
+  {
+   "id": "sheet/solaris7-file-dogfish4241",
+   "title": "dogfish",
+   "bytes": 1300
+  },
+  {
+   "id": "sheet/solaris7-file-ferropecker4884",
+   "title": "Ferropecker",
+   "bytes": 1435
+  },
+  {
+   "id": "sheet/solaris7-file-flanker6446",
+   "title": "Flanker FLK-2A",
+   "bytes": 1349
+  },
+  {
+   "id": "sheet/solaris7-file-flare-baseline2217",
+   "title": "Flare Baseline FLARE-B155",
+   "bytes": 1401
+  },
+  {
+   "id": "sheet/solaris7-file-flogger6527",
+   "title": "Flogger FLG-2A",
+   "bytes": 1467
+  },
+  {
+   "id": "sheet/solaris7-file-foxbat6509",
+   "title": "Foxbat FXB-2A",
+   "bytes": 1391
+  },
+  {
+   "id": "sheet/solaris7-file-frogfoot6513",
+   "title": "Frogfoot FGT-2A",
+   "bytes": 1301
+  },
+  {
+   "id": "sheet/solaris7-file-gant6514",
+   "title": "Gant GNT-2A",
+   "bytes": 1142
+  },
+  {
+   "id": "sheet/solaris7-file-gaussome6287",
+   "title": "Gaussome GWS-1M",
+   "bytes": 1297
+  },
+  {
+   "id": "sheet/solaris7-file-gauzilla3095",
+   "title": "Gauzzilla Gaz-G1",
+   "bytes": 1352
+  },
+  {
+   "id": "sheet/solaris7-file-gishi1876",
+   "title": "Gishi GS-1T",
+   "bytes": 1270
+  },
+  {
+   "id": "sheet/solaris7-file-gunner1834",
+   "title": "Gunner",
+   "bytes": 1159
+  },
+  {
+   "id": "sheet/solaris7-file-gunsmoke2467",
+   "title": "Gunsmoke GNSMK-1",
+   "bytes": 1384
+  },
+  {
+   "id": "sheet/solaris7-file-gunter1129",
+   "title": "Gunter",
+   "bytes": 1333
+  },
+  {
+   "id": "sheet/solaris7-file-harricane6429",
+   "title": "Harricane HRC-2A",
+   "bytes": 1606
+  },
+  {
+   "id": "sheet/solaris7-file-headstrong1304",
+   "title": "HeadStrong HDSTG-NX01",
+   "bytes": 1270
+  },
+  {
+   "id": "sheet/solaris7-file-hyperion13",
+   "title": "Hyperion HYP-02",
+   "bytes": 1315
+  },
+  {
+   "id": "sheet/solaris7-file-insinerator6213",
+   "title": "InSinerator AS7-INS",
+   "bytes": 1313
+  },
+  {
+   "id": "sheet/solaris7-file-ironclad6713",
+   "title": "Ironclad ICD-7U",
+   "bytes": 1417
+  },
+  {
+   "id": "sheet/solaris7-file-lord4239",
+   "title": "MW3 class LORD",
+   "bytes": 1342
+  },
+  {
+   "id": "sheet/solaris7-file-mangler485",
+   "title": "Mangler",
+   "bytes": 1304
+  },
+  {
+   "id": "sheet/solaris7-file-meganova309",
+   "title": "Meganova 2",
+   "bytes": 1194
+  },
+  {
+   "id": "sheet/solaris7-file-mini-marauder437",
+   "title": "Mini-Marauder MN-MAD-1R",
+   "bytes": 1442
+  },
+  {
+   "id": "sheet/solaris7-file-muertos1548",
+   "title": "Muertos Prime",
+   "bytes": 1265
+  },
+  {
+   "id": "sheet/solaris7-file-muscle922",
+   "title": "Muscle MSCL 1",
+   "bytes": 1457
+  },
+  {
+   "id": "sheet/solaris7-file-pilot-killer2002",
+   "title": "PK1 Pilot Killer",
+   "bytes": 1318
+  },
+  {
+   "id": "sheet/solaris7-file-pulsator581",
+   "title": "Pulsator",
+   "bytes": 1492
+  },
+  {
+   "id": "sheet/solaris7-file-pulsator583",
+   "title": "Pulsator PLS70",
+   "bytes": 1478
+  },
+  {
+   "id": "sheet/solaris7-file-raichu2010",
+   "title": "Raichu RAI-U-1",
+   "bytes": 1393
+  },
+  {
+   "id": "sheet/solaris7-file-rain-of-fire2001",
+   "title": "Rain of Fire ROF-C3",
+   "bytes": 1423
+  },
+  {
+   "id": "sheet/solaris7-file-ram5913",
+   "title": "Ram RM-11",
+   "bytes": 1306
+  },
+  {
+   "id": "sheet/solaris7-file-retsnom2603",
+   "title": "Retsnom RNM-45",
+   "bytes": 1270
+  },
+  {
+   "id": "sheet/solaris7-file-soviet4505",
+   "title": "Soviet SVT-3P",
+   "bytes": 1208
+  },
+  {
+   "id": "sheet/solaris7-file-spitfire6431",
+   "title": "Spitfire SPF-2A",
+   "bytes": 1493
+  },
+  {
+   "id": "sheet/solaris7-file-spy2452",
+   "title": "SPY - Black Coyote Prototype",
+   "bytes": 1285
+  },
+  {
+   "id": "sheet/solaris7-file-tormentor6433",
+   "title": "Tormentor TOM-2A1",
+   "bytes": 1480
+  },
+  {
+   "id": "sheet/solaris7-file-triceratops3039",
+   "title": "Triceratops",
+   "bytes": 1512
+  },
+  {
+   "id": "sheet/solaris7-file-wallaby6516",
+   "title": "Wallaby WLB-2A",
+   "bytes": 1208
+  },
+  {
+   "id": "sheet/solaris7-file-warhorse6517",
+   "title": "Warhorse WRH-2A",
+   "bytes": 1335
+  },
+  {
+   "id": "sheet/solaris7-file-whizer780",
+   "title": "Whizer A",
+   "bytes": 1506
+  },
+  {
+   "id": "sheet/solaris7-file-widowmaker5971",
+   "title": "Widowmaker",
+   "bytes": 1230
+  },
+  {
+   "id": "sheet/solaris7-file-zues817",
+   "title": "Zeus SOW-mod",
+   "bytes": 1326
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1580",
+   "title": "Tank, Light Multi-role Ranger",
+   "bytes": 541
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1847-a",
+   "title": "Hecate A",
+   "bytes": 509
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1847-b",
+   "title": "Hecate B",
+   "bytes": 524
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1847-c",
+   "title": "Hecate C",
+   "bytes": 606
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1847-d",
+   "title": "Hecate D",
+   "bytes": 447
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1847-e",
+   "title": "Hecate E",
+   "bytes": 431
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1847-f",
+   "title": "Hecate F",
+   "bytes": 545
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1847-prime",
+   "title": "Hecate Prime",
+   "bytes": 536
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1848-a",
+   "title": "Chiron A",
+   "bytes": 439
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1848-b",
+   "title": "Chiron B",
+   "bytes": 604
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1848-c",
+   "title": "Chiron C",
+   "bytes": 510
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1848-d",
+   "title": "Chiron D",
+   "bytes": 502
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1848-e",
+   "title": "Chiron E",
+   "bytes": 608
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1848-e2",
+   "title": "Chiron E2",
+   "bytes": 608
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1848-prime",
+   "title": "Chiron Prime",
+   "bytes": 538
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1850-a",
+   "title": "Artemis A",
+   "bytes": 441
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1850-b",
+   "title": "Artemis B",
+   "bytes": 606
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1850-c",
+   "title": "Artemis C",
+   "bytes": 512
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1850-d",
+   "title": "Artemis D",
+   "bytes": 504
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1850-e",
+   "title": "Artemis E",
+   "bytes": 544
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1850-e2",
+   "title": "Artemis E2",
+   "bytes": 544
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1850-prime",
+   "title": "Artemis Prime",
+   "bytes": 540
+  },
+  {
+   "id": "sheet/solaris7-vehicle-2021",
+   "title": "Vedette Refit",
+   "bytes": 696
+  },
+  {
+   "id": "sheet/solaris7-vehicle-2171",
+   "title": "Weasel (Scout Car) WES-H-5C",
+   "bytes": 479
+  },
+  {
+   "id": "sheet/solaris7-vehicle-2172",
+   "title": "Bannock BNC-V-3C (Turretless Variant)",
+   "bytes": 458
+  },
+  {
+   "id": "sheet/solaris7-vehicle-2188",
+   "title": "Bull BU-2B",
+   "bytes": 515
+  },
+  {
+   "id": "sheet/solaris7-vehicle-2193-pegasus",
+   "title": "S-Series Hovertank Pegasus",
+   "bytes": 626
+  },
+  {
+   "id": "sheet/solaris7-vehicle-2193-regulator",
+   "title": "S-Series Hovertank Regulator",
+   "bytes": 471
+  },
+  {
+   "id": "sheet/solaris7-vehicle-2193-saladin",
+   "title": "S-Series Hovertank Saladin",
+   "bytes": 499
+  },
+  {
+   "id": "sheet/solaris7-vehicle-2193-saracen",
+   "title": "S-Series Hovertank Saracen",
+   "bytes": 576
+  },
+  {
+   "id": "sheet/solaris7-vehicle-2193-scimitar",
+   "title": "S-Series Hovertank Scimitar",
+   "bytes": 559
+  },
+  {
+   "id": "sheet/solaris7-vehicle-2237",
+   "title": "PanzerIV PZKF-F",
+   "bytes": 493
+  },
+  {
+   "id": "sheet/solaris7-vehicle-2238",
+   "title": "PanzerIII PZKF-H",
+   "bytes": 490
+  },
+  {
+   "id": "site/pleiades",
+   "title": "Pleiades Mechworks: the posts",
+   "bytes": 122013
+  },
+  {
+   "id": "site/sampson",
+   "title": "Sampson Mechanized Industries",
+   "bytes": 79818
+  }
+ ]
+}

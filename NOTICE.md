@@ -1,0 +1,21 @@
+# Notice
+
+This repository has no license of its own for the fan works in it. They remain the property of their authors, and
+publishing them here gives nobody else permission to reuse them.
+
+- **Solaris7** (`armory/`, `sheet/`, `bay/`, `list/`): from the old Solaris7 site, its forum and the Internet Archive's
+  copies of them. No reuse permission was found. Each sheet links to the archived page or file it was read from.
+- **Sampson Mechanized Industries** (`site/sampson.json`): by Nic and Chris, with designs by others who are named in
+  their entries. The text is as printed, with its spelling corrected.
+- **Pleiades Mechworks** (`site/pleiades.json`): the text of the posts by u/PleiadesMechworks on r/NormalBattletech,
+  used with the author's permission under
+  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Each entry names its post. The stat tables and play
+  rules are left out, the replies have a short heading of ours, and a note in square brackets marks the two places
+  where a post's own sentence breaks off.
+- **Other sites** (`lead/`): only the titles of the works found there.
+
+BattleTech, BattleMech and 'Mech are trademarks of The Topps Company, Inc. This is an unofficial fan project. It is not
+affiliated with or endorsed by the owners of BattleTech.
+
+To have your name changed, an entry corrected or your work taken down,
+[open a request](https://github.com/salvage-rights-archive/salvage-rights/issues/new?template=rights.yml).
