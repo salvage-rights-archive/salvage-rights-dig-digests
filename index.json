@@ -59,12 +59,12 @@
   {
    "id": "armory/new-1034",
    "title": "Alliance Aerospace",
-   "bytes": 246
+   "bytes": 1547
   },
   {
    "id": "armory/new-1035",
    "title": "Portland Aerospace Research Technologies Inc.(PART Inc.)",
-   "bytes": 1194
+   "bytes": 5239
   },
   {
    "id": "armory/new-104",
@@ -154,7 +154,7 @@
   {
    "id": "armory/new-1100",
    "title": "Cuthbert Commonality Defence Force",
-   "bytes": 9268
+   "bytes": 11167
   },
   {
    "id": "armory/new-111",
@@ -259,7 +259,7 @@
   {
    "id": "armory/new-1299",
    "title": "ViMH Designs",
-   "bytes": 988
+   "bytes": 1936
   },
   {
    "id": "armory/new-1322",
@@ -289,7 +289,7 @@
   {
    "id": "armory/new-1397",
    "title": "Miscellanious UnJunk",
-   "bytes": 22530
+   "bytes": 32519
   },
   {
    "id": "armory/new-1414",
@@ -424,12 +424,12 @@
   {
    "id": "armory/new-16",
    "title": "MadDragon Modifications",
-   "bytes": 3259
+   "bytes": 6393
   },
   {
    "id": "armory/new-1610",
    "title": "Draconis mech works",
-   "bytes": 99724
+   "bytes": 145321
   },
   {
    "id": "armory/new-1618",
@@ -449,7 +449,7 @@
   {
    "id": "armory/new-1644",
    "title": "StarCorp Advanced Battlemech Division",
-   "bytes": 22740
+   "bytes": 34423
   },
   {
    "id": "armory/new-1661",
@@ -519,7 +519,7 @@
   {
    "id": "armory/new-1744",
    "title": "Skilpadde Armory Inc.",
-   "bytes": 8247
+   "bytes": 10245
   },
   {
    "id": "armory/new-1746",
@@ -559,7 +559,7 @@
   {
    "id": "armory/new-1788",
    "title": "Northwind Armour Solutions",
-   "bytes": 30156
+   "bytes": 57083
   },
   {
    "id": "armory/new-1789",
@@ -579,7 +579,7 @@
   {
    "id": "armory/new-1798",
    "title": "Strelkovy Armour Works",
-   "bytes": 17354
+   "bytes": 34830
   },
   {
    "id": "armory/new-1803",
@@ -654,7 +654,7 @@
   {
    "id": "armory/new-1939",
    "title": "Taurus Military Industries",
-   "bytes": 3666
+   "bytes": 4657
   },
   {
    "id": "armory/new-194",
@@ -734,7 +734,7 @@
   {
    "id": "armory/new-2368",
    "title": "Those Damned Scallywags!!!",
-   "bytes": 954
+   "bytes": 1730
   },
   {
    "id": "armory/new-2369",
@@ -929,7 +929,7 @@
   {
    "id": "armory/new-400",
    "title": "Celsius Engineering",
-   "bytes": 90329
+   "bytes": 161814
   },
   {
    "id": "armory/new-401",
@@ -944,7 +944,7 @@
   {
    "id": "armory/new-42",
    "title": "Kronos Battle Systems [KBS]",
-   "bytes": 1538
+   "bytes": 3653
   },
   {
    "id": "armory/new-447",
@@ -1029,7 +1029,7 @@
   {
    "id": "armory/new-545",
    "title": "Hannover Mekwerken",
-   "bytes": 15914
+   "bytes": 39484
   },
   {
    "id": "armory/new-569",
@@ -1049,7 +1049,7 @@
   {
    "id": "armory/new-58",
    "title": "Clan New Technology Forum",
-   "bytes": 6555
+   "bytes": 17923
   },
   {
    "id": "armory/new-586",
@@ -1209,7 +1209,7 @@
   {
    "id": "armory/new-711",
    "title": "Dionysus Light Industries (DLI)",
-   "bytes": 8752
+   "bytes": 18427
   },
   {
    "id": "armory/new-759",
@@ -1219,7 +1219,7 @@
   {
    "id": "armory/new-761",
    "title": "New Terran Republic Military forces",
-   "bytes": 5758
+   "bytes": 19030
   },
   {
    "id": "armory/new-765",
@@ -1239,7 +1239,7 @@
   {
    "id": "armory/new-771",
    "title": "Lonely Coyote Stables",
-   "bytes": 73029
+   "bytes": 74321
   },
   {
    "id": "armory/new-772",
@@ -1394,7 +1394,7 @@
   {
    "id": "armory/new-898",
    "title": "AHML-K9 Design Innovations",
-   "bytes": 9760
+   "bytes": 23016
   },
   {
    "id": "armory/new-903",
@@ -1464,7 +1464,7 @@
   {
    "id": "armory/new-948",
    "title": "Stormwind Heavy Industries.",
-   "bytes": 5197
+   "bytes": 13968
   },
   {
    "id": "armory/new-951",
@@ -1479,7 +1479,7 @@
   {
    "id": "armory/new-958",
    "title": "Mech Origins Database",
-   "bytes": 41221
+   "bytes": 92430
   },
   {
    "id": "armory/new-960",
@@ -2029,7 +2029,7 @@
   {
    "id": "armory/old-1429",
    "title": "Ghost Bear Scientist & Technician Castes",
-   "bytes": 5966
+   "bytes": 17764
   },
   {
    "id": "armory/old-1434",
@@ -2079,7 +2079,7 @@
   {
    "id": "armory/old-1465",
    "title": "Akira Industries",
-   "bytes": 5291
+   "bytes": 8249
   },
   {
    "id": "armory/old-1468",
@@ -2269,7 +2269,7 @@
   {
    "id": "armory/old-1554",
    "title": "Asgard Armor",
-   "bytes": 1704
+   "bytes": 5255
   },
   {
    "id": "armory/old-1557",
@@ -2374,7 +2374,7 @@
   {
    "id": "armory/old-1591",
    "title": "Advanced Wolf Omni Design Bureau",
-   "bytes": 2191
+   "bytes": 6403
   },
   {
    "id": "armory/old-1592",
@@ -2904,7 +2904,7 @@
   {
    "id": "armory/old-703",
    "title": "Night Hawk Industries",
-   "bytes": 1608
+   "bytes": 6003
   },
   {
    "id": "armory/old-704",
@@ -3989,7 +3989,7 @@
   {
    "id": "sheet/solaris7-10322-prime",
    "title": "Marauder MAD-10A Prime",
-   "bytes": 1325
+   "bytes": 19425
   },
   {
    "id": "sheet/solaris7-1078",
@@ -4059,7 +4059,7 @@
   {
    "id": "sheet/solaris7-12182-prime",
    "title": "Sand Devil Omni Prime",
-   "bytes": 1426
+   "bytes": 17279
   },
   {
    "id": "sheet/solaris7-12183-configuration-a",
@@ -4099,7 +4099,7 @@
   {
    "id": "sheet/solaris7-12183-prime",
    "title": "Desert Tiger Omni Prime",
-   "bytes": 1411
+   "bytes": 20641
   },
   {
    "id": "sheet/solaris7-12187-configuration-a",
@@ -4139,7 +4139,7 @@
   {
    "id": "sheet/solaris7-12187-prime",
    "title": "Goliath Scorpion Omni Prime",
-   "bytes": 1370
+   "bytes": 21299
   },
   {
    "id": "sheet/solaris7-12188-configuration-a",
@@ -4164,7 +4164,7 @@
   {
    "id": "sheet/solaris7-12188-prime",
    "title": "Dune Stalker Omni Prime",
-   "bytes": 1430
+   "bytes": 16608
   },
   {
    "id": "sheet/solaris7-12189",
@@ -4219,7 +4219,7 @@
   {
    "id": "sheet/solaris7-12191-prime",
    "title": "Ghost Moth Prime",
-   "bytes": 1375
+   "bytes": 13186
   },
   {
    "id": "sheet/solaris7-12195",
@@ -4234,7 +4234,7 @@
   {
    "id": "sheet/solaris7-12197",
    "title": "Sunder SD2-O (Scourge Variant)",
-   "bytes": 1436
+   "bytes": 5364
   },
   {
    "id": "sheet/solaris7-12531",
@@ -4279,7 +4279,7 @@
   {
    "id": "sheet/solaris7-14496-primary",
    "title": "Executioner EXC-1S Prime",
-   "bytes": 1334
+   "bytes": 19351
   },
   {
    "id": "sheet/solaris7-14505",
@@ -4319,7 +4319,7 @@
   {
    "id": "sheet/solaris7-14506-primary",
    "title": "Night Gyr NGR-1M Prime",
-   "bytes": 1400
+   "bytes": 18327
   },
   {
    "id": "sheet/solaris7-14507",
@@ -4364,7 +4364,7 @@
   {
    "id": "sheet/solaris7-14508-prime",
    "title": "Cross Bow CSB-1O Prime",
-   "bytes": 1355
+   "bytes": 16980
   },
   {
    "id": "sheet/solaris7-14509-alternate-a",
@@ -4404,7 +4404,7 @@
   {
    "id": "sheet/solaris7-14509-primary",
    "title": "Thor THR-1S Prime",
-   "bytes": 1362
+   "bytes": 19949
   },
   {
    "id": "sheet/solaris7-14513-alternate-a",
@@ -4439,7 +4439,7 @@
   {
    "id": "sheet/solaris7-14513-primary",
    "title": "Marauder MAD-7O Prime",
-   "bytes": 1413
+   "bytes": 17497
   },
   {
    "id": "sheet/solaris7-14617",
@@ -4449,7 +4449,7 @@
   {
    "id": "sheet/solaris7-14623-configuration-hurt",
    "title": "Code Monkey Configuration Hurt",
-   "bytes": 1303
+   "bytes": 3616
   },
   {
    "id": "sheet/solaris7-14624",
@@ -4499,7 +4499,7 @@
   {
    "id": "sheet/solaris7-15074-primary",
    "title": "Lao Hu LHU-3L Prime",
-   "bytes": 1298
+   "bytes": 12251
   },
   {
    "id": "sheet/solaris7-15075",
@@ -4599,7 +4599,7 @@
   {
    "id": "sheet/solaris7-15116-prime",
    "title": "Pisces PIC-XII Prime",
-   "bytes": 1397
+   "bytes": 10997
   },
   {
    "id": "sheet/solaris7-15665",
@@ -4654,7 +4654,7 @@
   {
    "id": "sheet/solaris7-16361-primary",
    "title": "Orion II ON3-M Prime",
-   "bytes": 1362
+   "bytes": 15940
   },
   {
    "id": "sheet/solaris7-16362",
@@ -4663,13 +4663,13 @@
   },
   {
    "id": "sheet/solaris7-16366-table-0",
-   "title": "Holocaust HOL-SE2 (version 2)",
-   "bytes": 1525
+   "title": "Holocaust HOL-SE2 Inferno",
+   "bytes": 1521
   },
   {
    "id": "sheet/solaris7-16366-table-1",
-   "title": "Holocaust HOL-SE2",
-   "bytes": 1358
+   "title": "Holocaust HOL-SE2 F.S.",
+   "bytes": 8229
   },
   {
    "id": "sheet/solaris7-16368",
@@ -4759,7 +4759,7 @@
   {
    "id": "sheet/solaris7-17952-configuration-prime",
    "title": "Oaf oaf-0o Prime",
-   "bytes": 1280
+   "bytes": 11742
   },
   {
    "id": "sheet/solaris7-17954-configuration-alpha",
@@ -4784,7 +4784,7 @@
   {
    "id": "sheet/solaris7-17954-configuration-prime",
    "title": "Fathom FAH-1m Prime",
-   "bytes": 1477
+   "bytes": 9723
   },
   {
    "id": "sheet/solaris7-18451",
@@ -4824,7 +4824,7 @@
   {
    "id": "sheet/solaris7-18454-primary",
    "title": "Daikyu DAI-01K Prime",
-   "bytes": 1337
+   "bytes": 14621
   },
   {
    "id": "sheet/solaris7-18456",
@@ -4899,7 +4899,7 @@
   {
    "id": "sheet/solaris7-18797-configuration-a",
    "title": "Apocolypse Configuration A",
-   "bytes": 1259
+   "bytes": 9199
   },
   {
    "id": "sheet/solaris7-18797-configuration-d",
@@ -4914,7 +4914,7 @@
   {
    "id": "sheet/solaris7-18798-configuration-a",
    "title": "King Slayer Configuration A",
-   "bytes": 1474
+   "bytes": 13810
   },
   {
    "id": "sheet/solaris7-18798-configuration-b",
@@ -4969,7 +4969,7 @@
   {
    "id": "sheet/solaris7-18799-prime",
    "title": "Wolf Hound Prime",
-   "bytes": 1469
+   "bytes": 16843
   },
   {
    "id": "sheet/solaris7-18800-configuration-a",
@@ -4999,7 +4999,7 @@
   {
    "id": "sheet/solaris7-18800-prime",
    "title": "Fox Hound Prime",
-   "bytes": 1369
+   "bytes": 10126
   },
   {
    "id": "sheet/solaris7-18801-configuration-a",
@@ -5014,7 +5014,7 @@
   {
    "id": "sheet/solaris7-18801-prime",
    "title": "Thunder God Prime",
-   "bytes": 1275
+   "bytes": 8025
   },
   {
    "id": "sheet/solaris7-18808",
@@ -5114,7 +5114,7 @@
   {
    "id": "sheet/solaris7-2412-prime",
    "title": "Nobori-nin Omni Prime",
-   "bytes": 1501
+   "bytes": 11435
   },
   {
    "id": "sheet/solaris7-2416",
@@ -5134,7 +5134,7 @@
   {
    "id": "sheet/solaris7-414-alpha",
    "title": "Titan Omni Alpha",
-   "bytes": 1283
+   "bytes": 9008
   },
   {
    "id": "sheet/solaris7-414-charlie",
@@ -5149,7 +5149,7 @@
   {
    "id": "sheet/solaris7-425-charlie",
    "title": "Rattlesnake Omni Charlie",
-   "bytes": 1377
+   "bytes": 5389
   },
   {
    "id": "sheet/solaris7-427",
@@ -5195,6 +5195,26 @@
    "id": "sheet/solaris7-9879",
    "title": "Creme de Menthe GHR-7c",
    "bytes": 1614
+  },
+  {
+   "id": "sheet/solaris7-fighter-552",
+   "title": "Revenant RVM-TR",
+   "bytes": 1046
+  },
+  {
+   "id": "sheet/solaris7-fighter-607-prime",
+   "title": "Ute Prime",
+   "bytes": 3930
+  },
+  {
+   "id": "sheet/solaris7-fighter-608-prime",
+   "title": "Comanche Prime",
+   "bytes": 4734
+  },
+  {
+   "id": "sheet/solaris7-fighter-697-dfc-pp-atmosphere",
+   "title": "Defiance DFC-PP Atmosphere",
+   "bytes": 2229
   },
   {
    "id": "sheet/solaris7-file-acer938",
@@ -5364,7 +5384,7 @@
   {
    "id": "sheet/solaris7-file-muertos1548",
    "title": "Muertos Prime",
-   "bytes": 1265
+   "bytes": 4445
   },
   {
    "id": "sheet/solaris7-file-muscle922",
@@ -5494,7 +5514,7 @@
   {
    "id": "sheet/solaris7-vehicle-1847-prime",
    "title": "Hecate Prime",
-   "bytes": 536
+   "bytes": 6801
   },
   {
    "id": "sheet/solaris7-vehicle-1848-a",
@@ -5529,7 +5549,7 @@
   {
    "id": "sheet/solaris7-vehicle-1848-prime",
    "title": "Chiron Prime",
-   "bytes": 538
+   "bytes": 7045
   },
   {
    "id": "sheet/solaris7-vehicle-1850-a",
@@ -5564,7 +5584,7 @@
   {
    "id": "sheet/solaris7-vehicle-1850-prime",
    "title": "Artemis Prime",
-   "bytes": 540
+   "bytes": 7474
   },
   {
    "id": "sheet/solaris7-vehicle-2021",
@@ -5589,7 +5609,7 @@
   {
    "id": "sheet/solaris7-vehicle-2193-pegasus",
    "title": "S-Series Hovertank Pegasus",
-   "bytes": 626
+   "bytes": 5183
   },
   {
    "id": "sheet/solaris7-vehicle-2193-regulator",
