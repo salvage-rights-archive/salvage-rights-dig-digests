@@ -3902,6 +3902,11 @@
    "bytes": 47230
   },
   {
+   "id": "list/solaris7-weapons",
+   "title": "Solaris7 Custom Weaponry",
+   "bytes": 271057
+  },
+  {
    "id": "sheet/solaris7-10008",
    "title": "Battlemaster BLR-3D",
    "bytes": 1289
