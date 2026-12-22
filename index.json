@@ -3249,7 +3249,7 @@
   {
    "id": "bay/luxan",
    "title": "Luxan, Solaris7",
-   "bytes": 5979
+   "bytes": 6416
   },
   {
    "id": "bay/lycaon",
@@ -3299,7 +3299,7 @@
   {
    "id": "bay/prince",
    "title": "Prince, Solaris7",
-   "bytes": 12622
+   "bytes": 13457
   },
   {
    "id": "bay/prometheus-fire",
@@ -5427,6 +5427,11 @@
    "bytes": 28753
   },
   {
+   "id": "sheet/solaris7-bay-exterminator-ext-xx",
+   "title": "Exterminator EXT-XX",
+   "bytes": 1880
+  },
+  {
    "id": "sheet/solaris7-bay-francisca",
    "title": "Francisca FRC-5A",
    "bytes": 1243
@@ -5555,6 +5560,11 @@
    "id": "sheet/solaris7-bay-linebacker-iii-1-prime",
    "title": "Linebacker III Prime",
    "bytes": 19658
+  },
+  {
+   "id": "sheet/solaris7-bay-magnetar",
+   "title": "Magnetar",
+   "bytes": 1642
   },
   {
    "id": "sheet/solaris7-bay-mara-mar-2x-an-experiment-in-vspls-and-tsm",
@@ -5692,9 +5702,49 @@
    "bytes": 1323
   },
   {
+   "id": "sheet/solaris7-bay-prince-s-goofy-ideas-republic-of-the-sphere-mechs-1",
+   "title": "Marauder II MAD-9R",
+   "bytes": 1834
+  },
+  {
+   "id": "sheet/solaris7-bay-prince-s-goofy-ideas-republic-of-the-sphere-mechs-2",
+   "title": "Nyx NX-120",
+   "bytes": 1669
+  },
+  {
    "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-1",
    "title": "Atlas AS9-D",
    "bytes": 1582
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-2-alternate-configuration-a",
+   "title": "Annihilator IIC Configuration A",
+   "bytes": 1560
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-2-alternate-configuration-b",
+   "title": "Annihilator IIC Configuration B",
+   "bytes": 1561
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-2-alternate-configuration-c",
+   "title": "Annihilator IIC Configuration C",
+   "bytes": 1620
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-2-alternate-configuration-d",
+   "title": "Annihilator IIC Configuration D",
+   "bytes": 1587
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-2-alternate-configuration-e",
+   "title": "Annihilator IIC Configuration E",
+   "bytes": 1608
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-2-configuration-prime",
+   "title": "Annihilator IIC Prime",
+   "bytes": 21861
   },
   {
    "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-3",
@@ -5702,14 +5752,49 @@
    "bytes": 1661
   },
   {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-4",
+   "title": "Indefatigable IN-30D",
+   "bytes": 1904
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-5",
+   "title": "Interdictor LAM I-0X-LAM",
+   "bytes": 1622
+  },
+  {
    "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-6",
    "title": "Urbanmech UM-R81",
    "bytes": 1583
   },
   {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-7-alternate-configuration-a",
+   "title": "Incubus X Configuration A",
+   "bytes": 1706
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-7-alternate-configuration-b",
+   "title": "Incubus X Configuration B",
+   "bytes": 1759
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-7-alternate-configuration-c",
+   "title": "Incubus X Configuration C",
+   "bytes": 1669
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-7-configuration-prime",
+   "title": "Incubus X Prime",
+   "bytes": 9842
+  },
+  {
    "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-8",
    "title": "Commando COM-5N",
    "bytes": 1634
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-9",
+   "title": "Commando COM-9AX",
+   "bytes": 1649
   },
   {
    "id": "sheet/solaris7-bay-prominence-prm-2c",
@@ -5742,9 +5827,19 @@
    "bytes": 1399
   },
   {
+   "id": "sheet/solaris7-bay-stalker-ii-competition",
+   "title": "Stalker II STK-10A",
+   "bytes": 1842
+  },
+  {
    "id": "sheet/solaris7-bay-stalker-ii-stk-10m",
    "title": "Stalker II STK-10M",
    "bytes": 1447
+  },
+  {
+   "id": "sheet/solaris7-bay-stalker-ii-stk-10q",
+   "title": "Stalker II STK-10Q",
+   "bytes": 1386
   },
   {
    "id": "sheet/solaris7-bay-stalker-ii-stk-9d",
@@ -5785,6 +5880,11 @@
    "id": "sheet/solaris7-bay-the-awesome-ii",
    "title": "Awesome II Gods Mistake",
    "bytes": 1493
+  },
+  {
+   "id": "sheet/solaris7-bay-the-platform-004-acolyte",
+   "title": "Acolye PL004",
+   "bytes": 1184
   },
   {
    "id": "sheet/solaris7-bay-tro-3050-refit-guide-1",
@@ -5860,6 +5960,11 @@
    "id": "sheet/solaris7-bay-tulpar-s",
    "title": "Tulpar S",
    "bytes": 1424
+  },
+  {
+   "id": "sheet/solaris7-bay-urbanmech-iii",
+   "title": "UrbanMech III UM-R300",
+   "bytes": 1525
   },
   {
    "id": "sheet/solaris7-bay-uziel-uzl-4s",
@@ -5969,7 +6074,12 @@
   {
    "id": "sheet/solaris7-bay-wolf-redesigns-of-solaris-7-dueling-mechs-2",
    "title": "Koto IIC",
-   "bytes": 1541
+   "bytes": 1317
+  },
+  {
+   "id": "sheet/solaris7-bay-wolf-redesigns-of-solaris-7-dueling-mechs-3",
+   "title": "Werewolf WER-LF-006c",
+   "bytes": 1616
   },
   {
    "id": "sheet/solaris7-bay-wolfhound-iic-3",
