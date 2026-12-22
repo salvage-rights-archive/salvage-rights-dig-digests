@@ -3389,7 +3389,7 @@
   {
    "id": "bay/wolfcannon",
    "title": "wolfcannon, Solaris7",
-   "bytes": 1463
+   "bytes": 1479
   },
   {
    "id": "bay/yeden",
@@ -5395,6 +5395,11 @@
    "id": "sheet/solaris7-bay-devastator-dvs-1lbx",
    "title": "Devastator DVS-1LBX",
    "bytes": 1461
+  },
+  {
+   "id": "sheet/solaris7-bay-devonshire",
+   "title": "Devonshire",
+   "bytes": 8459
   },
   {
    "id": "sheet/solaris7-bay-disgruntled-reptilian-amalgamated-designs",
