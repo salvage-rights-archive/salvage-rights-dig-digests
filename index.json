@@ -414,7 +414,7 @@
   {
    "id": "armory/new-1591",
    "title": "Ground Zero Salvage and Technology",
-   "bytes": 7436
+   "bytes": 6288
   },
   {
    "id": "armory/new-1593",
@@ -649,7 +649,7 @@
   {
    "id": "armory/new-1930",
    "title": "Lochridge-Clark Industries",
-   "bytes": 1357
+   "bytes": 176
   },
   {
    "id": "armory/new-1939",
@@ -3294,7 +3294,7 @@
   {
    "id": "bay/original-lucho",
    "title": "Original_Lucho, Solaris7",
-   "bytes": 1571
+   "bytes": 1881
   },
   {
    "id": "bay/prince",
@@ -3329,7 +3329,7 @@
   {
    "id": "bay/snowjeepney",
    "title": "Snowjeepney, Solaris7",
-   "bytes": 20979
+   "bytes": 21001
   },
   {
    "id": "bay/stolen-thunder",
@@ -3354,7 +3354,7 @@
   {
    "id": "bay/thunder",
    "title": "Thunder, Solaris7",
-   "bytes": 13448
+   "bytes": 13918
   },
   {
    "id": "bay/tiedhog",
@@ -5122,11 +5122,6 @@
    "bytes": 11435
   },
   {
-   "id": "sheet/solaris7-2416",
-   "title": "Night Hawk NTK-2Q",
-   "bytes": 1181
-  },
-  {
    "id": "sheet/solaris7-3280",
    "title": "MilkMech MILK",
    "bytes": 1245
@@ -5432,11 +5427,6 @@
    "bytes": 1880
   },
   {
-   "id": "sheet/solaris7-bay-francisca",
-   "title": "Francisca FRC-5A",
-   "bytes": 1243
-  },
-  {
    "id": "sheet/solaris7-bay-gallant-glt-12-0-a-somehow-not-crap-gallant",
    "title": "Gallant GLT-12-0",
    "bytes": 1549
@@ -5575,11 +5565,6 @@
    "id": "sheet/solaris7-bay-marauder-mad-4d",
    "title": "Marauder MAD-4D",
    "bytes": 1277
-  },
-  {
-   "id": "sheet/solaris7-bay-marshall-msh-2l",
-   "title": "Marshall MSH-2L",
-   "bytes": 1395
   },
   {
    "id": "sheet/solaris7-bay-mook-mechs-1",
