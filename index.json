@@ -3149,7 +3149,7 @@
   {
    "id": "bay/captain",
    "title": "Captain, Solaris7",
-   "bytes": 4763
+   "bytes": 4776
   },
   {
    "id": "bay/captain-wulfson",
@@ -3179,7 +3179,7 @@
   {
    "id": "bay/dark-1-2",
    "title": "Dark-1-2, Solaris7",
-   "bytes": 2942
+   "bytes": 2955
   },
   {
    "id": "bay/donteras",
@@ -3214,7 +3214,7 @@
   {
    "id": "bay/icehellion",
    "title": "icehellion, Solaris7",
-   "bytes": 4218
+   "bytes": 4231
   },
   {
    "id": "bay/ironraven",
@@ -3234,7 +3234,7 @@
   {
    "id": "bay/lasergunner",
    "title": "Lasergunner, Solaris7",
-   "bytes": 1277
+   "bytes": 1290
   },
   {
    "id": "bay/lonely-coyote",
@@ -3244,7 +3244,7 @@
   {
    "id": "bay/lonewolf",
    "title": "LoneWolf, Solaris7",
-   "bytes": 70720
+   "bytes": 72391
   },
   {
    "id": "bay/luxan",
@@ -3279,7 +3279,7 @@
   {
    "id": "bay/nightstalker666",
    "title": "Nightstalker666, Solaris7",
-   "bytes": 2605
+   "bytes": 2618
   },
   {
    "id": "bay/nuts-and-bolts-catalog",
@@ -3324,12 +3324,12 @@
   {
    "id": "bay/skyhigh",
    "title": "Skyhigh, Solaris7",
-   "bytes": 653
+   "bytes": 817
   },
   {
    "id": "bay/snowjeepney",
    "title": "Snowjeepney, Solaris7",
-   "bytes": 20953
+   "bytes": 20979
   },
   {
    "id": "bay/stolen-thunder",
@@ -3349,12 +3349,12 @@
   {
    "id": "bay/teufelhund",
    "title": "Teufelhund, Solaris7",
-   "bytes": 791
+   "bytes": 804
   },
   {
    "id": "bay/thunder",
    "title": "Thunder, Solaris7",
-   "bytes": 13422
+   "bytes": 13448
   },
   {
    "id": "bay/tiedhog",
@@ -3384,7 +3384,7 @@
   {
    "id": "bay/warlock",
    "title": "warlock, Solaris7",
-   "bytes": 1403
+   "bytes": 1416
   },
   {
    "id": "bay/wolfcannon",
