@@ -3224,7 +3224,7 @@
   {
    "id": "bay/jadewolf",
    "title": "JadeWolf, Solaris7",
-   "bytes": 734
+   "bytes": 922
   },
   {
    "id": "bay/knightmare",
@@ -3249,7 +3249,7 @@
   {
    "id": "bay/luxan",
    "title": "Luxan, Solaris7",
-   "bytes": 5708
+   "bytes": 5979
   },
   {
    "id": "bay/lycaon",
@@ -3259,7 +3259,7 @@
   {
    "id": "bay/madlizardx",
    "title": "Madlizardx, Solaris7",
-   "bytes": 2881
+   "bytes": 3051
   },
   {
    "id": "bay/magermh",
@@ -3269,7 +3269,7 @@
   {
    "id": "bay/majortom",
    "title": "MajorTom, Solaris7",
-   "bytes": 1005
+   "bytes": 1156
   },
   {
    "id": "bay/mechwarrior-hajime-saito",
@@ -3299,7 +3299,7 @@
   {
    "id": "bay/prince",
    "title": "Prince, Solaris7",
-   "bytes": 10722
+   "bytes": 12622
   },
   {
    "id": "bay/prometheus-fire",
@@ -3309,7 +3309,7 @@
   {
    "id": "bay/questia",
    "title": "Questia, Solaris7",
-   "bytes": 2460
+   "bytes": 3278
   },
   {
    "id": "bay/rage-mage",
@@ -3329,7 +3329,7 @@
   {
    "id": "bay/snowjeepney",
    "title": "Snowjeepney, Solaris7",
-   "bytes": 16043
+   "bytes": 20953
   },
   {
    "id": "bay/stolen-thunder",
@@ -3339,7 +3339,7 @@
   {
    "id": "bay/sturmkrahe",
    "title": "SturmKrahe, Solaris7",
-   "bytes": 690
+   "bytes": 955
   },
   {
    "id": "bay/super-pika",
@@ -3354,12 +3354,12 @@
   {
    "id": "bay/thunder",
    "title": "Thunder, Solaris7",
-   "bytes": 13139
+   "bytes": 13422
   },
   {
    "id": "bay/tiedhog",
    "title": "Tiedhog, Solaris7",
-   "bytes": 542
+   "bytes": 688
   },
   {
    "id": "bay/tigershark",
@@ -5202,6 +5202,781 @@
    "bytes": 1614
   },
   {
+   "id": "sheet/solaris7-bay-alces-a",
+   "title": "Alces A",
+   "bytes": 1362
+  },
+  {
+   "id": "sheet/solaris7-bay-alces-b",
+   "title": "Alces B",
+   "bytes": 1414
+  },
+  {
+   "id": "sheet/solaris7-bay-alces-c",
+   "title": "Alces C",
+   "bytes": 1278
+  },
+  {
+   "id": "sheet/solaris7-bay-alces-d",
+   "title": "Alces D",
+   "bytes": 1336
+  },
+  {
+   "id": "sheet/solaris7-bay-alces-prime",
+   "title": "Alces Prime",
+   "bytes": 15182
+  },
+  {
+   "id": "sheet/solaris7-bay-an-old-pillager-maybe-an-example-of-reverse-engineering",
+   "title": "Pillager PLG-1NL",
+   "bytes": 1521
+  },
+  {
+   "id": "sheet/solaris7-bay-apollo-apl-3wb",
+   "title": "Apollo APL-3WB",
+   "bytes": 1423
+  },
+  {
+   "id": "sheet/solaris7-bay-atlas-as7-d3",
+   "title": "Atlas AS7-D3",
+   "bytes": 1228
+  },
+  {
+   "id": "sheet/solaris7-bay-barsark-a",
+   "title": "Barsark A",
+   "bytes": 1347
+  },
+  {
+   "id": "sheet/solaris7-bay-barsark-b",
+   "title": "Barsark B",
+   "bytes": 1460
+  },
+  {
+   "id": "sheet/solaris7-bay-barsark-c",
+   "title": "Barsark C",
+   "bytes": 1392
+  },
+  {
+   "id": "sheet/solaris7-bay-barsark-d",
+   "title": "Barsark D",
+   "bytes": 1382
+  },
+  {
+   "id": "sheet/solaris7-bay-barsark-e",
+   "title": "Barsark E",
+   "bytes": 1288
+  },
+  {
+   "id": "sheet/solaris7-bay-barsark-h",
+   "title": "Barsark H",
+   "bytes": 1384
+  },
+  {
+   "id": "sheet/solaris7-bay-barsark-prime",
+   "title": "Barsark Prime",
+   "bytes": 17951
+  },
+  {
+   "id": "sheet/solaris7-bay-canis-3",
+   "title": "Canis 3",
+   "bytes": 1390
+  },
+  {
+   "id": "sheet/solaris7-bay-charybdis-a",
+   "title": "Charybdis A",
+   "bytes": 1327
+  },
+  {
+   "id": "sheet/solaris7-bay-charybdis-b",
+   "title": "Charybdis B",
+   "bytes": 1426
+  },
+  {
+   "id": "sheet/solaris7-bay-charybdis-c",
+   "title": "Charybdis C",
+   "bytes": 1350
+  },
+  {
+   "id": "sheet/solaris7-bay-charybdis-d",
+   "title": "Charybdis D",
+   "bytes": 1283
+  },
+  {
+   "id": "sheet/solaris7-bay-charybdis-e",
+   "title": "Charybdis E",
+   "bytes": 1358
+  },
+  {
+   "id": "sheet/solaris7-bay-charybdis-prime",
+   "title": "Charybdis Prime",
+   "bytes": 14580
+  },
+  {
+   "id": "sheet/solaris7-bay-chihuahua-a",
+   "title": "Chihuahua A",
+   "bytes": 1470
+  },
+  {
+   "id": "sheet/solaris7-bay-chihuahua-b",
+   "title": "Chihuahua B",
+   "bytes": 1445
+  },
+  {
+   "id": "sheet/solaris7-bay-chihuahua-c",
+   "title": "Chihuahua C",
+   "bytes": 1551
+  },
+  {
+   "id": "sheet/solaris7-bay-chihuahua-d",
+   "title": "Chihuahua D",
+   "bytes": 1492
+  },
+  {
+   "id": "sheet/solaris7-bay-chihuahua-e",
+   "title": "Chihuahua E",
+   "bytes": 1485
+  },
+  {
+   "id": "sheet/solaris7-bay-chihuahua-f",
+   "title": "Chihuahua F",
+   "bytes": 1475
+  },
+  {
+   "id": "sheet/solaris7-bay-chihuahua-prime",
+   "title": "Chihuahua Prime",
+   "bytes": 12399
+  },
+  {
+   "id": "sheet/solaris7-bay-commando-com-9x",
+   "title": "Commando COM-9X",
+   "bytes": 1477
+  },
+  {
+   "id": "sheet/solaris7-bay-dark-crow-ii",
+   "title": "Dark Crow II",
+   "bytes": 1333
+  },
+  {
+   "id": "sheet/solaris7-bay-disgruntled-reptilian-amalgamated-designs",
+   "title": "Nogard N-6RD",
+   "bytes": 1348
+  },
+  {
+   "id": "sheet/solaris7-bay-dragon-drg-6k",
+   "title": "Dragon DRG-6K",
+   "bytes": 1356
+  },
+  {
+   "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-a",
+   "title": "Executioner (Snowjeepney Edition) A",
+   "bytes": 1506
+  },
+  {
+   "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-b",
+   "title": "Executioner (Snowjeepney Edition) B",
+   "bytes": 1441
+  },
+  {
+   "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-c",
+   "title": "Executioner (Snowjeepney Edition) C",
+   "bytes": 1455
+  },
+  {
+   "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-d",
+   "title": "Executioner (Snowjeepney Edition) D",
+   "bytes": 1470
+  },
+  {
+   "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-e",
+   "title": "Executioner (Snowjeepney Edition) E",
+   "bytes": 1487
+  },
+  {
+   "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-f",
+   "title": "Executioner (Snowjeepney Edition) F",
+   "bytes": 1552
+  },
+  {
+   "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-g",
+   "title": "Executioner (Snowjeepney Edition) G",
+   "bytes": 1393
+  },
+  {
+   "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-h",
+   "title": "Executioner (Snowjeepney Edition) H",
+   "bytes": 1457
+  },
+  {
+   "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-i",
+   "title": "Executioner (Snowjeepney Edition) I",
+   "bytes": 1487
+  },
+  {
+   "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-k",
+   "title": "Executioner (Snowjeepney Edition) K",
+   "bytes": 1495
+  },
+  {
+   "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-p",
+   "title": "Executioner (Snowjeepney Edition) P",
+   "bytes": 1488
+  },
+  {
+   "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-prime",
+   "title": "Executioner (Snowjeepney Edition) Prime",
+   "bytes": 28753
+  },
+  {
+   "id": "sheet/solaris7-bay-francisca",
+   "title": "Francisca FRC-5A",
+   "bytes": 1243
+  },
+  {
+   "id": "sheet/solaris7-bay-gallant-glt-12-0-a-somehow-not-crap-gallant",
+   "title": "Gallant GLT-12-0",
+   "bytes": 1549
+  },
+  {
+   "id": "sheet/solaris7-bay-gargoyle-snowjeepney-edition-a",
+   "title": "Gargoyle (Snowjeepney Edition) A",
+   "bytes": 1422
+  },
+  {
+   "id": "sheet/solaris7-bay-gargoyle-snowjeepney-edition-b",
+   "title": "Gargoyle (Snowjeepney Edition) B",
+   "bytes": 1455
+  },
+  {
+   "id": "sheet/solaris7-bay-gargoyle-snowjeepney-edition-c",
+   "title": "Gargoyle (Snowjeepney Edition) C",
+   "bytes": 1523
+  },
+  {
+   "id": "sheet/solaris7-bay-gargoyle-snowjeepney-edition-d",
+   "title": "Gargoyle (Snowjeepney Edition) D",
+   "bytes": 1556
+  },
+  {
+   "id": "sheet/solaris7-bay-gargoyle-snowjeepney-edition-e",
+   "title": "Gargoyle (Snowjeepney Edition) E",
+   "bytes": 1561
+  },
+  {
+   "id": "sheet/solaris7-bay-gargoyle-snowjeepney-edition-f",
+   "title": "Gargoyle (Snowjeepney Edition) F",
+   "bytes": 1499
+  },
+  {
+   "id": "sheet/solaris7-bay-gargoyle-snowjeepney-edition-g",
+   "title": "Gargoyle (Snowjeepney Edition) G",
+   "bytes": 1515
+  },
+  {
+   "id": "sheet/solaris7-bay-gargoyle-snowjeepney-edition-i",
+   "title": "Gargoyle (Snowjeepney Edition) I",
+   "bytes": 1495
+  },
+  {
+   "id": "sheet/solaris7-bay-gargoyle-snowjeepney-edition-n",
+   "title": "Gargoyle (Snowjeepney Edition) N",
+   "bytes": 1458
+  },
+  {
+   "id": "sheet/solaris7-bay-gargoyle-snowjeepney-edition-prime",
+   "title": "Gargoyle (Snowjeepney Edition) Prime",
+   "bytes": 18558
+  },
+  {
+   "id": "sheet/solaris7-bay-gunner-gun-3d",
+   "title": "Gunner GUN-3D",
+   "bytes": 1349
+  },
+  {
+   "id": "sheet/solaris7-bay-gunner-gun-4d",
+   "title": "Gunner GUN-4D",
+   "bytes": 1397
+  },
+  {
+   "id": "sheet/solaris7-bay-hunchback-hbk-5hg",
+   "title": "Hunchback HBK-5HG",
+   "bytes": 1345
+  },
+  {
+   "id": "sheet/solaris7-bay-idle-thoughts",
+   "title": "Catapult CPLT-M1",
+   "bytes": 1199
+  },
+  {
+   "id": "sheet/solaris7-bay-king-cobra",
+   "title": "King Cobra",
+   "bytes": 1404
+  },
+  {
+   "id": "sheet/solaris7-bay-linebacker-iii-1-a",
+   "title": "Linebacker III A",
+   "bytes": 1509
+  },
+  {
+   "id": "sheet/solaris7-bay-linebacker-iii-1-b",
+   "title": "Linebacker III B",
+   "bytes": 1522
+  },
+  {
+   "id": "sheet/solaris7-bay-linebacker-iii-1-c",
+   "title": "Linebacker III C",
+   "bytes": 1532
+  },
+  {
+   "id": "sheet/solaris7-bay-linebacker-iii-1-d",
+   "title": "Linebacker III D",
+   "bytes": 1479
+  },
+  {
+   "id": "sheet/solaris7-bay-linebacker-iii-1-e",
+   "title": "Linebacker III E",
+   "bytes": 1489
+  },
+  {
+   "id": "sheet/solaris7-bay-linebacker-iii-1-f",
+   "title": "Linebacker III F",
+   "bytes": 1497
+  },
+  {
+   "id": "sheet/solaris7-bay-linebacker-iii-1-h",
+   "title": "Linebacker III H",
+   "bytes": 1589
+  },
+  {
+   "id": "sheet/solaris7-bay-linebacker-iii-1-i",
+   "title": "Linebacker III I",
+   "bytes": 1444
+  },
+  {
+   "id": "sheet/solaris7-bay-linebacker-iii-1-prime",
+   "title": "Linebacker III Prime",
+   "bytes": 19658
+  },
+  {
+   "id": "sheet/solaris7-bay-mara-mar-2x-an-experiment-in-vspls-and-tsm",
+   "title": "Mara MAR-2X",
+   "bytes": 1554
+  },
+  {
+   "id": "sheet/solaris7-bay-marauder-mad-4d",
+   "title": "Marauder MAD-4D",
+   "bytes": 1277
+  },
+  {
+   "id": "sheet/solaris7-bay-marshall-msh-2l",
+   "title": "Marshall MSH-2L",
+   "bytes": 1395
+  },
+  {
+   "id": "sheet/solaris7-bay-mook-mechs-1",
+   "title": "Mook MK-1",
+   "bytes": 1484
+  },
+  {
+   "id": "sheet/solaris7-bay-mook-mechs-2",
+   "title": "Storm Raider STM-T1",
+   "bytes": 1393
+  },
+  {
+   "id": "sheet/solaris7-bay-nevlaa-clan-mongoose-battlemech",
+   "title": "Nevlaa",
+   "bytes": 1388
+  },
+  {
+   "id": "sheet/solaris7-bay-night-gyr-aa-aa",
+   "title": "Night Gyr AA",
+   "bytes": 5677
+  },
+  {
+   "id": "sheet/solaris7-bay-nightstar-nsr-9fs",
+   "title": "Nightstar NSR-9FS",
+   "bytes": 1390
+  },
+  {
+   "id": "sheet/solaris7-bay-ninja-to-njt-5",
+   "title": "Ninja-To NJT-5",
+   "bytes": 1556
+  },
+  {
+   "id": "sheet/solaris7-bay-obsidian-idol-a",
+   "title": "Obsidian Idol OKS-O A",
+   "bytes": 1311
+  },
+  {
+   "id": "sheet/solaris7-bay-obsidian-idol-b",
+   "title": "Obsidian Idol OKS-O B",
+   "bytes": 1318
+  },
+  {
+   "id": "sheet/solaris7-bay-obsidian-idol-c",
+   "title": "Obsidian Idol OKS-O C",
+   "bytes": 1367
+  },
+  {
+   "id": "sheet/solaris7-bay-obsidian-idol-d",
+   "title": "Obsidian Idol OKS-O D",
+   "bytes": 1463
+  },
+  {
+   "id": "sheet/solaris7-bay-obsidian-idol-e",
+   "title": "Obsidian Idol OKS-O E",
+   "bytes": 1408
+  },
+  {
+   "id": "sheet/solaris7-bay-obsidian-idol-f",
+   "title": "Obsidian Idol OKS-O F",
+   "bytes": 1364
+  },
+  {
+   "id": "sheet/solaris7-bay-obsidian-idol-g",
+   "title": "Obsidian Idol OKS-O G",
+   "bytes": 1345
+  },
+  {
+   "id": "sheet/solaris7-bay-obsidian-idol-h",
+   "title": "Obsidian Idol OKS-O H",
+   "bytes": 1415
+  },
+  {
+   "id": "sheet/solaris7-bay-obsidian-idol-prime",
+   "title": "Obsidian Idol OKS-O Prime",
+   "bytes": 24542
+  },
+  {
+   "id": "sheet/solaris7-bay-olcan-a",
+   "title": "Olcan A",
+   "bytes": 1468
+  },
+  {
+   "id": "sheet/solaris7-bay-olcan-b",
+   "title": "Olcan B",
+   "bytes": 1335
+  },
+  {
+   "id": "sheet/solaris7-bay-olcan-c",
+   "title": "Olcan C",
+   "bytes": 1512
+  },
+  {
+   "id": "sheet/solaris7-bay-olcan-d",
+   "title": "Olcan D",
+   "bytes": 1416
+  },
+  {
+   "id": "sheet/solaris7-bay-olcan-e",
+   "title": "Olcan E",
+   "bytes": 1392
+  },
+  {
+   "id": "sheet/solaris7-bay-olcan-prime",
+   "title": "Olcan Prime",
+   "bytes": 14869
+  },
+  {
+   "id": "sheet/solaris7-bay-periphery-stables-archer-1",
+   "title": "Archer Periphery stable variant",
+   "bytes": 1511
+  },
+  {
+   "id": "sheet/solaris7-bay-periphery-stables-archer-2",
+   "title": "come at me spheroid",
+   "bytes": 1395
+  },
+  {
+   "id": "sheet/solaris7-bay-pillager-plg-2z",
+   "title": "Pillager PLG-2Z",
+   "bytes": 1323
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-1",
+   "title": "Atlas AS9-D",
+   "bytes": 1582
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-3",
+   "title": "Banshee Screamer",
+   "bytes": 1661
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-6",
+   "title": "Urbanmech UM-R81",
+   "bytes": 1583
+  },
+  {
+   "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-8",
+   "title": "Commando COM-5N",
+   "bytes": 1634
+  },
+  {
+   "id": "sheet/solaris7-bay-prominence-prm-2c",
+   "title": "Prominence PRM-2C",
+   "bytes": 1421
+  },
+  {
+   "id": "sheet/solaris7-bay-ram",
+   "title": "Ram RAM-01",
+   "bytes": 1353
+  },
+  {
+   "id": "sheet/solaris7-bay-roughneck-dddddddd",
+   "title": "Roughneck RGH-2N",
+   "bytes": 1185
+  },
+  {
+   "id": "sheet/solaris7-bay-sagittaire-refit",
+   "title": "Sagittaire SGT- i dunno lol",
+   "bytes": 1406
+  },
+  {
+   "id": "sheet/solaris7-bay-sagittaire-sgt-8s-custom-unit",
+   "title": "Sagittaire SGT-8S",
+   "bytes": 1400
+  },
+  {
+   "id": "sheet/solaris7-bay-shogun-iic",
+   "title": "Shogun IIC",
+   "bytes": 1399
+  },
+  {
+   "id": "sheet/solaris7-bay-stalker-ii-stk-10m",
+   "title": "Stalker II STK-10M",
+   "bytes": 1447
+  },
+  {
+   "id": "sheet/solaris7-bay-stalker-ii-stk-9d",
+   "title": "Stalker II STK-9D",
+   "bytes": 1311
+  },
+  {
+   "id": "sheet/solaris7-bay-thanatos-omnimech-apocryphal-au-alpha",
+   "title": "Thanatos TNS-O Alpha",
+   "bytes": 1426
+  },
+  {
+   "id": "sheet/solaris7-bay-thanatos-omnimech-apocryphal-au-bravo",
+   "title": "Thanatos TNS-O Bravo",
+   "bytes": 1379
+  },
+  {
+   "id": "sheet/solaris7-bay-thanatos-omnimech-apocryphal-au-charlie",
+   "title": "Thanatos TNS-O Charlie",
+   "bytes": 1478
+  },
+  {
+   "id": "sheet/solaris7-bay-thanatos-omnimech-apocryphal-au-delta",
+   "title": "Thanatos TNS-O Delta",
+   "bytes": 1464
+  },
+  {
+   "id": "sheet/solaris7-bay-thanatos-omnimech-apocryphal-au-prime",
+   "title": "Thanatos TNS-O Prime",
+   "bytes": 13893
+  },
+  {
+   "id": "sheet/solaris7-bay-thanatos-tns-5t",
+   "title": "Thanatos TNS-5T",
+   "bytes": 1365
+  },
+  {
+   "id": "sheet/solaris7-bay-the-awesome-ii",
+   "title": "Awesome II Gods Mistake",
+   "bytes": 1493
+  },
+  {
+   "id": "sheet/solaris7-bay-tro-3050-refit-guide-1",
+   "title": "Catapult CPLT-C1c",
+   "bytes": 1213
+  },
+  {
+   "id": "sheet/solaris7-bay-tro-3050-refit-guide-2",
+   "title": "Grasshopper GHR-6H",
+   "bytes": 1385
+  },
+  {
+   "id": "sheet/solaris7-bay-tro-3050-refit-guide-3",
+   "title": "Banshee BNC-4S2",
+   "bytes": 1347
+  },
+  {
+   "id": "sheet/solaris7-bay-tro-3050-refit-guide-4",
+   "title": "Archer ARC-3R",
+   "bytes": 1259
+  },
+  {
+   "id": "sheet/solaris7-bay-tro-3050-refit-guide-5",
+   "title": "Thunderbolt TDR-6S",
+   "bytes": 1299
+  },
+  {
+   "id": "sheet/solaris7-bay-tro-3050-refit-guide-6",
+   "title": "Charger CGR-2A1",
+   "bytes": 1291
+  },
+  {
+   "id": "sheet/solaris7-bay-tulpar-a",
+   "title": "Tulpar A",
+   "bytes": 1310
+  },
+  {
+   "id": "sheet/solaris7-bay-tulpar-b",
+   "title": "Tulpar B",
+   "bytes": 1361
+  },
+  {
+   "id": "sheet/solaris7-bay-tulpar-c",
+   "title": "Tulpar C",
+   "bytes": 1307
+  },
+  {
+   "id": "sheet/solaris7-bay-tulpar-d",
+   "title": "Tulpar D",
+   "bytes": 1298
+  },
+  {
+   "id": "sheet/solaris7-bay-tulpar-e",
+   "title": "Tulpar E",
+   "bytes": 1433
+  },
+  {
+   "id": "sheet/solaris7-bay-tulpar-f",
+   "title": "Tulpar F",
+   "bytes": 1377
+  },
+  {
+   "id": "sheet/solaris7-bay-tulpar-g",
+   "title": "Tulpar G",
+   "bytes": 1361
+  },
+  {
+   "id": "sheet/solaris7-bay-tulpar-prime",
+   "title": "Tulpar Prime",
+   "bytes": 18792
+  },
+  {
+   "id": "sheet/solaris7-bay-tulpar-s",
+   "title": "Tulpar S",
+   "bytes": 1424
+  },
+  {
+   "id": "sheet/solaris7-bay-uziel-uzl-4s",
+   "title": "Uziel UZL-4S2",
+   "bytes": 1445
+  },
+  {
+   "id": "sheet/solaris7-bay-venom-sdr-9kcv",
+   "title": "Venom SDR-9KCv",
+   "bytes": 1364
+  },
+  {
+   "id": "sheet/solaris7-bay-victor-vtr-9d2",
+   "title": "Victor VTR-9D2",
+   "bytes": 1263
+  },
+  {
+   "id": "sheet/solaris7-bay-warhammer-whm-11s",
+   "title": "Warhammer WHM-11S",
+   "bytes": 1462
+  },
+  {
+   "id": "sheet/solaris7-bay-warhound-a",
+   "title": "Warhound A",
+   "bytes": 1489
+  },
+  {
+   "id": "sheet/solaris7-bay-warhound-b",
+   "title": "Warhound B",
+   "bytes": 1367
+  },
+  {
+   "id": "sheet/solaris7-bay-warhound-c",
+   "title": "Warhound C",
+   "bytes": 1450
+  },
+  {
+   "id": "sheet/solaris7-bay-warhound-d",
+   "title": "Warhound D",
+   "bytes": 1371
+  },
+  {
+   "id": "sheet/solaris7-bay-warhound-e",
+   "title": "Warhound E",
+   "bytes": 1458
+  },
+  {
+   "id": "sheet/solaris7-bay-warhound-f",
+   "title": "Warhound F",
+   "bytes": 1351
+  },
+  {
+   "id": "sheet/solaris7-bay-warhound-prime",
+   "title": "Warhound Prime",
+   "bytes": 13940
+  },
+  {
+   "id": "sheet/solaris7-bay-whitworth-wth-2k-my-first-attempt-at-a-whitworth",
+   "title": "Whitworth WTH-2K",
+   "bytes": 1438
+  },
+  {
+   "id": "sheet/solaris7-bay-wildcat-omnimech-a",
+   "title": "Wildcat A",
+   "bytes": 1453
+  },
+  {
+   "id": "sheet/solaris7-bay-wildcat-omnimech-b",
+   "title": "Wildcat B",
+   "bytes": 1459
+  },
+  {
+   "id": "sheet/solaris7-bay-wildcat-omnimech-c",
+   "title": "Wildcat C",
+   "bytes": 1432
+  },
+  {
+   "id": "sheet/solaris7-bay-wildcat-omnimech-d",
+   "title": "Wildcat D",
+   "bytes": 1480
+  },
+  {
+   "id": "sheet/solaris7-bay-wildcat-omnimech-e",
+   "title": "Wildcat E",
+   "bytes": 1434
+  },
+  {
+   "id": "sheet/solaris7-bay-wildcat-omnimech-f",
+   "title": "Wildcat F",
+   "bytes": 1470
+  },
+  {
+   "id": "sheet/solaris7-bay-wildcat-omnimech-h",
+   "title": "Wildcat H",
+   "bytes": 1515
+  },
+  {
+   "id": "sheet/solaris7-bay-wildcat-omnimech-prime",
+   "title": "Wildcat Prime",
+   "bytes": 17598
+  },
+  {
+   "id": "sheet/solaris7-bay-wolf-redesigns-of-solaris-7-dueling-mechs-1",
+   "title": "Juggernaut IIC",
+   "bytes": 1389
+  },
+  {
+   "id": "sheet/solaris7-bay-wolf-redesigns-of-solaris-7-dueling-mechs-2",
+   "title": "Koto IIC",
+   "bytes": 1541
+  },
+  {
+   "id": "sheet/solaris7-bay-wolfhound-iic-3",
+   "title": "Wolfhound IIC 3",
+   "bytes": 1368
+  },
+  {
    "id": "sheet/solaris7-fighter-552",
    "title": "Revenant RVM-TR",
    "bytes": 1046
@@ -5268,8 +6043,8 @@
   },
   {
    "id": "sheet/solaris7-file-dharaaona6714",
-   "title": "Dharaaona DAA-2MK (version 2)",
-   "bytes": 1327
+   "title": "Dharaaona DAA-2MK2",
+   "bytes": 1316
   },
   {
    "id": "sheet/solaris7-file-dogfish4241",
