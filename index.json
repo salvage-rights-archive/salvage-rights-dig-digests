@@ -69,7 +69,7 @@
   {
    "id": "armory/new-104",
    "title": "Iron Wings Naval Assets",
-   "bytes": 2974
+   "bytes": 6631
   },
   {
    "id": "armory/new-1044",
@@ -259,7 +259,7 @@
   {
    "id": "armory/new-1299",
    "title": "ViMH Designs",
-   "bytes": 427065
+   "bytes": 437303
   },
   {
    "id": "armory/new-1322",
@@ -319,7 +319,7 @@
   {
    "id": "armory/new-1484",
    "title": "SLDF Desgin and Drafting Board",
-   "bytes": 1511
+   "bytes": 4013
   },
   {
    "id": "armory/new-1488",
@@ -519,7 +519,7 @@
   {
    "id": "armory/new-1744",
    "title": "Skilpadde Armory Inc.",
-   "bytes": 10245
+   "bytes": 11450
   },
   {
    "id": "armory/new-1746",
@@ -3159,7 +3159,7 @@
   {
    "id": "bay/cavalcanti",
    "title": "cavalcanti, Solaris7",
-   "bytes": 2633
+   "bytes": 2935
   },
   {
    "id": "bay/cmdr-kronos-riker",
@@ -3189,7 +3189,7 @@
   {
    "id": "bay/dragon",
    "title": ".Dragon, Solaris7",
-   "bytes": 3790
+   "bytes": 4408
   },
   {
    "id": "bay/fabrizo",
@@ -3229,7 +3229,7 @@
   {
    "id": "bay/knightmare",
    "title": "Knightmare, Solaris7",
-   "bytes": 2848
+   "bytes": 3340
   },
   {
    "id": "bay/lasergunner",
@@ -3284,7 +3284,7 @@
   {
    "id": "bay/nuts-and-bolts-catalog",
    "title": "Nuts and Bolts catalog, Solaris7",
-   "bytes": 84393
+   "bytes": 86059
   },
   {
    "id": "bay/odmagnus",
@@ -3319,7 +3319,7 @@
   {
    "id": "bay/samak",
    "title": "Samak, Solaris7",
-   "bytes": 4812
+   "bytes": 4990
   },
   {
    "id": "bay/skyhigh",
@@ -3369,7 +3369,7 @@
   {
    "id": "bay/true-grit",
    "title": "true grit, Solaris7",
-   "bytes": 7651
+   "bytes": 8105
   },
   {
    "id": "bay/vejut",
@@ -5314,7 +5314,7 @@
   {
    "id": "sheet/solaris7-bay-chihuahua-b",
    "title": "Chihuahua B",
-   "bytes": 1444
+   "bytes": 1445
   },
   {
    "id": "sheet/solaris7-bay-chihuahua-c",
@@ -5329,7 +5329,7 @@
   {
    "id": "sheet/solaris7-bay-chihuahua-e",
    "title": "Chihuahua E",
-   "bytes": 1484
+   "bytes": 1485
   },
   {
    "id": "sheet/solaris7-bay-chihuahua-f",
@@ -5627,6 +5627,11 @@
    "bytes": 1268
   },
   {
+   "id": "sheet/solaris7-bay-nb-aztec-aero-tank",
+   "title": "Aztec Aero Tank",
+   "bytes": 533
+  },
+  {
    "id": "sheet/solaris7-bay-nb-b-2000",
    "title": "B-2000",
    "bytes": 1155
@@ -5737,6 +5742,11 @@
    "bytes": 1371
   },
   {
+   "id": "sheet/solaris7-bay-nb-bright-star",
+   "title": "Bright Star",
+   "bytes": 998
+  },
+  {
    "id": "sheet/solaris7-bay-nb-broadsword-brd-3e",
    "title": "Broadsword BRD-3E",
    "bytes": 1263
@@ -5745,6 +5755,16 @@
    "id": "sheet/solaris7-bay-nb-burn-star-brst-a7",
    "title": "Burn Star BRST-A7",
    "bytes": 1233
+  },
+  {
+   "id": "sheet/solaris7-bay-nb-buzzer-lsv-5a",
+   "title": "Buzzer LSV-5A",
+   "bytes": 398
+  },
+  {
+   "id": "sheet/solaris7-bay-nb-cameron-meteor-crm-1c",
+   "title": "Cameron Meteor CRM-1C",
+   "bytes": 1228
   },
   {
    "id": "sheet/solaris7-bay-nb-citadel-c1-td",
@@ -5790,6 +5810,11 @@
    "id": "sheet/solaris7-bay-nb-cthulu-cth-3n",
    "title": "Cthulu CTH-3N",
    "bytes": 1246
+  },
+  {
+   "id": "sheet/solaris7-bay-nb-cumberland-ii-assault-tank",
+   "title": "Cumberland II Assault Tank",
+   "bytes": 698
   },
   {
    "id": "sheet/solaris7-bay-nb-dangmar-dng-1m",
@@ -5897,6 +5922,21 @@
    "bytes": 1313
   },
   {
+   "id": "sheet/solaris7-bay-nb-flyabout",
+   "title": "Flyabout",
+   "bytes": 727
+  },
+  {
+   "id": "sheet/solaris7-bay-nb-flyswatter",
+   "title": "Flyswatter",
+   "bytes": 13411
+  },
+  {
+   "id": "sheet/solaris7-bay-nb-freman-heavy-hover-tank",
+   "title": "Freman Heavy Hover Tank",
+   "bytes": 634
+  },
+  {
    "id": "sheet/solaris7-bay-nb-gargaz-gz-1a",
    "title": "Gargaz GZ-1A",
    "bytes": 1398
@@ -5925,11 +5965,6 @@
    "id": "sheet/solaris7-bay-nb-glacier-claw-prime",
    "title": "Glacier Claw Prime",
    "bytes": 1403
-  },
-  {
-   "id": "sheet/solaris7-bay-nb-glowworm-glm-1w",
-   "title": "Glowworm GLM-1W",
-   "bytes": 1604
   },
   {
    "id": "sheet/solaris7-bay-nb-golem-gl-1m-66x",
@@ -5962,6 +5997,11 @@
    "bytes": 1366
   },
   {
+   "id": "sheet/solaris7-bay-nb-herlig",
+   "title": "Herlig",
+   "bytes": 4327
+  },
+  {
    "id": "sheet/solaris7-bay-nb-hippakontista-hka-26",
    "title": "Hippakontista HKA-26",
    "bytes": 1221
@@ -5982,6 +6022,11 @@
    "bytes": 1271
   },
   {
+   "id": "sheet/solaris7-bay-nb-hurricane-hr-c4n",
+   "title": "Hurricane HR-C4N",
+   "bytes": 939
+  },
+  {
    "id": "sheet/solaris7-bay-nb-hyas",
    "title": "Hyas",
    "bytes": 1267
@@ -5997,14 +6042,44 @@
    "bytes": 1392
   },
   {
+   "id": "sheet/solaris7-bay-nb-inertia-h-13",
+   "title": "Inertia H-13",
+   "bytes": 617
+  },
+  {
    "id": "sheet/solaris7-bay-nb-invader-mad-a20",
    "title": "Invader MAD-A20",
    "bytes": 1289
   },
   {
+   "id": "sheet/solaris7-bay-nb-invincible",
+   "title": "Invincible",
+   "bytes": 9604
+  },
+  {
+   "id": "sheet/solaris7-bay-nb-jonas-jns-1n",
+   "title": "Jonas JNS-1N",
+   "bytes": 1127
+  },
+  {
+   "id": "sheet/solaris7-bay-nb-jormungand-cbv-mk-21",
+   "title": "Jormungand CBV Mk 21",
+   "bytes": 522
+  },
+  {
+   "id": "sheet/solaris7-bay-nb-junshi-tei",
+   "title": "Junshi-Tei",
+   "bytes": 7999
+  },
+  {
    "id": "sheet/solaris7-bay-nb-keflah-kfh-1m",
    "title": "Keflah KFH-1M",
    "bytes": 1261
+  },
+  {
+   "id": "sheet/solaris7-bay-nb-ketsurui",
+   "title": "Ketsurui",
+   "bytes": 19895
   },
   {
    "id": "sheet/solaris7-bay-nb-king-crab-x",
@@ -6080,6 +6155,11 @@
    "id": "sheet/solaris7-bay-nb-magonel",
    "title": "Magonel",
    "bytes": 1334
+  },
+  {
+   "id": "sheet/solaris7-bay-nb-mammoth-sctv",
+   "title": "Mammoth SCTV",
+   "bytes": 1767
   },
   {
    "id": "sheet/solaris7-bay-nb-manchester-man-ch3s",
@@ -6172,11 +6252,6 @@
    "bytes": 1233
   },
   {
-   "id": "sheet/solaris7-bay-nb-ouroboros",
-   "title": "Ouroboros",
-   "bytes": 1359
-  },
-  {
    "id": "sheet/solaris7-bay-nb-panesthelia-as-5tr",
    "title": "Panesthelia AS-5TR",
    "bytes": 1325
@@ -6255,11 +6330,6 @@
    "id": "sheet/solaris7-bay-nb-redzone-rz-1",
    "title": "Redzone RZ-1",
    "bytes": 1243
-  },
-  {
-   "id": "sheet/solaris7-bay-nb-ringhal",
-   "title": "Ringhal",
-   "bytes": 1332
   },
   {
    "id": "sheet/solaris7-bay-nb-ripper",
@@ -6342,14 +6412,14 @@
    "bytes": 1414
   },
   {
+   "id": "sheet/solaris7-bay-nb-skyscreamer",
+   "title": "Skyscreamer",
+   "bytes": 1516
+  },
+  {
    "id": "sheet/solaris7-bay-nb-smoke-bear",
    "title": "Smoke Bear",
    "bytes": 1253
-  },
-  {
-   "id": "sheet/solaris7-bay-nb-snake-charmer",
-   "title": "Snake Charmer",
-   "bytes": 1248
   },
   {
    "id": "sheet/solaris7-bay-nb-snowy-owl",
@@ -6370,6 +6440,11 @@
    "id": "sheet/solaris7-bay-nb-sphinx-raptor-prime",
    "title": "Sphinx Raptor Prime",
    "bytes": 1215
+  },
+  {
+   "id": "sheet/solaris7-bay-nb-springer-personnel-hover-tank",
+   "title": "Springer Personnel Hover Tank",
+   "bytes": 490
   },
   {
    "id": "sheet/solaris7-bay-nb-starfire-stf-3e",
@@ -6497,6 +6572,21 @@
    "bytes": 1391
   },
   {
+   "id": "sheet/solaris7-bay-nb-valiant-i",
+   "title": "Valiant I",
+   "bytes": 2558
+  },
+  {
+   "id": "sheet/solaris7-bay-nb-valiant-ii",
+   "title": "Valiant II",
+   "bytes": 3611
+  },
+  {
+   "id": "sheet/solaris7-bay-nb-valiant-iii",
+   "title": "Valiant III",
+   "bytes": 5178
+  },
+  {
    "id": "sheet/solaris7-bay-nb-vespa-vpa-2x",
    "title": "Vespa VPA-2X",
    "bytes": 1225
@@ -6530,6 +6620,11 @@
    "id": "sheet/solaris7-bay-nb-wolf-3",
    "title": "Wolf 3",
    "bytes": 1231
+  },
+  {
+   "id": "sheet/solaris7-bay-nb-wolfpac-vii",
+   "title": "Wolfpac VII",
+   "bytes": 8918
   },
   {
    "id": "sheet/solaris7-bay-nb-x-1-3-b-345-mun",
@@ -6809,12 +6904,12 @@
   {
    "id": "sheet/solaris7-bay-thanatos-omnimech-apocryphal-au-delta",
    "title": "Thanatos TNS-O Delta",
-   "bytes": 1463
+   "bytes": 1464
   },
   {
    "id": "sheet/solaris7-bay-thanatos-omnimech-apocryphal-au-prime",
    "title": "Thanatos TNS-O Prime",
-   "bytes": 13892
+   "bytes": 13893
   },
   {
    "id": "sheet/solaris7-bay-thanatos-tns-5t",
@@ -6864,12 +6959,12 @@
   {
    "id": "sheet/solaris7-bay-tulpar-a",
    "title": "Tulpar A",
-   "bytes": 1309
+   "bytes": 1310
   },
   {
    "id": "sheet/solaris7-bay-tulpar-b",
    "title": "Tulpar B",
-   "bytes": 1360
+   "bytes": 1361
   },
   {
    "id": "sheet/solaris7-bay-tulpar-c",
@@ -6884,12 +6979,12 @@
   {
    "id": "sheet/solaris7-bay-tulpar-e",
    "title": "Tulpar E",
-   "bytes": 1432
+   "bytes": 1433
   },
   {
    "id": "sheet/solaris7-bay-tulpar-f",
    "title": "Tulpar F",
-   "bytes": 1376
+   "bytes": 1377
   },
   {
    "id": "sheet/solaris7-bay-tulpar-g",
@@ -6899,7 +6994,7 @@
   {
    "id": "sheet/solaris7-bay-tulpar-prime",
    "title": "Tulpar Prime",
-   "bytes": 18791
+   "bytes": 18792
   },
   {
    "id": "sheet/solaris7-bay-tulpar-s",
@@ -6954,7 +7049,7 @@
   {
    "id": "sheet/solaris7-bay-warhound-e",
    "title": "Warhound E",
-   "bytes": 1457
+   "bytes": 1458
   },
   {
    "id": "sheet/solaris7-bay-warhound-f",
@@ -6964,7 +7059,7 @@
   {
    "id": "sheet/solaris7-bay-warhound-prime",
    "title": "Warhound Prime",
-   "bytes": 13939
+   "bytes": 13940
   },
   {
    "id": "sheet/solaris7-bay-whitworth-wth-2k-my-first-attempt-at-a-whitworth",
@@ -7004,12 +7099,12 @@
   {
    "id": "sheet/solaris7-bay-wildcat-omnimech-h",
    "title": "Wildcat H",
-   "bytes": 1514
+   "bytes": 1515
   },
   {
    "id": "sheet/solaris7-bay-wildcat-omnimech-prime",
    "title": "Wildcat Prime",
-   "bytes": 17597
+   "bytes": 17598
   },
   {
    "id": "sheet/solaris7-bay-wolf-redesigns-of-solaris-7-dueling-mechs-1",
