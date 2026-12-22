@@ -3149,7 +3149,7 @@
   {
    "id": "bay/captain",
    "title": "Captain, Solaris7",
-   "bytes": 4927
+   "bytes": 5067
   },
   {
    "id": "bay/captain-wulfson",
@@ -3194,7 +3194,7 @@
   {
    "id": "bay/fabrizo",
    "title": "Fabrizo, Solaris7",
-   "bytes": 2145
+   "bytes": 2298
   },
   {
    "id": "bay/gauntlet",
@@ -3249,7 +3249,7 @@
   {
    "id": "bay/luxan",
    "title": "Luxan, Solaris7",
-   "bytes": 6577
+   "bytes": 6703
   },
   {
    "id": "bay/lycaon",
@@ -3299,7 +3299,7 @@
   {
    "id": "bay/prince",
    "title": "Prince, Solaris7",
-   "bytes": 13587
+   "bytes": 14046
   },
   {
    "id": "bay/prometheus-fire",
@@ -5202,6 +5202,11 @@
    "bytes": 1325
   },
   {
+   "id": "sheet/solaris7-bay-achillobator",
+   "title": "Achillobator",
+   "bytes": 1001
+  },
+  {
    "id": "sheet/solaris7-bay-alces-a",
    "title": "Alces A",
    "bytes": 1362
@@ -5235,6 +5240,11 @@
    "id": "sheet/solaris7-bay-apollo-apl-3wb",
    "title": "Apollo APL-3WB",
    "bytes": 1423
+  },
+  {
+   "id": "sheet/solaris7-bay-armored-car-type-d",
+   "title": "Armored Car Type D",
+   "bytes": 372
   },
   {
    "id": "sheet/solaris7-bay-atlas-as7-d3",
@@ -5280,6 +5290,11 @@
    "id": "sheet/solaris7-bay-barsark-prime",
    "title": "Barsark Prime",
    "bytes": 17951
+  },
+  {
+   "id": "sheet/solaris7-bay-black-lion-ii",
+   "title": "Black Lion II",
+   "bytes": 23894
   },
   {
    "id": "sheet/solaris7-bay-canis-3",
@@ -5362,6 +5377,11 @@
    "bytes": 1477
   },
   {
+   "id": "sheet/solaris7-bay-commando-ii-p",
+   "title": "Commando II-P",
+   "bytes": 863
+  },
+  {
    "id": "sheet/solaris7-bay-dark-crow-ii",
    "title": "Dark Crow II",
    "bytes": 1333
@@ -5385,6 +5405,46 @@
    "id": "sheet/solaris7-bay-dragon-drg-6k",
    "title": "Dragon DRG-6K",
    "bytes": 1356
+  },
+  {
+   "id": "sheet/solaris7-bay-eos-a",
+   "title": "Eos A",
+   "bytes": 854
+  },
+  {
+   "id": "sheet/solaris7-bay-eos-b",
+   "title": "Eos B",
+   "bytes": 783
+  },
+  {
+   "id": "sheet/solaris7-bay-eos-c",
+   "title": "Eos C",
+   "bytes": 716
+  },
+  {
+   "id": "sheet/solaris7-bay-eos-d",
+   "title": "Eos D",
+   "bytes": 823
+  },
+  {
+   "id": "sheet/solaris7-bay-eos-e",
+   "title": "Eos E",
+   "bytes": 806
+  },
+  {
+   "id": "sheet/solaris7-bay-eos-f",
+   "title": "Eos F",
+   "bytes": 1022
+  },
+  {
+   "id": "sheet/solaris7-bay-eos-jump-pack",
+   "title": "Eos Jump Pack",
+   "bytes": 673
+  },
+  {
+   "id": "sheet/solaris7-bay-eos-prime",
+   "title": "Eos Prime",
+   "bytes": 850
   },
   {
    "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-a",
@@ -5452,6 +5512,11 @@
    "bytes": 1880
   },
   {
+   "id": "sheet/solaris7-bay-farragut-ii",
+   "title": "Farragut II",
+   "bytes": 33678
+  },
+  {
    "id": "sheet/solaris7-bay-fujin",
    "title": "Fujin",
    "bytes": 1205
@@ -5510,6 +5575,11 @@
    "id": "sheet/solaris7-bay-gargoyle-snowjeepney-edition-prime",
    "title": "Gargoyle (Snowjeepney Edition) Prime",
    "bytes": 18558
+  },
+  {
+   "id": "sheet/solaris7-bay-great-spire",
+   "title": "Great Spire",
+   "bytes": 1845
   },
   {
    "id": "sheet/solaris7-bay-gunner-gun-3d",
@@ -5622,6 +5692,11 @@
    "bytes": 1293
   },
   {
+   "id": "sheet/solaris7-bay-locust-ii-p",
+   "title": "Locust II-P",
+   "bytes": 858
+  },
+  {
    "id": "sheet/solaris7-bay-magnetar",
    "title": "Magnetar",
    "bytes": 1642
@@ -5635,6 +5710,16 @@
    "id": "sheet/solaris7-bay-marauder-mad-4d",
    "title": "Marauder MAD-4D",
    "bytes": 1277
+  },
+  {
+   "id": "sheet/solaris7-bay-metal-storm",
+   "title": "Metal Storm",
+   "bytes": 17119
+  },
+  {
+   "id": "sheet/solaris7-bay-minotaur-p3",
+   "title": "Minotaur P3",
+   "bytes": 1141
   },
   {
    "id": "sheet/solaris7-bay-mook-mechs-1",
@@ -6967,6 +7052,11 @@
    "bytes": 1183
   },
   {
+   "id": "sheet/solaris7-bay-speedy-boi",
+   "title": "Speedy Boi",
+   "bytes": 11029
+  },
+  {
    "id": "sheet/solaris7-bay-stalker-ii-competition",
    "title": "Stalker II STK-10A",
    "bytes": 1842
@@ -6990,6 +7080,11 @@
    "id": "sheet/solaris7-bay-stalker-ii-stk-9x",
    "title": "Stalker II STK-9X",
    "bytes": 1452
+  },
+  {
+   "id": "sheet/solaris7-bay-svartalfa-3",
+   "title": "Svartalfa 3",
+   "bytes": 668
   },
   {
    "id": "sheet/solaris7-bay-thanatos-omnimech-apocryphal-au-alpha",
@@ -7030,6 +7125,11 @@
    "id": "sheet/solaris7-bay-the-platform-004-acolyte",
    "title": "Acolye PL004",
    "bytes": 1184
+  },
+  {
+   "id": "sheet/solaris7-bay-thunder-quad",
+   "title": "Thunder Quad",
+   "bytes": 673
   },
   {
    "id": "sheet/solaris7-bay-tro-3050-refit-guide-1",
@@ -7110,6 +7210,16 @@
    "id": "sheet/solaris7-bay-urbanmech-iii",
    "title": "UrbanMech III UM-R300",
    "bytes": 1525
+  },
+  {
+   "id": "sheet/solaris7-bay-urbanmech-proto",
+   "title": "Urbanmech Proto",
+   "bytes": 769
+  },
+  {
+   "id": "sheet/solaris7-bay-urbanmech-proto-2",
+   "title": "Urbanmech Proto 2",
+   "bytes": 1079
   },
   {
    "id": "sheet/solaris7-bay-uziel-uzl-4s",
