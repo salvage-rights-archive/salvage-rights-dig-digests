@@ -69,7 +69,7 @@
   {
    "id": "armory/new-104",
    "title": "Iron Wings Naval Assets",
-   "bytes": 6631
+   "bytes": 12904
   },
   {
    "id": "armory/new-1044",
@@ -689,7 +689,7 @@
   {
    "id": "armory/new-2110",
    "title": "American mercenary development",
-   "bytes": 6745
+   "bytes": 9399
   },
   {
    "id": "armory/new-2147",
@@ -814,7 +814,7 @@
   {
    "id": "armory/new-27",
    "title": "Orochi Teppo - Marshdale",
-   "bytes": 20182
+   "bytes": 20181
   },
   {
    "id": "armory/new-2709",
@@ -929,7 +929,7 @@
   {
    "id": "armory/new-400",
    "title": "Celsius Engineering",
-   "bytes": 175148
+   "bytes": 175146
   },
   {
    "id": "armory/new-401",
@@ -3149,7 +3149,7 @@
   {
    "id": "bay/captain",
    "title": "Captain, Solaris7",
-   "bytes": 4776
+   "bytes": 4927
   },
   {
    "id": "bay/captain-wulfson",
@@ -3209,7 +3209,7 @@
   {
    "id": "bay/headhunter",
    "title": "Headhunter, Solaris7",
-   "bytes": 1344
+   "bytes": 1516
   },
   {
    "id": "bay/icehellion",
@@ -3244,12 +3244,12 @@
   {
    "id": "bay/lonewolf",
    "title": "LoneWolf, Solaris7",
-   "bytes": 72391
+   "bytes": 73445
   },
   {
    "id": "bay/luxan",
    "title": "Luxan, Solaris7",
-   "bytes": 6416
+   "bytes": 6577
   },
   {
    "id": "bay/lycaon",
@@ -3299,7 +3299,7 @@
   {
    "id": "bay/prince",
    "title": "Prince, Solaris7",
-   "bytes": 13457
+   "bytes": 13587
   },
   {
    "id": "bay/prometheus-fire",
@@ -3329,7 +3329,7 @@
   {
    "id": "bay/snowjeepney",
    "title": "Snowjeepney, Solaris7",
-   "bytes": 21001
+   "bytes": 21297
   },
   {
    "id": "bay/stolen-thunder",
@@ -3364,7 +3364,7 @@
   {
    "id": "bay/tigershark",
    "title": "Tigershark, Solaris7",
-   "bytes": 854
+   "bytes": 1045
   },
   {
    "id": "bay/true-grit",
@@ -3389,7 +3389,7 @@
   {
    "id": "bay/wolfcannon",
    "title": "wolfcannon, Solaris7",
-   "bytes": 1225
+   "bytes": 1463
   },
   {
    "id": "bay/yeden",
@@ -5089,7 +5089,7 @@
   {
    "id": "sheet/solaris7-19373",
    "title": "Shub-Niggurath",
-   "bytes": 1309
+   "bytes": 1308
   },
   {
    "id": "sheet/solaris7-19376",
@@ -5197,6 +5197,11 @@
    "bytes": 1614
   },
   {
+   "id": "sheet/solaris7-bay-3025-playing-about-in-the-mech-hanger",
+   "title": "Quickdraw QKD-1RVV",
+   "bytes": 1325
+  },
+  {
    "id": "sheet/solaris7-bay-alces-a",
    "title": "Alces A",
    "bytes": 1362
@@ -5235,6 +5240,11 @@
    "id": "sheet/solaris7-bay-atlas-as7-d3",
    "title": "Atlas AS7-D3",
    "bytes": 1228
+  },
+  {
+   "id": "sheet/solaris7-bay-atlas-as7-jb",
+   "title": "Atlas AS7-JB",
+   "bytes": 1394
   },
   {
    "id": "sheet/solaris7-bay-barsark-a",
@@ -5342,6 +5352,11 @@
    "bytes": 12399
   },
   {
+   "id": "sheet/solaris7-bay-clint-iic-2",
+   "title": "Clint IIC 2",
+   "bytes": 1333
+  },
+  {
    "id": "sheet/solaris7-bay-commando-com-9x",
    "title": "Commando COM-9X",
    "bytes": 1477
@@ -5350,6 +5365,16 @@
    "id": "sheet/solaris7-bay-dark-crow-ii",
    "title": "Dark Crow II",
    "bytes": 1333
+  },
+  {
+   "id": "sheet/solaris7-bay-defender-dfndr-1",
+   "title": "Defender DFNDR-1",
+   "bytes": 1271
+  },
+  {
+   "id": "sheet/solaris7-bay-devastator-dvs-1lbx",
+   "title": "Devastator DVS-1LBX",
+   "bytes": 1461
   },
   {
    "id": "sheet/solaris7-bay-disgruntled-reptilian-amalgamated-designs",
@@ -5427,6 +5452,11 @@
    "bytes": 1880
   },
   {
+   "id": "sheet/solaris7-bay-fujin",
+   "title": "Fujin",
+   "bytes": 1205
+  },
+  {
    "id": "sheet/solaris7-bay-gallant-glt-12-0-a-somehow-not-crap-gallant",
    "title": "Gallant GLT-12-0",
    "bytes": 1549
@@ -5492,6 +5522,11 @@
    "bytes": 1397
   },
   {
+   "id": "sheet/solaris7-bay-hornet-hnt-199",
+   "title": "Hornet HNT-199",
+   "bytes": 1276
+  },
+  {
    "id": "sheet/solaris7-bay-hunchback-hbk-5hg",
    "title": "Hunchback HBK-5HG",
    "bytes": 1345
@@ -5552,6 +5587,41 @@
    "bytes": 19658
   },
   {
+   "id": "sheet/solaris7-bay-lionel-coffin-cfn-2e",
+   "title": "Coffin CFN-2E",
+   "bytes": 1275
+  },
+  {
+   "id": "sheet/solaris7-bay-lionel-hunter-htr-3f",
+   "title": "Hunter HTR-3F",
+   "bytes": 1244
+  },
+  {
+   "id": "sheet/solaris7-bay-lionel-hunter-htr-4b",
+   "title": "Hunter HTR-4B",
+   "bytes": 1251
+  },
+  {
+   "id": "sheet/solaris7-bay-lionel-lynx-lnx-1",
+   "title": "Lynx LNX-1",
+   "bytes": 1203
+  },
+  {
+   "id": "sheet/solaris7-bay-lionel-ranger-r-1r",
+   "title": "Ranger R-1R",
+   "bytes": 1223
+  },
+  {
+   "id": "sheet/solaris7-bay-lionel-riveter-rvt-01b",
+   "title": "Riveter RVT-01B",
+   "bytes": 1254
+  },
+  {
+   "id": "sheet/solaris7-bay-lionel-yellowjacket-ylj-3",
+   "title": "Yellowjacket YLJ-3",
+   "bytes": 1293
+  },
+  {
    "id": "sheet/solaris7-bay-magnetar",
    "title": "Magnetar",
    "bytes": 1642
@@ -5609,7 +5679,7 @@
   {
    "id": "sheet/solaris7-bay-nb-atlas-as7c-o-prime",
    "title": "Atlas AS7C-O Prime",
-   "bytes": 1469
+   "bytes": 17568
   },
   {
    "id": "sheet/solaris7-bay-nb-atlatl",
@@ -5694,7 +5764,7 @@
   {
    "id": "sheet/solaris7-bay-nb-blizzard-wraith-prime",
    "title": "Blizzard Wraith Prime",
-   "bytes": 1282
+   "bytes": 8444
   },
   {
    "id": "sheet/solaris7-bay-nb-blodig-bjorn-a",
@@ -5719,7 +5789,7 @@
   {
    "id": "sheet/solaris7-bay-nb-blodig-bjorn-prime",
    "title": "Blodig Björn Prime",
-   "bytes": 1353
+   "bytes": 14620
   },
   {
    "id": "sheet/solaris7-bay-nb-bloodstorm",
@@ -5804,7 +5874,7 @@
   {
    "id": "sheet/solaris7-bay-nb-cornerback-prime",
    "title": "Cornerback Prime",
-   "bytes": 1275
+   "bytes": 12073
   },
   {
    "id": "sheet/solaris7-bay-nb-cthulu-cth-3n",
@@ -5839,7 +5909,7 @@
   {
    "id": "sheet/solaris7-bay-nb-dauntless-prime",
    "title": "Dauntless Prime",
-   "bytes": 1349
+   "bytes": 11994
   },
   {
    "id": "sheet/solaris7-bay-nb-destroyer-dest-d",
@@ -5914,7 +5984,7 @@
   {
    "id": "sheet/solaris7-bay-nb-exiled-wolf-prime",
    "title": "Exiled Wolf Prime",
-   "bytes": 1286
+   "bytes": 9982
   },
   {
    "id": "sheet/solaris7-bay-nb-falkier",
@@ -5964,7 +6034,7 @@
   {
    "id": "sheet/solaris7-bay-nb-glacier-claw-prime",
    "title": "Glacier Claw Prime",
-   "bytes": 1403
+   "bytes": 12776
   },
   {
    "id": "sheet/solaris7-bay-nb-golem-gl-1m-66x",
@@ -6189,7 +6259,7 @@
   {
    "id": "sheet/solaris7-bay-nb-masticator-prime",
    "title": "Masticator Prime",
-   "bytes": 1334
+   "bytes": 17879
   },
   {
    "id": "sheet/solaris7-bay-nb-meerkat",
@@ -6244,7 +6314,7 @@
   {
    "id": "sheet/solaris7-bay-nb-necro-cat-prime",
    "title": "Necro Cat Prime",
-   "bytes": 1384
+   "bytes": 10958
   },
   {
    "id": "sheet/solaris7-bay-nb-orc-orc-4k",
@@ -6284,7 +6354,7 @@
   {
    "id": "sheet/solaris7-bay-nb-pasavolante-psv-o-prime",
    "title": "Pasavolante PSV-O Prime",
-   "bytes": 1283
+   "bytes": 9055
   },
   {
    "id": "sheet/solaris7-bay-nb-porbeagle",
@@ -6384,7 +6454,7 @@
   {
    "id": "sheet/solaris7-bay-nb-scythe-prime",
    "title": "Scythe Prime",
-   "bytes": 1472
+   "bytes": 13097
   },
   {
    "id": "sheet/solaris7-bay-nb-shere-khan-sk-8",
@@ -6439,7 +6509,7 @@
   {
    "id": "sheet/solaris7-bay-nb-sphinx-raptor-prime",
    "title": "Sphinx Raptor Prime",
-   "bytes": 1215
+   "bytes": 5610
   },
   {
    "id": "sheet/solaris7-bay-nb-springer-personnel-hover-tank",
@@ -6469,7 +6539,7 @@
   {
    "id": "sheet/solaris7-bay-nb-steel-wyvern-iic-d",
    "title": "Steel Wyvern IIC D",
-   "bytes": 1404
+   "bytes": 1403
   },
   {
    "id": "sheet/solaris7-bay-nb-steel-wyvern-iic-e",
@@ -6489,7 +6559,7 @@
   {
    "id": "sheet/solaris7-bay-nb-steel-wyvern-iic-prime",
    "title": "Steel Wyvern IIC Prime",
-   "bytes": 1474
+   "bytes": 25441
   },
   {
    "id": "sheet/solaris7-bay-nb-steel-wyvern-iic-shiro",
@@ -6539,7 +6609,7 @@
   {
    "id": "sheet/solaris7-bay-nb-tailstinger-prime",
    "title": "Tailstinger Prime",
-   "bytes": 1250
+   "bytes": 6944
   },
   {
    "id": "sheet/solaris7-bay-nb-tarantula-iic",
@@ -6742,6 +6812,11 @@
    "bytes": 1323
   },
   {
+   "id": "sheet/solaris7-bay-porcupine-ii-prc-ii-3n",
+   "title": "Porcupine II PRC-II-3N",
+   "bytes": 1308
+  },
+  {
    "id": "sheet/solaris7-bay-prince-s-goofy-ideas-republic-of-the-sphere-mechs-1",
    "title": "Marauder II MAD-9R",
    "bytes": 1834
@@ -6834,12 +6909,32 @@
   {
    "id": "sheet/solaris7-bay-princely-products-for-your-personal-potential-power-prince-s-designs-megathread-9",
    "title": "Commando COM-9AX",
-   "bytes": 1649
+   "bytes": 1648
   },
   {
    "id": "sheet/solaris7-bay-prominence-prm-2c",
    "title": "Prominence PRM-2C",
    "bytes": 1421
+  },
+  {
+   "id": "sheet/solaris7-bay-pythos-pyt-h5",
+   "title": "Pythos PYT-H5",
+   "bytes": 1308
+  },
+  {
+   "id": "sheet/solaris7-bay-ragnarok-rgnrk-1s",
+   "title": "Ragnarok RGNRK-1S",
+   "bytes": 1304
+  },
+  {
+   "id": "sheet/solaris7-bay-ragnarok-rgnrk-1t",
+   "title": "Ragnarok RGNRK-1T",
+   "bytes": 1295
+  },
+  {
+   "id": "sheet/solaris7-bay-raijin",
+   "title": "Raijin",
+   "bytes": 1231
   },
   {
    "id": "sheet/solaris7-bay-ram",
@@ -6867,6 +6962,11 @@
    "bytes": 1399
   },
   {
+   "id": "sheet/solaris7-bay-soldier-sldr-1",
+   "title": "Soldier SLDR-1",
+   "bytes": 1183
+  },
+  {
    "id": "sheet/solaris7-bay-stalker-ii-competition",
    "title": "Stalker II STK-10A",
    "bytes": 1842
@@ -6885,6 +6985,11 @@
    "id": "sheet/solaris7-bay-stalker-ii-stk-9d",
    "title": "Stalker II STK-9D",
    "bytes": 1311
+  },
+  {
+   "id": "sheet/solaris7-bay-stalker-ii-stk-9x",
+   "title": "Stalker II STK-9X",
+   "bytes": 1452
   },
   {
    "id": "sheet/solaris7-bay-thanatos-omnimech-apocryphal-au-alpha",
