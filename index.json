@@ -4,7 +4,7 @@
   {
    "id": "armory/new-1",
    "title": "Armored Knights",
-   "bytes": 1540
+   "bytes": 2984
   },
   {
    "id": "armory/new-1000",
@@ -159,12 +159,12 @@
   {
    "id": "armory/new-111",
    "title": "Hunters' Mech Yard",
-   "bytes": 2359
+   "bytes": 4800
   },
   {
    "id": "armory/new-112",
    "title": "Bacchus Heavy Industries",
-   "bytes": 3994
+   "bytes": 9668
   },
   {
    "id": "armory/new-1131",
@@ -194,7 +194,7 @@
   {
    "id": "armory/new-1148",
    "title": "Robertson Mechworks",
-   "bytes": 7378
+   "bytes": 29106
   },
   {
    "id": "armory/new-1149",
@@ -264,7 +264,7 @@
   {
    "id": "armory/new-1322",
    "title": "RavenWolf Engineering",
-   "bytes": 1222
+   "bytes": 3563
   },
   {
    "id": "armory/new-1362",
@@ -279,7 +279,7 @@
   {
    "id": "armory/new-1388",
    "title": "RavenWolf Archives",
-   "bytes": 961
+   "bytes": 10209
   },
   {
    "id": "armory/new-1394",
@@ -334,7 +334,7 @@
   {
    "id": "armory/new-1507",
    "title": "Falcon's Nest",
-   "bytes": 193
+   "bytes": 3774
   },
   {
    "id": "armory/new-1509",
@@ -424,7 +424,7 @@
   {
    "id": "armory/new-16",
    "title": "MadDragon Modifications",
-   "bytes": 7440
+   "bytes": 8592
   },
   {
    "id": "armory/new-1610",
@@ -499,7 +499,7 @@
   {
    "id": "armory/new-1702",
    "title": "Macross Manufacturing",
-   "bytes": 1551
+   "bytes": 2787
   },
   {
    "id": "armory/new-1704",
@@ -554,7 +554,7 @@
   {
    "id": "armory/new-1782",
    "title": "Legion of Falconers",
-   "bytes": 483
+   "bytes": 1701
   },
   {
    "id": "armory/new-1788",
@@ -659,7 +659,7 @@
   {
    "id": "armory/new-194",
    "title": "S.P.E.C.T.R.E. Armories",
-   "bytes": 16890
+   "bytes": 18138
   },
   {
    "id": "armory/new-1956",
@@ -839,7 +839,7 @@
   {
    "id": "armory/new-28",
    "title": "Sons of the Dragon R&D",
-   "bytes": 4452
+   "bytes": 8366
   },
   {
    "id": "armory/new-283",
@@ -854,7 +854,7 @@
   {
    "id": "armory/new-32",
    "title": "Urbanmech Paradise",
-   "bytes": 788
+   "bytes": 13648
   },
   {
    "id": "armory/new-340",
@@ -874,7 +874,7 @@
   {
    "id": "armory/new-348",
    "title": "Lars Corp",
-   "bytes": 4050
+   "bytes": 27336
   },
   {
    "id": "armory/new-351",
@@ -884,7 +884,7 @@
   {
    "id": "armory/new-355",
    "title": "Factory Of the InnerSphere(FOIS)",
-   "bytes": 1551
+   "bytes": 13434
   },
   {
    "id": "armory/new-364",
@@ -939,7 +939,7 @@
   {
    "id": "armory/new-409",
    "title": "Warlocks Collection",
-   "bytes": 7549
+   "bytes": 28951
   },
   {
    "id": "armory/new-42",
@@ -959,17 +959,17 @@
   {
    "id": "armory/new-486",
    "title": "Warhawk's Happy Fun Place & Grill",
-   "bytes": 2270
+   "bytes": 3582
   },
   {
    "id": "armory/new-492",
    "title": "Red Skye Armament Inc.",
-   "bytes": 1793
+   "bytes": 2872
   },
   {
    "id": "armory/new-495",
    "title": "Sunset Pleasure Craft",
-   "bytes": 966
+   "bytes": 3311
   },
   {
    "id": "armory/new-496",
@@ -994,7 +994,7 @@
   {
    "id": "armory/new-529",
    "title": "Coventry AFFC Depot",
-   "bytes": 10725
+   "bytes": 34238
   },
   {
    "id": "armory/new-53",
@@ -1144,7 +1144,7 @@
   {
    "id": "armory/new-685",
    "title": "Knightmare Battle Technology Incorporated",
-   "bytes": 1455
+   "bytes": 2713
   },
   {
    "id": "armory/new-686",
@@ -1209,7 +1209,7 @@
   {
    "id": "armory/new-711",
    "title": "Dionysus Light Industries (DLI)",
-   "bytes": 18427
+   "bytes": 22936
   },
   {
    "id": "armory/new-759",
@@ -1224,7 +1224,7 @@
   {
    "id": "armory/new-765",
    "title": "Canopian Retrofitted Designs",
-   "bytes": 1416
+   "bytes": 2472
   },
   {
    "id": "armory/new-766",
@@ -1264,7 +1264,7 @@
   {
    "id": "armory/new-787",
    "title": "Black Hawk Mechworks",
-   "bytes": 10829
+   "bytes": 13204
   },
   {
    "id": "armory/new-788",
@@ -1419,7 +1419,7 @@
   {
    "id": "armory/new-909",
    "title": "ROM Archive 04191974-08162004",
-   "bytes": 331
+   "bytes": 20711
   },
   {
    "id": "armory/new-912",
@@ -1429,7 +1429,7 @@
   {
    "id": "armory/new-913",
    "title": "Backwater Battle Equipment",
-   "bytes": 344
+   "bytes": 1433
   },
   {
    "id": "armory/new-917",
@@ -1519,7 +1519,7 @@
   {
    "id": "armory/new-977",
    "title": "Battlecraze Warfare Industries",
-   "bytes": 225
+   "bytes": 7265
   },
   {
    "id": "armory/new-978",
@@ -3962,6 +3962,11 @@
    "bytes": 1327
   },
   {
+   "id": "sheet/solaris7-10292",
+   "title": "Kaiser K5R-S",
+   "bytes": 1308
+  },
+  {
    "id": "sheet/solaris7-10322-alpha",
    "title": "Marauder MAD-10A Alpha",
    "bytes": 1371
@@ -3997,9 +4002,124 @@
    "bytes": 19425
   },
   {
+   "id": "sheet/solaris7-10350",
+   "title": "Nightstar NSR-7B",
+   "bytes": 1275
+  },
+  {
+   "id": "sheet/solaris7-10409",
+   "title": "Maniac MAN-1C",
+   "bytes": 1319
+  },
+  {
+   "id": "sheet/solaris7-10410",
+   "title": "Fellcat FLC-4T",
+   "bytes": 1361
+  },
+  {
+   "id": "sheet/solaris7-10436",
+   "title": "Shadow Cat H Daniel",
+   "bytes": 1390
+  },
+  {
+   "id": "sheet/solaris7-10480",
+   "title": "Marauder III",
+   "bytes": 1349
+  },
+  {
+   "id": "sheet/solaris7-10658",
+   "title": "Scourge SCR-72G",
+   "bytes": 1351
+  },
+  {
    "id": "sheet/solaris7-1078",
    "title": "Rambler RBL-1A",
    "bytes": 1273
+  },
+  {
+   "id": "sheet/solaris7-10789",
+   "title": "Scourge SCR-72H",
+   "bytes": 1410
+  },
+  {
+   "id": "sheet/solaris7-10874",
+   "title": "Marauder (Royal) MAD-3RYL",
+   "bytes": 1347
+  },
+  {
+   "id": "sheet/solaris7-1093",
+   "title": "Cestus CTS-7D",
+   "bytes": 1265
+  },
+  {
+   "id": "sheet/solaris7-10938",
+   "title": "Hornet II",
+   "bytes": 1312
+  },
+  {
+   "id": "sheet/solaris7-10940",
+   "title": "Mercury II",
+   "bytes": 1310
+  },
+  {
+   "id": "sheet/solaris7-10950",
+   "title": "Firefly II",
+   "bytes": 1258
+  },
+  {
+   "id": "sheet/solaris7-10951",
+   "title": "Hussar II",
+   "bytes": 1282
+  },
+  {
+   "id": "sheet/solaris7-10953",
+   "title": "Spider II",
+   "bytes": 1268
+  },
+  {
+   "id": "sheet/solaris7-10966",
+   "title": "Ostscout II",
+   "bytes": 1310
+  },
+  {
+   "id": "sheet/solaris7-11053",
+   "title": "Crusader II",
+   "bytes": 1454
+  },
+  {
+   "id": "sheet/solaris7-11064",
+   "title": "Guillotine II",
+   "bytes": 1484
+  },
+  {
+   "id": "sheet/solaris7-11066",
+   "title": "Warhammer II",
+   "bytes": 1431
+  },
+  {
+   "id": "sheet/solaris7-11070",
+   "title": "Flashman II",
+   "bytes": 1304
+  },
+  {
+   "id": "sheet/solaris7-11083",
+   "title": "Spartan II",
+   "bytes": 1283
+  },
+  {
+   "id": "sheet/solaris7-11085",
+   "title": "Thug II",
+   "bytes": 1415
+  },
+  {
+   "id": "sheet/solaris7-11098",
+   "title": "Battlemaster IIC 'D1'",
+   "bytes": 1334
+  },
+  {
+   "id": "sheet/solaris7-11129",
+   "title": "Devastator II",
+   "bytes": 1243
   },
   {
    "id": "sheet/solaris7-11152",
@@ -4007,9 +4127,159 @@
    "bytes": 1386
   },
   {
+   "id": "sheet/solaris7-1118",
+   "title": "Cestus CTS-7S",
+   "bytes": 1338
+  },
+  {
+   "id": "sheet/solaris7-1127",
+   "title": "Cestus CTS-9W",
+   "bytes": 1350
+  },
+  {
+   "id": "sheet/solaris7-11357",
+   "title": "Scourge SCR-72B",
+   "bytes": 1314
+  },
+  {
+   "id": "sheet/solaris7-11362",
+   "title": "Archer IIC 'D6-A'",
+   "bytes": 1275
+  },
+  {
+   "id": "sheet/solaris7-11363",
+   "title": "Archer IIC 'D6-B'",
+   "bytes": 1393
+  },
+  {
    "id": "sheet/solaris7-11409",
    "title": "Shredder SRD-01",
    "bytes": 1300
+  },
+  {
+   "id": "sheet/solaris7-11482",
+   "title": "War Hammer IIC DPD",
+   "bytes": 1384
+  },
+  {
+   "id": "sheet/solaris7-11776-configuration-a",
+   "title": "Blink Raptor Configuration A",
+   "bytes": 1295
+  },
+  {
+   "id": "sheet/solaris7-11776-configuration-b",
+   "title": "Blink Raptor Configuration B",
+   "bytes": 1366
+  },
+  {
+   "id": "sheet/solaris7-11776-configuration-c",
+   "title": "Blink Raptor Configuration C",
+   "bytes": 1513
+  },
+  {
+   "id": "sheet/solaris7-11776-configuration-d",
+   "title": "Blink Raptor Configuration D",
+   "bytes": 1506
+  },
+  {
+   "id": "sheet/solaris7-11776-configuration-e",
+   "title": "Blink Raptor Configuration E",
+   "bytes": 1328
+  },
+  {
+   "id": "sheet/solaris7-11776-configuration-f",
+   "title": "Blink Raptor Configuration F",
+   "bytes": 1378
+  },
+  {
+   "id": "sheet/solaris7-11776-configuration-g",
+   "title": "Blink Raptor Configuration G",
+   "bytes": 1384
+  },
+  {
+   "id": "sheet/solaris7-11776-configuration-h",
+   "title": "Blink Raptor Configuration H",
+   "bytes": 1424
+  },
+  {
+   "id": "sheet/solaris7-11776-configuration-s",
+   "title": "Blink Raptor Configuration S",
+   "bytes": 1438
+  },
+  {
+   "id": "sheet/solaris7-11776-primary-configuration",
+   "title": "Blink Raptor Prime",
+   "bytes": 20594
+  },
+  {
+   "id": "sheet/solaris7-11860",
+   "title": "Atlas AS7-GRE",
+   "bytes": 1341
+  },
+  {
+   "id": "sheet/solaris7-11927",
+   "title": "Phoenix Hawk IIC",
+   "bytes": 1362
+  },
+  {
+   "id": "sheet/solaris7-11950",
+   "title": "Dire Wolf TKR-Alpha",
+   "bytes": 1510
+  },
+  {
+   "id": "sheet/solaris7-11958",
+   "title": "Dwarf Atlas DWFATL",
+   "bytes": 1477
+  },
+  {
+   "id": "sheet/solaris7-11962",
+   "title": "Warhammer WHM-7H",
+   "bytes": 1388
+  },
+  {
+   "id": "sheet/solaris7-12034",
+   "title": "Stalker IIIC-2",
+   "bytes": 1476
+  },
+  {
+   "id": "sheet/solaris7-12035",
+   "title": "Dire Wolf U-2",
+   "bytes": 1344
+  },
+  {
+   "id": "sheet/solaris7-12048",
+   "title": "Cauldron Born U-1",
+   "bytes": 1490
+  },
+  {
+   "id": "sheet/solaris7-12049",
+   "title": "Shadow Cat U-1",
+   "bytes": 1472
+  },
+  {
+   "id": "sheet/solaris7-12130",
+   "title": "JagerMech IIC-U",
+   "bytes": 1396
+  },
+  {
+   "id": "sheet/solaris7-12131",
+   "title": "Porter PTR-75A",
+   "bytes": 1725
+  },
+  {
+   "id": "sheet/solaris7-12154",
+   "title": "Devastator IIC",
+   "bytes": 1531
+  },
+  {
+   "id": "sheet/solaris7-12157",
+   "title": "Devastator IIC - Inevitable",
+   "bytes": 1538
+  },
+  {
+   "id": "sheet/solaris7-12178",
+   "title": "Phoenix Hawk IIC",
+   "bytes": 1499
   },
   {
    "id": "sheet/solaris7-12179",
@@ -4242,14 +4512,324 @@
    "bytes": 5364
   },
   {
+   "id": "sheet/solaris7-12239",
+   "title": "Panther IIC PNT-IIC-SL",
+   "bytes": 1426
+  },
+  {
+   "id": "sheet/solaris7-12289",
+   "title": "Saker Second Line",
+   "bytes": 1547
+  },
+  {
+   "id": "sheet/solaris7-12297",
+   "title": "Dragon DRG-2N",
+   "bytes": 1313
+  },
+  {
+   "id": "sheet/solaris7-12333",
+   "title": "Hussar IIC HSR-IIC-SL",
+   "bytes": 1478
+  },
+  {
+   "id": "sheet/solaris7-12334",
+   "title": "Raven IIC-SL RVN-IIC-SL",
+   "bytes": 1642
+  },
+  {
+   "id": "sheet/solaris7-12403",
+   "title": "Kraken 4",
+   "bytes": 1340
+  },
+  {
+   "id": "sheet/solaris7-12434",
+   "title": "Marauder MAD 9S-ELH",
+   "bytes": 1485
+  },
+  {
    "id": "sheet/solaris7-12531",
    "title": "Highlander HGN-732c",
    "bytes": 1353
   },
   {
+   "id": "sheet/solaris7-12540",
+   "title": "Battlemaster BLR-3MK",
+   "bytes": 1305
+  },
+  {
+   "id": "sheet/solaris7-12553",
+   "title": "Mamut MUT-IIC",
+   "bytes": 1329
+  },
+  {
+   "id": "sheet/solaris7-12763",
+   "title": "Hoplite HOP-4X",
+   "bytes": 1319
+  },
+  {
+   "id": "sheet/solaris7-12781",
+   "title": "Clint CLNT-1-R",
+   "bytes": 1377
+  },
+  {
+   "id": "sheet/solaris7-12785",
+   "title": "Assassin ASN-22",
+   "bytes": 1573
+  },
+  {
+   "id": "sheet/solaris7-12786",
+   "title": "Javelin JVN-11N",
+   "bytes": 1394
+  },
+  {
+   "id": "sheet/solaris7-12788",
+   "title": "Thug THG-12A",
+   "bytes": 1493
+  },
+  {
+   "id": "sheet/solaris7-12791",
+   "title": "Omega 137-A",
+   "bytes": 1257
+  },
+  {
+   "id": "sheet/solaris7-12809",
+   "title": "Archer ARC-2KT1",
+   "bytes": 1221
+  },
+  {
+   "id": "sheet/solaris7-12944",
+   "title": "Starslayer IIC STY-IIC-SLDS",
+   "bytes": 1547
+  },
+  {
+   "id": "sheet/solaris7-13122",
+   "title": "Serf SRF-50B",
+   "bytes": 1580
+  },
+  {
+   "id": "sheet/solaris7-13278",
+   "title": "Confab CON-25C",
+   "bytes": 1226
+  },
+  {
    "id": "sheet/solaris7-1364",
    "title": "Highlander IIC",
    "bytes": 1406
+  },
+  {
+   "id": "sheet/solaris7-13702",
+   "title": "Annihilator C3",
+   "bytes": 1240
+  },
+  {
+   "id": "sheet/solaris7-13919-configuration-a",
+   "title": "Wil-o'-Wisp (Bakhtak) Configuration A",
+   "bytes": 1537
+  },
+  {
+   "id": "sheet/solaris7-13919-configuration-b",
+   "title": "Wil-o'-Wisp (Bakhtak) Configuration B",
+   "bytes": 1511
+  },
+  {
+   "id": "sheet/solaris7-13919-configuration-c",
+   "title": "Wil-o'-Wisp (Bakhtak) Configuration C",
+   "bytes": 1504
+  },
+  {
+   "id": "sheet/solaris7-13919-configuration-d",
+   "title": "Wil-o'-Wisp (Bakhtak) Configuration D",
+   "bytes": 1460
+  },
+  {
+   "id": "sheet/solaris7-13919-configuration-e",
+   "title": "Wil-o'-Wisp (Bakhtak) Configuration E",
+   "bytes": 1469
+  },
+  {
+   "id": "sheet/solaris7-13919-configuration-g",
+   "title": "Wil-o'-Wisp (Bakhtak) Configuration G",
+   "bytes": 1472
+  },
+  {
+   "id": "sheet/solaris7-13919-configuration-h",
+   "title": "Wil-o'-Wisp (Bakhtak) Configuration H",
+   "bytes": 1507
+  },
+  {
+   "id": "sheet/solaris7-13919-configuration-m",
+   "title": "Wil-o'-Wisp (Bakhtak) Configuration M",
+   "bytes": 1493
+  },
+  {
+   "id": "sheet/solaris7-13919-prime",
+   "title": "Wil-o'-Wisp (Bakhtak) Prime",
+   "bytes": 13403
+  },
+  {
+   "id": "sheet/solaris7-13920-configuration-a",
+   "title": "Klondike (Raging Bear) Configuration A",
+   "bytes": 1519
+  },
+  {
+   "id": "sheet/solaris7-13920-configuration-artillery",
+   "title": "Klondike (Raging Bear) Configuration Artillery",
+   "bytes": 1477
+  },
+  {
+   "id": "sheet/solaris7-13920-configuration-b",
+   "title": "Klondike (Raging Bear) Configuration B",
+   "bytes": 1441
+  },
+  {
+   "id": "sheet/solaris7-13920-configuration-c",
+   "title": "Klondike (Raging Bear) Configuration C",
+   "bytes": 1403
+  },
+  {
+   "id": "sheet/solaris7-13920-configuration-d",
+   "title": "Klondike (Raging Bear) Configuration D",
+   "bytes": 1467
+  },
+  {
+   "id": "sheet/solaris7-13920-configuration-daniel",
+   "title": "Klondike (Raging Bear) Configuration Daniel",
+   "bytes": 1469
+  },
+  {
+   "id": "sheet/solaris7-13920-configuration-e",
+   "title": "Klondike (Raging Bear) Configuration E",
+   "bytes": 1424
+  },
+  {
+   "id": "sheet/solaris7-13920-configuration-g",
+   "title": "Klondike (Raging Bear) Configuration G",
+   "bytes": 1441
+  },
+  {
+   "id": "sheet/solaris7-13920-configuration-h",
+   "title": "Klondike (Raging Bear) Configuration H",
+   "bytes": 1416
+  },
+  {
+   "id": "sheet/solaris7-13920-configuration-m",
+   "title": "Klondike (Raging Bear) Configuration M",
+   "bytes": 1466
+  },
+  {
+   "id": "sheet/solaris7-13920-prime",
+   "title": "Klondike (Raging Bear) Prime",
+   "bytes": 22760
+  },
+  {
+   "id": "sheet/solaris7-13921-configuration-a",
+   "title": "Iron Banshee (Deathshrieker) Configuration A",
+   "bytes": 1544
+  },
+  {
+   "id": "sheet/solaris7-13921-configuration-b",
+   "title": "Iron Banshee (Deathshrieker) Configuration B",
+   "bytes": 1592
+  },
+  {
+   "id": "sheet/solaris7-13921-configuration-c",
+   "title": "Iron Banshee (Deathshrieker) Configuration C",
+   "bytes": 1543
+  },
+  {
+   "id": "sheet/solaris7-13921-configuration-d",
+   "title": "Iron Banshee (Deathshrieker) Configuration D",
+   "bytes": 1463
+  },
+  {
+   "id": "sheet/solaris7-13921-configuration-e",
+   "title": "Iron Banshee (Deathshrieker) Configuration E",
+   "bytes": 1486
+  },
+  {
+   "id": "sheet/solaris7-13921-configuration-g",
+   "title": "Iron Banshee (Deathshrieker) Configuration G",
+   "bytes": 1512
+  },
+  {
+   "id": "sheet/solaris7-13921-configuration-h",
+   "title": "Iron Banshee (Deathshrieker) Configuration H",
+   "bytes": 1480
+  },
+  {
+   "id": "sheet/solaris7-13921-configuration-m",
+   "title": "Iron Banshee (Deathshrieker) Configuration M",
+   "bytes": 1515
+  },
+  {
+   "id": "sheet/solaris7-13921-prime",
+   "title": "Iron Banshee (Deathshrieker) Prime",
+   "bytes": 18647
+  },
+  {
+   "id": "sheet/solaris7-13924-configuration-a",
+   "title": "Valravn (Onikuma) Configuration A",
+   "bytes": 1424
+  },
+  {
+   "id": "sheet/solaris7-13924-configuration-b",
+   "title": "Valravn (Onikuma) Configuration B",
+   "bytes": 1475
+  },
+  {
+   "id": "sheet/solaris7-13924-configuration-c",
+   "title": "Valravn (Onikuma) Configuration C",
+   "bytes": 1611
+  },
+  {
+   "id": "sheet/solaris7-13924-configuration-d",
+   "title": "Valravn (Onikuma) Configuration D",
+   "bytes": 1646
+  },
+  {
+   "id": "sheet/solaris7-13924-configuration-e",
+   "title": "Valravn (Onikuma) Configuration E",
+   "bytes": 1491
+  },
+  {
+   "id": "sheet/solaris7-13924-configuration-g",
+   "title": "Valravn (Onikuma) Configuration G",
+   "bytes": 1483
+  },
+  {
+   "id": "sheet/solaris7-13924-configuration-h",
+   "title": "Valravn (Onikuma) Configuration H",
+   "bytes": 1589
+  },
+  {
+   "id": "sheet/solaris7-13924-configuration-m",
+   "title": "Valravn (Onikuma) Configuration M",
+   "bytes": 1559
+  },
+  {
+   "id": "sheet/solaris7-13924-prime",
+   "title": "Valravn (Onikuma) Prime",
+   "bytes": 19068
+  },
+  {
+   "id": "sheet/solaris7-13991",
+   "title": "Buddy Andrews ANBC-II",
+   "bytes": 1670
+  },
+  {
+   "id": "sheet/solaris7-1408",
+   "title": "Gnat LAM GNT-001",
+   "bytes": 1303
+  },
+  {
+   "id": "sheet/solaris7-14139",
+   "title": "Hecuba HCB-2B",
+   "bytes": 1180
+  },
+  {
+   "id": "sheet/solaris7-14479",
+   "title": "Thunderbolt IIC",
+   "bytes": 1492
   },
   {
    "id": "sheet/solaris7-14496-alternate-a",
@@ -4607,6 +5187,21 @@
    "bytes": 10997
   },
   {
+   "id": "sheet/solaris7-1512",
+   "title": "Archer IIC",
+   "bytes": 1296
+  },
+  {
+   "id": "sheet/solaris7-1514",
+   "title": "Hunchback IIC(IH)",
+   "bytes": 1291
+  },
+  {
+   "id": "sheet/solaris7-1526",
+   "title": "Mauler MAL-NC",
+   "bytes": 1396
+  },
+  {
    "id": "sheet/solaris7-15665",
    "title": "Exterminator II EXT-4Db",
    "bytes": 1301
@@ -4700,6 +5295,11 @@
    "id": "sheet/solaris7-16374",
    "title": "MIGDE",
    "bytes": 1209
+  },
+  {
+   "id": "sheet/solaris7-1678",
+   "title": "Enforcer ENF-ITW2",
+   "bytes": 1248
   },
   {
    "id": "sheet/solaris7-17938",
@@ -5102,6 +5702,31 @@
    "bytes": 1393
   },
   {
+   "id": "sheet/solaris7-205-alpha",
+   "title": "Assassin II C Alpha",
+   "bytes": 1265
+  },
+  {
+   "id": "sheet/solaris7-205-beta",
+   "title": "Assassin II C Beta",
+   "bytes": 1259
+  },
+  {
+   "id": "sheet/solaris7-205-delta",
+   "title": "Assassin II C Delta",
+   "bytes": 1311
+  },
+  {
+   "id": "sheet/solaris7-205-gamma",
+   "title": "Assassin II C Gamma",
+   "bytes": 1262
+  },
+  {
+   "id": "sheet/solaris7-205-prime",
+   "title": "Assassin II C Prime",
+   "bytes": 9251
+  },
+  {
    "id": "sheet/solaris7-2412-a",
    "title": "Nobori-nin Omni A",
    "bytes": 1385
@@ -5122,14 +5747,84 @@
    "bytes": 11435
   },
   {
+   "id": "sheet/solaris7-3118",
+   "title": "Hunchback IIC-BP",
+   "bytes": 1330
+  },
+  {
+   "id": "sheet/solaris7-3121",
+   "title": "Bombardier BMB-13C",
+   "bytes": 1282
+  },
+  {
+   "id": "sheet/solaris7-3122",
+   "title": "Jupiter 1",
+   "bytes": 1400
+  },
+  {
+   "id": "sheet/solaris7-3123",
+   "title": "Catapult CPLT K1X",
+   "bytes": 1343
+  },
+  {
+   "id": "sheet/solaris7-3137",
+   "title": "Pillager C",
+   "bytes": 1633
+  },
+  {
+   "id": "sheet/solaris7-3155",
+   "title": "Pillager GB",
+   "bytes": 1367
+  },
+  {
+   "id": "sheet/solaris7-3210",
+   "title": "Crab CRB-72",
+   "bytes": 1252
+  },
+  {
+   "id": "sheet/solaris7-3237",
+   "title": "Marauder X (Ravager Series) MAD-x1(RS)",
+   "bytes": 1393
+  },
+  {
    "id": "sheet/solaris7-3280",
    "title": "MilkMech MILK",
    "bytes": 1245
   },
   {
+   "id": "sheet/solaris7-3465",
+   "title": "Supernova W",
+   "bytes": 1267
+  },
+  {
+   "id": "sheet/solaris7-3466",
+   "title": "Supernova GB",
+   "bytes": 1338
+  },
+  {
    "id": "sheet/solaris7-3493",
    "title": "Flashpoint FPNT-1X",
    "bytes": 1171
+  },
+  {
+   "id": "sheet/solaris7-3880",
+   "title": "Guillotine Refit",
+   "bytes": 1427
+  },
+  {
+   "id": "sheet/solaris7-3965",
+   "title": "Shiva SHV-7A",
+   "bytes": 1357
+  },
+  {
+   "id": "sheet/solaris7-4087",
+   "title": "Viga VG-1A",
+   "bytes": 1137
+  },
+  {
+   "id": "sheet/solaris7-4103",
+   "title": "Viga VG-2B",
+   "bytes": 1129
   },
   {
    "id": "sheet/solaris7-414-alpha",
@@ -5157,9 +5852,89 @@
    "bytes": 1380
   },
   {
+   "id": "sheet/solaris7-4620",
+   "title": "Torcia TC-6R",
+   "bytes": 1212
+  },
+  {
    "id": "sheet/solaris7-4718",
    "title": "Sasha SIGB-SSH",
    "bytes": 1382
+  },
+  {
+   "id": "sheet/solaris7-4864",
+   "title": "Bai Lao Hu BLA-1D",
+   "bytes": 1260
+  },
+  {
+   "id": "sheet/solaris7-4946-alpha",
+   "title": "Marauder MAD-O-1 Alpha",
+   "bytes": 1295
+  },
+  {
+   "id": "sheet/solaris7-4946-beta",
+   "title": "Marauder MAD-O-1 Beta",
+   "bytes": 1481
+  },
+  {
+   "id": "sheet/solaris7-4946-charlie",
+   "title": "Marauder MAD-O-1 Charlie",
+   "bytes": 1396
+  },
+  {
+   "id": "sheet/solaris7-4946-delta",
+   "title": "Marauder MAD-O-1 Delta",
+   "bytes": 1362
+  },
+  {
+   "id": "sheet/solaris7-4946-epsilon",
+   "title": "Marauder MAD-O-1 Epsilon",
+   "bytes": 1494
+  },
+  {
+   "id": "sheet/solaris7-4946-prime",
+   "title": "Marauder MAD-O-1 Prime",
+   "bytes": 15437
+  },
+  {
+   "id": "sheet/solaris7-5083",
+   "title": "Horned Adder 2nd Line",
+   "bytes": 1247
+  },
+  {
+   "id": "sheet/solaris7-5119",
+   "title": "Urbanmech IIC 2",
+   "bytes": 1257
+  },
+  {
+   "id": "sheet/solaris7-5285",
+   "title": "Battlemaster WD",
+   "bytes": 1376
+  },
+  {
+   "id": "sheet/solaris7-5288",
+   "title": "Flea C",
+   "bytes": 1221
+  },
+  {
+   "id": "sheet/solaris7-5601",
+   "title": "Ripper Mystery",
+   "bytes": 1329
+  },
+  {
+   "id": "sheet/solaris7-5712-jannik",
+   "title": "Dauntless Jannik",
+   "bytes": 1365
+  },
+  {
+   "id": "sheet/solaris7-5712-kline",
+   "title": "Dauntless Kline",
+   "bytes": 1388
+  },
+  {
+   "id": "sheet/solaris7-5775",
+   "title": "Hydra 2nd Line",
+   "bytes": 1475
   },
   {
    "id": "sheet/solaris7-5801",
@@ -5167,14 +5942,474 @@
    "bytes": 1455
   },
   {
+   "id": "sheet/solaris7-5820",
+   "title": "Cestus IIC",
+   "bytes": 1289
+  },
+  {
+   "id": "sheet/solaris7-5875-configuration-a",
+   "title": "Pit Viper Configuration A",
+   "bytes": 1386
+  },
+  {
+   "id": "sheet/solaris7-5875-configuration-b",
+   "title": "Pit Viper Configuration B",
+   "bytes": 1378
+  },
+  {
+   "id": "sheet/solaris7-5875-configuration-c",
+   "title": "Pit Viper Configuration C",
+   "bytes": 1376
+  },
+  {
+   "id": "sheet/solaris7-5875-configuration-d",
+   "title": "Pit Viper Configuration D",
+   "bytes": 1381
+  },
+  {
+   "id": "sheet/solaris7-5875-primary-configuration",
+   "title": "Pit Viper Prime",
+   "bytes": 14097
+  },
+  {
+   "id": "sheet/solaris7-5880",
+   "title": "Sand Viper SKN",
+   "bytes": 1222
+  },
+  {
+   "id": "sheet/solaris7-5909",
+   "title": "Mist Demon 2nd Line",
+   "bytes": 1257
+  },
+  {
+   "id": "sheet/solaris7-5918",
+   "title": "Jackhammer JAC-3",
+   "bytes": 1397
+  },
+  {
+   "id": "sheet/solaris7-5967",
+   "title": "Gladiator GLD-1R",
+   "bytes": 1409
+  },
+  {
+   "id": "sheet/solaris7-5977",
+   "title": "Scarab 2nd Line",
+   "bytes": 1105
+  },
+  {
+   "id": "sheet/solaris7-6099",
+   "title": "Fire Viper 2nd Line",
+   "bytes": 1152
+  },
+  {
+   "id": "sheet/solaris7-6168",
+   "title": "Scion 2nd Line",
+   "bytes": 1256
+  },
+  {
+   "id": "sheet/solaris7-6517",
+   "title": "UrbanMech IIC 3",
+   "bytes": 1200
+  },
+  {
+   "id": "sheet/solaris7-6570",
+   "title": "War Dog WD",
+   "bytes": 1403
+  },
+  {
+   "id": "sheet/solaris7-6612-configuration-a",
+   "title": "Osprey Configuration A",
+   "bytes": 1362
+  },
+  {
+   "id": "sheet/solaris7-6612-configuration-b",
+   "title": "Osprey Configuration B",
+   "bytes": 1245
+  },
+  {
+   "id": "sheet/solaris7-6612-configuration-c",
+   "title": "Osprey Configuration C",
+   "bytes": 1287
+  },
+  {
+   "id": "sheet/solaris7-6612-primary-configuration",
+   "title": "Osprey Prime",
+   "bytes": 11207
+  },
+  {
+   "id": "sheet/solaris7-6680",
+   "title": "Outlaw LAW-2D",
+   "bytes": 1204
+  },
+  {
+   "id": "sheet/solaris7-6681",
+   "title": "\"Rebel\" XX-1X",
+   "bytes": 1182
+  },
+  {
+   "id": "sheet/solaris7-6694",
+   "title": "\"Guardian\" XX-2X",
+   "bytes": 1260
+  },
+  {
+   "id": "sheet/solaris7-6702",
+   "title": "Hollander IIC",
+   "bytes": 1169
+  },
+  {
+   "id": "sheet/solaris7-6703",
+   "title": "Hollander IIC 2",
+   "bytes": 1185
+  },
+  {
+   "id": "sheet/solaris7-6706",
+   "title": "Outlaw LAW-5D",
+   "bytes": 1316
+  },
+  {
+   "id": "sheet/solaris7-6784",
+   "title": "UrbanMech IIC 4",
+   "bytes": 1228
+  },
+  {
+   "id": "sheet/solaris7-6811",
+   "title": "Warhammer WHM-6X",
+   "bytes": 1317
+  },
+  {
+   "id": "sheet/solaris7-6888",
+   "title": "Thunderbolt IIC 3",
+   "bytes": 1287
+  },
+  {
+   "id": "sheet/solaris7-6976",
+   "title": "Sagittaire IIC Prototype",
+   "bytes": 1442
+  },
+  {
+   "id": "sheet/solaris7-7204",
+   "title": "King Crab KGC-0000G",
+   "bytes": 1238
+  },
+  {
+   "id": "sheet/solaris7-7205",
+   "title": "Marauder II MAD-4G",
+   "bytes": 1241
+  },
+  {
+   "id": "sheet/solaris7-7206",
+   "title": "Marauder MAD-3G",
+   "bytes": 1188
+  },
+  {
+   "id": "sheet/solaris7-7207",
+   "title": "Marauder MAD-3MG",
+   "bytes": 1206
+  },
+  {
+   "id": "sheet/solaris7-7231",
+   "title": "Battlemaster BLR-1DG",
+   "bytes": 1270
+  },
+  {
+   "id": "sheet/solaris7-7233",
+   "title": "Battlemaster BLR-1GG",
+   "bytes": 1291
+  },
+  {
+   "id": "sheet/solaris7-7234",
+   "title": "Battlemaster BLR-1SG",
+   "bytes": 1295
+  },
+  {
+   "id": "sheet/solaris7-7260",
+   "title": "Orion ON1-VAG",
+   "bytes": 1245
+  },
+  {
+   "id": "sheet/solaris7-7261",
+   "title": "Thunderbolt TDR-5SSG",
+   "bytes": 1257
+  },
+  {
+   "id": "sheet/solaris7-7335",
+   "title": "Velociraptor VR5-ZP",
+   "bytes": 1176
+  },
+  {
+   "id": "sheet/solaris7-7349",
+   "title": "Zeus ZEU-6TG",
+   "bytes": 1196
+  },
+  {
+   "id": "sheet/solaris7-7361",
+   "title": "Battlemaster BLR-1GGA",
+   "bytes": 1293
+  },
+  {
+   "id": "sheet/solaris7-7395",
+   "title": "Zeus IIC 5",
+   "bytes": 1333
+  },
+  {
+   "id": "sheet/solaris7-7413",
+   "title": "Desperado DRP-D0",
+   "bytes": 1202
+  },
+  {
+   "id": "sheet/solaris7-7419",
+   "title": "Battlemaster BLR-5X",
+   "bytes": 1358
+  },
+  {
+   "id": "sheet/solaris7-7421",
+   "title": "Blackjack BJ-2DB",
+   "bytes": 1290
+  },
+  {
+   "id": "sheet/solaris7-7422-a",
+   "title": "Enforcer ENF-OX A",
+   "bytes": 1213
+  },
+  {
+   "id": "sheet/solaris7-7422-b",
+   "title": "Enforcer ENF-OX B",
+   "bytes": 1265
+  },
+  {
+   "id": "sheet/solaris7-7422-c",
+   "title": "Enforcer ENF-OX C",
+   "bytes": 1231
+  },
+  {
+   "id": "sheet/solaris7-7422-d",
+   "title": "Enforcer ENF-OX D",
+   "bytes": 1286
+  },
+  {
+   "id": "sheet/solaris7-7422-primary",
+   "title": "Enforcer ENF-OX Prime",
+   "bytes": 8705
+  },
+  {
+   "id": "sheet/solaris7-7423",
+   "title": "Blackjack BJ-ARDC",
+   "bytes": 1255
+  },
+  {
+   "id": "sheet/solaris7-7427",
+   "title": "Marauder II MAD-8R",
+   "bytes": 1311
+  },
+  {
+   "id": "sheet/solaris7-7440",
+   "title": "Maul ML-1",
+   "bytes": 1226
+  },
+  {
+   "id": "sheet/solaris7-7656",
+   "title": "Sagittaire IIC 2",
+   "bytes": 1428
+  },
+  {
+   "id": "sheet/solaris7-7734",
+   "title": "Atlas IIC 3",
+   "bytes": 1393
+  },
+  {
+   "id": "sheet/solaris7-808",
+   "title": "Protector ENF-4P",
+   "bytes": 1194
+  },
+  {
+   "id": "sheet/solaris7-8220",
+   "title": "Falconer IIC",
+   "bytes": 1265
+  },
+  {
    "id": "sheet/solaris7-8268",
    "title": "Teufel TEF-1L",
    "bytes": 1177
   },
   {
+   "id": "sheet/solaris7-8302",
+   "title": "Cougar XJ-7",
+   "bytes": 1255
+  },
+  {
+   "id": "sheet/solaris7-850",
+   "title": "Marauder II MAD-5BF",
+   "bytes": 1365
+  },
+  {
+   "id": "sheet/solaris7-852",
+   "title": "Rifleman III RFM-IIIA",
+   "bytes": 1374
+  },
+  {
+   "id": "sheet/solaris7-8586",
+   "title": "Supernova SKR",
+   "bytes": 1278
+  },
+  {
+   "id": "sheet/solaris7-9138",
+   "title": "Annihilator ANH-1B",
+   "bytes": 1219
+  },
+  {
+   "id": "sheet/solaris7-9221-a",
+   "title": "Blood Jaguar A",
+   "bytes": 1377
+  },
+  {
+   "id": "sheet/solaris7-9221-b",
+   "title": "Blood Jaguar B",
+   "bytes": 1362
+  },
+  {
+   "id": "sheet/solaris7-9221-c",
+   "title": "Blood Jaguar C",
+   "bytes": 1378
+  },
+  {
+   "id": "sheet/solaris7-9221-d",
+   "title": "Blood Jaguar D",
+   "bytes": 1374
+  },
+  {
+   "id": "sheet/solaris7-9221-e",
+   "title": "Blood Jaguar E",
+   "bytes": 1377
+  },
+  {
+   "id": "sheet/solaris7-9221-h",
+   "title": "Blood Jaguar H",
+   "bytes": 1383
+  },
+  {
+   "id": "sheet/solaris7-9221-prime",
+   "title": "Blood Jaguar Prime",
+   "bytes": 18295
+  },
+  {
+   "id": "sheet/solaris7-9221-s",
+   "title": "Blood Jaguar S",
+   "bytes": 1446
+  },
+  {
+   "id": "sheet/solaris7-9232",
+   "title": "Marauder MAD-3Da",
+   "bytes": 1224
+  },
+  {
    "id": "sheet/solaris7-9354",
    "title": "Peng TJS-1HP",
    "bytes": 1143
+  },
+  {
+   "id": "sheet/solaris7-9501",
+   "title": "Sentinel IIC STNIIC-3V",
+   "bytes": 1259
+  },
+  {
+   "id": "sheet/solaris7-9523",
+   "title": "Peregrine Falcon PGF-1B",
+   "bytes": 1431
+  },
+  {
+   "id": "sheet/solaris7-9550",
+   "title": "Enfield F ENDF-3Q",
+   "bytes": 1382
+  },
+  {
+   "id": "sheet/solaris7-9810-a",
+   "title": "Jade Phoenix A",
+   "bytes": 1445
+  },
+  {
+   "id": "sheet/solaris7-9810-b",
+   "title": "Jade Phoenix B",
+   "bytes": 1374
+  },
+  {
+   "id": "sheet/solaris7-9810-c",
+   "title": "Jade Phoenix C",
+   "bytes": 1352
+  },
+  {
+   "id": "sheet/solaris7-9810-d",
+   "title": "Jade Phoenix D",
+   "bytes": 1394
+  },
+  {
+   "id": "sheet/solaris7-9810-e",
+   "title": "Jade Phoenix E",
+   "bytes": 1430
+  },
+  {
+   "id": "sheet/solaris7-9810-g",
+   "title": "Jade Phoenix G",
+   "bytes": 1325
+  },
+  {
+   "id": "sheet/solaris7-9810-h",
+   "title": "Jade Phoenix H",
+   "bytes": 1381
+  },
+  {
+   "id": "sheet/solaris7-9810-prime",
+   "title": "Jade Phoenix Prime",
+   "bytes": 17125
+  },
+  {
+   "id": "sheet/solaris7-9861",
+   "title": "Annihilator ANH-4P",
+   "bytes": 1260
+  },
+  {
+   "id": "sheet/solaris7-9867-a",
+   "title": "Goliath A",
+   "bytes": 1384
+  },
+  {
+   "id": "sheet/solaris7-9867-b",
+   "title": "Goliath B",
+   "bytes": 1245
+  },
+  {
+   "id": "sheet/solaris7-9867-c",
+   "title": "Goliath C",
+   "bytes": 1217
+  },
+  {
+   "id": "sheet/solaris7-9867-d",
+   "title": "Goliath D",
+   "bytes": 1264
+  },
+  {
+   "id": "sheet/solaris7-9867-e",
+   "title": "Goliath E",
+   "bytes": 1219
+  },
+  {
+   "id": "sheet/solaris7-9867-g",
+   "title": "Goliath G",
+   "bytes": 1282
+  },
+  {
+   "id": "sheet/solaris7-9867-h",
+   "title": "Goliath H",
+   "bytes": 1279
+  },
+  {
+   "id": "sheet/solaris7-9867-prime",
+   "title": "Goliath Prime",
+   "bytes": 24793
+  },
+  {
+   "id": "sheet/solaris7-9867-s",
+   "title": "Goliath S",
+   "bytes": 1357
   },
   {
    "id": "sheet/solaris7-9872",
@@ -5999,7 +7234,7 @@
   {
    "id": "sheet/solaris7-bay-nb-dauntless-prime",
    "title": "Dauntless Prime",
-   "bytes": 11994
+   "bytes": 17046
   },
   {
    "id": "sheet/solaris7-bay-nb-destroyer-dest-d",
@@ -7345,6 +8580,66 @@
    "id": "sheet/solaris7-bay-wolfhound-iic-3",
    "title": "Wolfhound IIC 3",
    "bytes": 1368
+  },
+  {
+   "id": "sheet/solaris7-eo-asn-eo",
+   "title": "Assassin ASN-EO",
+   "bytes": 1380
+  },
+  {
+   "id": "sheet/solaris7-eo-asn-eo-ii",
+   "title": "Assassin ASN-EO II",
+   "bytes": 1341
+  },
+  {
+   "id": "sheet/solaris7-eo-axm-eo",
+   "title": "Axeman AXM-EO",
+   "bytes": 1330
+  },
+  {
+   "id": "sheet/solaris7-eo-bcn-eo",
+   "title": "Buccaneer BCN-EO",
+   "bytes": 1341
+  },
+  {
+   "id": "sheet/solaris7-eo-bkw-eo",
+   "title": "Black Watch BKW-EO",
+   "bytes": 1376
+  },
+  {
+   "id": "sheet/solaris7-eo-brz-eo",
+   "title": "Berserker BRZ-EO",
+   "bytes": 1365
+  },
+  {
+   "id": "sheet/solaris7-eo-bsn-eo-ii",
+   "title": "Bishamon BSN-EO II",
+   "bytes": 1367
+  },
+  {
+   "id": "sheet/solaris7-eo-crd-eo",
+   "title": "Crusader CRD-EO",
+   "bytes": 1307
+  },
+  {
+   "id": "sheet/solaris7-eo-hgn-eo-ii",
+   "title": "Highlander HGN-EO II",
+   "bytes": 1399
+  },
+  {
+   "id": "sheet/solaris7-eo-st-eo",
+   "title": "Shootist ST-EO",
+   "bytes": 1440
+  },
+  {
+   "id": "sheet/solaris7-eo-warhammer-iic-eo-1",
+   "title": "Warhammer IIC EO-1",
+   "bytes": 1427
+  },
+  {
+   "id": "sheet/solaris7-eo-zeu-eo-ii",
+   "title": "Zeus ZEU-EO-II",
+   "bytes": 1354
   },
   {
    "id": "sheet/solaris7-fighter-552",
