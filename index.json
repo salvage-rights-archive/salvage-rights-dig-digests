@@ -159,7 +159,7 @@
   {
    "id": "armory/new-111",
    "title": "Hunters' Mech Yard",
-   "bytes": 4800
+   "bytes": 6739
   },
   {
    "id": "armory/new-112",
@@ -174,7 +174,7 @@
   {
    "id": "armory/new-1136",
    "title": "Star League Phoenix Shipyards",
-   "bytes": 408
+   "bytes": 8878
   },
   {
    "id": "armory/new-1139",
@@ -424,7 +424,7 @@
   {
    "id": "armory/new-16",
    "title": "MadDragon Modifications",
-   "bytes": 9452
+   "bytes": 10067
   },
   {
    "id": "armory/new-1610",
@@ -689,7 +689,7 @@
   {
    "id": "armory/new-2110",
    "title": "American mercenary development",
-   "bytes": 9399
+   "bytes": 18130
   },
   {
    "id": "armory/new-2147",
@@ -1204,7 +1204,7 @@
   {
    "id": "armory/new-710",
    "title": "Devonshire Heavy Aerospace Incorporated of Marlette",
-   "bytes": 2151
+   "bytes": 29345
   },
   {
    "id": "armory/new-711",
@@ -1294,7 +1294,7 @@
   {
    "id": "armory/new-818",
    "title": "Quantum-Tech Industries",
-   "bytes": 13399
+   "bytes": 20850
   },
   {
    "id": "armory/new-828",
@@ -8642,9 +8642,44 @@
    "bytes": 1354
   },
   {
+   "id": "sheet/solaris7-fighter-311",
+   "title": "Seydelitz IIC",
+   "bytes": 894
+  },
+  {
+   "id": "sheet/solaris7-fighter-415",
+   "title": "Granicus 1",
+   "bytes": 1208
+  },
+  {
+   "id": "sheet/solaris7-fighter-424",
+   "title": "Venture VEN-1D",
+   "bytes": 1316
+  },
+  {
+   "id": "sheet/solaris7-fighter-438",
+   "title": "Preybird PRB-1",
+   "bytes": 798
+  },
+  {
    "id": "sheet/solaris7-fighter-552",
    "title": "Revenant RVM-TR",
    "bytes": 1046
+  },
+  {
+   "id": "sheet/solaris7-fighter-556",
+   "title": "Thunderclap TBR-43T",
+   "bytes": 1089
+  },
+  {
+   "id": "sheet/solaris7-fighter-562",
+   "title": "Banshee II BSE-X4",
+   "bytes": 1098
+  },
+  {
+   "id": "sheet/solaris7-fighter-605",
+   "title": "Hacksaw HAK-1A",
+   "bytes": 1482
   },
   {
    "id": "sheet/solaris7-fighter-607-prime",
@@ -8655,6 +8690,16 @@
    "id": "sheet/solaris7-fighter-608-prime",
    "title": "Comanche Prime",
    "bytes": 4734
+  },
+  {
+   "id": "sheet/solaris7-fighter-645-prime",
+   "title": "Bennu Prime",
+   "bytes": 6316
+  },
+  {
+   "id": "sheet/solaris7-fighter-650",
+   "title": "Phoenix PHX-1X",
+   "bytes": 1340
   },
   {
    "id": "sheet/solaris7-fighter-697-dfc-pp-atmosphere",
@@ -8927,6 +8972,16 @@
    "bytes": 975
   },
   {
+   "id": "sheet/solaris7-ship-1114",
+   "title": "Outpost Arcturus-1",
+   "bytes": 11297
+  },
+  {
+   "id": "sheet/solaris7-ship-1155",
+   "title": "Navarone",
+   "bytes": 22058
+  },
+  {
    "id": "sheet/solaris7-ship-1166",
    "title": "Space Ball One",
    "bytes": 961001
@@ -8934,12 +8989,132 @@
   {
    "id": "sheet/solaris7-ship-1168",
    "title": "Scorpion TroopShip",
-   "bytes": 9513
+   "bytes": 9517
+  },
+  {
+   "id": "sheet/solaris7-ship-1293",
+   "title": "Libertad class Corvette Block II",
+   "bytes": 12467
+  },
+  {
+   "id": "sheet/solaris7-ship-1319",
+   "title": "Tirpitz class Battleship",
+   "bytes": 26996
+  },
+  {
+   "id": "sheet/solaris7-ship-1322",
+   "title": "Catalyst class Tanker",
+   "bytes": 9220
+  },
+  {
+   "id": "sheet/solaris7-ship-1333",
+   "title": "Hokosaki class Frigate",
+   "bytes": 17151
+  },
+  {
+   "id": "sheet/solaris7-ship-1340",
+   "title": "Magistrate Class \"Pocket WarShip\"",
+   "bytes": 12120
+  },
+  {
+   "id": "sheet/solaris7-ship-1350",
+   "title": "Pearl Harbor QT",
+   "bytes": 7026
+  },
+  {
+   "id": "sheet/solaris7-ship-1359",
+   "title": "Lionheart (Destroyer)",
+   "bytes": 13301
+  },
+  {
+   "id": "sheet/solaris7-ship-1376",
+   "title": "Behemoth CV",
+   "bytes": 31233
+  },
+  {
+   "id": "sheet/solaris7-ship-1377",
+   "title": "Behemoth BV III",
+   "bytes": 22587
+  },
+  {
+   "id": "sheet/solaris7-ship-1378",
+   "title": "Behemoth CV III",
+   "bytes": 21999
+  },
+  {
+   "id": "sheet/solaris7-ship-1379",
+   "title": "Behemoth CV II",
+   "bytes": 31031
+  },
+  {
+   "id": "sheet/solaris7-ship-1380",
+   "title": "Behemotha CVIII",
+   "bytes": 22052
+  },
+  {
+   "id": "sheet/solaris7-ship-526",
+   "title": "Confederate SKDS",
+   "bytes": 5285
+  },
+  {
+   "id": "sheet/solaris7-ship-527",
+   "title": "Hunting Hawk II SKDS",
+   "bytes": 11542
+  },
+  {
+   "id": "sheet/solaris7-ship-528",
+   "title": "Red Hawk SKDS",
+   "bytes": 10119
+  },
+  {
+   "id": "sheet/solaris7-ship-529",
+   "title": "Triumph C SKDS",
+   "bytes": 8159
+  },
+  {
+   "id": "sheet/solaris7-ship-530",
+   "title": "Overlord C-2 SKDS",
+   "bytes": 10699
+  },
+  {
+   "id": "sheet/solaris7-ship-531",
+   "title": "Lion Rampant SKDS",
+   "bytes": 10702
+  },
+  {
+   "id": "sheet/solaris7-ship-532",
+   "title": "Swift SKDS",
+   "bytes": 9529
+  },
+  {
+   "id": "sheet/solaris7-ship-533",
+   "title": "Leopard SKDS Assault",
+   "bytes": 10265
+  },
+  {
+   "id": "sheet/solaris7-ship-534",
+   "title": "Leopard-SKDS VISM",
+   "bytes": 7001
   },
   {
    "id": "sheet/solaris7-ship-74",
    "title": "Taskmaster TM-A3",
    "bytes": 2115
+  },
+  {
+   "id": "sheet/solaris7-ship-799",
+   "title": "Raiko (Assault Ship)",
+   "bytes": 5719
+  },
+  {
+   "id": "sheet/solaris7-ship-823",
+   "title": "Charlemagne Corvette",
+   "bytes": 5186
+  },
+  {
+   "id": "sheet/solaris7-ship-960",
+   "title": "Grackle Assault Dropship",
+   "bytes": 14361
   },
   {
    "id": "sheet/solaris7-suit-146",
