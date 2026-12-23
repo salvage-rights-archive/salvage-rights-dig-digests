@@ -3907,6 +3907,11 @@
    "bytes": 322261
   },
   {
+   "id": "list/solaris7-writings",
+   "title": "Stories and articles of the old Solaris7 site",
+   "bytes": 180022
+  },
+  {
    "id": "sheet/solaris7-10008",
    "title": "Battlemaster BLR-3D",
    "bytes": 1289
@@ -9137,6 +9142,11 @@
    "bytes": 1361
   },
   {
+   "id": "sheet/solaris7-forum-bakamech-bkm-01",
+   "title": "Bakamech BKM-01",
+   "bytes": 1860
+  },
+  {
    "id": "sheet/solaris7-forum-banshee-bnc-4k",
    "title": "Banshee BNC-4K",
    "bytes": 1321
@@ -9577,14 +9587,39 @@
    "bytes": 1209
   },
   {
+   "id": "sheet/solaris7-suit-forum-intruder",
+   "title": "Intruder",
+   "bytes": 1536
+  },
+  {
    "id": "sheet/solaris7-suit-forum-mainstay",
    "title": "Mainstay",
    "bytes": 1042
   },
   {
+   "id": "sheet/solaris7-suit-forum-medium-laser-suit",
+   "title": "Medium Laser Suit",
+   "bytes": 1007
+  },
+  {
    "id": "sheet/solaris7-suit-forum-protector-ccba",
    "title": "Protector CCBA",
    "bytes": 1893
+  },
+  {
+   "id": "sheet/solaris7-suit-forum-riker-suit",
+   "title": "Riker's Medium Suit",
+   "bytes": 989
+  },
+  {
+   "id": "sheet/solaris7-suit-forum-sapper-xm909",
+   "title": "Sapper Engineer Powered Armor XM909",
+   "bytes": 1490
+  },
+  {
+   "id": "sheet/solaris7-suit-forum-spacer",
+   "title": "Spacer",
+   "bytes": 1480
   },
   {
    "id": "sheet/solaris7-suit-forum-trooper-mk4",
