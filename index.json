@@ -6442,6 +6442,16 @@
    "bytes": 1614
   },
   {
+   "id": "sheet/solaris7-article-adze",
+   "title": "Adze",
+   "bytes": 1360
+  },
+  {
+   "id": "sheet/solaris7-article-kriss",
+   "title": "Kriss",
+   "bytes": 1424
+  },
+  {
    "id": "sheet/solaris7-bay-3025-playing-about-in-the-mech-hanger",
    "title": "Quickdraw QKD-1RVV",
    "bytes": 1325
@@ -6490,6 +6500,31 @@
    "id": "sheet/solaris7-bay-armored-car-type-d",
    "title": "Armored Car Type D",
    "bytes": 372
+  },
+  {
+   "id": "sheet/solaris7-bay-article-arsenal",
+   "title": "Arsenal",
+   "bytes": 19981
+  },
+  {
+   "id": "sheet/solaris7-bay-article-snow-raven-a",
+   "title": "Snow Raven A",
+   "bytes": 1055
+  },
+  {
+   "id": "sheet/solaris7-bay-article-snow-raven-b",
+   "title": "Snow Raven B",
+   "bytes": 1106
+  },
+  {
+   "id": "sheet/solaris7-bay-article-snow-raven-c",
+   "title": "Snow Raven C",
+   "bytes": 1094
+  },
+  {
+   "id": "sheet/solaris7-bay-article-snow-raven-d",
+   "title": "Snow Raven D",
+   "bytes": 968
   },
   {
    "id": "sheet/solaris7-bay-atlas-as7-d3",
@@ -9960,6 +9995,66 @@
    "id": "sheet/solaris7-vehicle-943",
    "title": "Light APC (Wheeled)",
    "bytes": 456
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-grizzly-avgp",
+   "title": "Grizzly AVGP",
+   "bytes": 678
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-grizzly-avgp-2",
+   "title": "Grizzly AVGP 2",
+   "bytes": 638
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-grizzly-avgp-3",
+   "title": "Grizzly AVGP 3",
+   "bytes": 789
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-militia-unit-ii-apc-flamer",
+   "title": "Militia Unit II APC (Flamer)",
+   "bytes": 669
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-militia-unit-ii-apc-heavy",
+   "title": "Militia Unit II APC (Heavy)",
+   "bytes": 602
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-militia-unit-ii-apc-lrm",
+   "title": "Militia Unit II APC (LRM)",
+   "bytes": 754
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-militia-unit-ii-apc-machine-gun",
+   "title": "Militia Unit II APC (Machine Gun)",
+   "bytes": 678
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-militia-unit-ii-apc-srm",
+   "title": "Militia Unit II APC (SRM)",
+   "bytes": 754
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-militia-unit-ii-flamer",
+   "title": "Militia Unit II Flamer",
+   "bytes": 664
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-militia-unit-ii-lrm",
+   "title": "Militia Unit II LRM",
+   "bytes": 589
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-militia-unit-ii-machine-gun",
+   "title": "Militia Unit II Machine Gun",
+   "bytes": 673
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-militia-unit-ii-srm",
+   "title": "Militia Unit II SRM",
+   "bytes": 589
   },
   {
    "id": "sheet/solaris7-vehicle-forum-kanga-sow",
