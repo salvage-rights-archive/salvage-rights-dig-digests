@@ -854,7 +854,7 @@
   {
    "id": "armory/new-32",
    "title": "Urbanmech Paradise",
-   "bytes": 13648
+   "bytes": 14925
   },
   {
    "id": "armory/new-340",
@@ -4604,7 +4604,12 @@
   {
    "id": "sheet/solaris7-13122",
    "title": "Serf SRF-50B",
-   "bytes": 1580
+   "bytes": 1551
+  },
+  {
+   "id": "sheet/solaris7-13251",
+   "title": "Marduk MRD-2C",
+   "bytes": 1167
   },
   {
    "id": "sheet/solaris7-13278",
@@ -8967,6 +8972,176 @@
    "bytes": 1326
   },
   {
+   "id": "sheet/solaris7-forum-archer-arc-2r-c",
+   "title": "Archer ARC-2R (C)",
+   "bytes": 1259
+  },
+  {
+   "id": "sheet/solaris7-forum-atlas-as7-d-c",
+   "title": "Atlas AS7-D (C)",
+   "bytes": 1392
+  },
+  {
+   "id": "sheet/solaris7-forum-atlas-as7-d-mod-r",
+   "title": "Atlas AS7-D mod R",
+   "bytes": 1361
+  },
+  {
+   "id": "sheet/solaris7-forum-banshee-bnc-4k",
+   "title": "Banshee BNC-4K",
+   "bytes": 1321
+  },
+  {
+   "id": "sheet/solaris7-forum-bigger-eggshell-be1-s",
+   "title": "Bigger Eggshell BE1-S",
+   "bytes": 1252
+  },
+  {
+   "id": "sheet/solaris7-forum-clint-clnt-6-3l",
+   "title": "Clint CLNT-6-3L",
+   "bytes": 1438
+  },
+  {
+   "id": "sheet/solaris7-forum-contest-mech-cm",
+   "title": "Contest Mech CM",
+   "bytes": 1452
+  },
+  {
+   "id": "sheet/solaris7-forum-dervish-dv-44e",
+   "title": "Dervish DV-44E",
+   "bytes": 1386
+  },
+  {
+   "id": "sheet/solaris7-forum-er-ppc-light-mech",
+   "title": "ER PPC Light 'Mech",
+   "bytes": 1346
+  },
+  {
+   "id": "sheet/solaris7-forum-fire-cricket-fct-3e",
+   "title": "Fire Cricket FCT-3E",
+   "bytes": 1420
+  },
+  {
+   "id": "sheet/solaris7-forum-forestry-mech-mod",
+   "title": "Forestry 'Mech Mod",
+   "bytes": 1234
+  },
+  {
+   "id": "sheet/solaris7-forum-guillotine-glt-oa",
+   "title": "Guillotine GLT-OA",
+   "bytes": 1348
+  },
+  {
+   "id": "sheet/solaris7-forum-guillotine-glt-oa2",
+   "title": "Guillotine GLT-OA2",
+   "bytes": 1358
+  },
+  {
+   "id": "sheet/solaris7-forum-gunslinger-gun-erd",
+   "title": "Gunslinger GUN-#ERD",
+   "bytes": 1531
+  },
+  {
+   "id": "sheet/solaris7-forum-ha-otoko-hko-1d",
+   "title": "Ha Otoko HKO-1D",
+   "bytes": 1438
+  },
+  {
+   "id": "sheet/solaris7-forum-knightmare-prototype-x-01",
+   "title": "Knightmare Prototype X-01",
+   "bytes": 1331
+  },
+  {
+   "id": "sheet/solaris7-forum-locust-lct-1u",
+   "title": "Locust LCT-1U",
+   "bytes": 1153
+  },
+  {
+   "id": "sheet/solaris7-forum-marauder-mad-3r-c",
+   "title": "Marauder MAD-3R (C)",
+   "bytes": 1272
+  },
+  {
+   "id": "sheet/solaris7-forum-marauder-mad-4d2",
+   "title": "Marauder MAD-4D2",
+   "bytes": 1497
+  },
+  {
+   "id": "sheet/solaris7-forum-mining-mech-mod",
+   "title": "Mining 'Mech Mod",
+   "bytes": 1243
+  },
+  {
+   "id": "sheet/solaris7-forum-orion-on1-u2",
+   "title": "Orion ON1-U2",
+   "bytes": 1326
+  },
+  {
+   "id": "sheet/solaris7-forum-rifleman-rfl-3n-c",
+   "title": "Rifleman RFL-3N (C)",
+   "bytes": 1185
+  },
+  {
+   "id": "sheet/solaris7-forum-shadow-hawk-k2",
+   "title": "Shadow Hawk K2",
+   "bytes": 1317
+  },
+  {
+   "id": "sheet/solaris7-forum-thunderbolt-tdr-5s-c",
+   "title": "Thunderbolt TDR-5S (C)",
+   "bytes": 1270
+  },
+  {
+   "id": "sheet/solaris7-forum-thunderbolt-tdr-6s2",
+   "title": "Thunderbolt TDR-6S2",
+   "bytes": 1619
+  },
+  {
+   "id": "sheet/solaris7-forum-timberbot",
+   "title": "TimberBot",
+   "bytes": 1268
+  },
+  {
+   "id": "sheet/solaris7-forum-timberbot-combat-mod1",
+   "title": "TimberBot Combat MOD1",
+   "bytes": 1318
+  },
+  {
+   "id": "sheet/solaris7-forum-timberbot-combat-mod2",
+   "title": "TimberBot Combat MOD2",
+   "bytes": 1307
+  },
+  {
+   "id": "sheet/solaris7-forum-trebuchet-tbt-5n2",
+   "title": "Trebuchet TBT-5N2",
+   "bytes": 1547
+  },
+  {
+   "id": "sheet/solaris7-forum-trebuchet-tbt-9t",
+   "title": "Trebuchet TBT-9T",
+   "bytes": 1372
+  },
+  {
+   "id": "sheet/solaris7-forum-troll-trl-m5",
+   "title": "Troll TRL-M5",
+   "bytes": 1482
+  },
+  {
+   "id": "sheet/solaris7-forum-valkyrie-vlk-qf2",
+   "title": "Valkyrie VLK-QF2",
+   "bytes": 1345
+  },
+  {
+   "id": "sheet/solaris7-forum-victor-vtr-9b-c",
+   "title": "Victor VTR-9B (C)",
+   "bytes": 1292
+  },
+  {
+   "id": "sheet/solaris7-forum-warhammer-whm-6r-c",
+   "title": "Warhammer WHM-6R (C)",
+   "bytes": 1385
+  },
+  {
    "id": "sheet/solaris7-proto-71",
    "title": "Campe",
    "bytes": 975
@@ -9520,6 +9695,11 @@
    "id": "sheet/solaris7-vehicle-943",
    "title": "Light APC (Wheeled)",
    "bytes": 456
+  },
+  {
+   "id": "sheet/solaris7-vehicle-forum-kanga-sow",
+   "title": "Kanga SoW",
+   "bytes": 694
   },
   {
    "id": "site/pleiades",
