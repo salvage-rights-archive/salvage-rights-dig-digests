@@ -194,7 +194,7 @@
   {
    "id": "armory/new-1148",
    "title": "Robertson Mechworks",
-   "bytes": 29106
+   "bytes": 29354
   },
   {
    "id": "armory/new-1149",
@@ -299,7 +299,7 @@
   {
    "id": "armory/new-1418",
    "title": "American Arms Incorparated",
-   "bytes": 25662
+   "bytes": 25710
   },
   {
    "id": "armory/new-1438",
@@ -534,7 +534,7 @@
   {
    "id": "armory/new-1750",
    "title": "Tactical Equipment And Munitions",
-   "bytes": 83663
+   "bytes": 83951
   },
   {
    "id": "armory/new-1753",
@@ -1264,7 +1264,7 @@
   {
    "id": "armory/new-787",
    "title": "Black Hawk Mechworks",
-   "bytes": 13204
+   "bytes": 13220
   },
   {
    "id": "armory/new-788",
@@ -3149,7 +3149,7 @@
   {
    "id": "bay/captain",
    "title": "Captain, Solaris7",
-   "bytes": 5493
+   "bytes": 5619
   },
   {
    "id": "bay/captain-wulfson",
@@ -4114,7 +4114,7 @@
   {
    "id": "sheet/solaris7-11098",
    "title": "Battlemaster IIC 'D1'",
-   "bytes": 1334
+   "bytes": 1359
   },
   {
    "id": "sheet/solaris7-11129",
@@ -4149,7 +4149,7 @@
   {
    "id": "sheet/solaris7-11363",
    "title": "Archer IIC 'D6-B'",
-   "bytes": 1393
+   "bytes": 1493
   },
   {
    "id": "sheet/solaris7-11409",
@@ -4229,7 +4229,7 @@
   {
    "id": "sheet/solaris7-11958",
    "title": "Dwarf Atlas DWFATL",
-   "bytes": 1477
+   "bytes": 1502
   },
   {
    "id": "sheet/solaris7-11962",
@@ -4579,7 +4579,7 @@
   {
    "id": "sheet/solaris7-12786",
    "title": "Javelin JVN-11N",
-   "bytes": 1394
+   "bytes": 1410
   },
   {
    "id": "sheet/solaris7-12788",
@@ -4834,7 +4834,7 @@
   {
    "id": "sheet/solaris7-14479",
    "title": "Thunderbolt IIC",
-   "bytes": 1492
+   "bytes": 1517
   },
   {
    "id": "sheet/solaris7-14496-alternate-a",
@@ -4894,7 +4894,7 @@
   {
    "id": "sheet/solaris7-14506-alternate-d",
    "title": "Night Gyr NGR-1M Configuration D",
-   "bytes": 1442
+   "bytes": 1506
   },
   {
    "id": "sheet/solaris7-14506-alternate-e",
@@ -4909,7 +4909,7 @@
   {
    "id": "sheet/solaris7-14506-primary",
    "title": "Night Gyr NGR-1M Prime",
-   "bytes": 18327
+   "bytes": 18651
   },
   {
    "id": "sheet/solaris7-14507",
@@ -4924,7 +4924,7 @@
   {
    "id": "sheet/solaris7-14508-configuration-b",
    "title": "Cross Bow CSB-1O Configuration B",
-   "bytes": 1480
+   "bytes": 1512
   },
   {
    "id": "sheet/solaris7-14508-configuration-c",
@@ -4954,7 +4954,7 @@
   {
    "id": "sheet/solaris7-14508-prime",
    "title": "Cross Bow CSB-1O Prime",
-   "bytes": 16980
+   "bytes": 17338
   },
   {
    "id": "sheet/solaris7-14509-alternate-a",
@@ -4964,7 +4964,7 @@
   {
    "id": "sheet/solaris7-14509-alternate-b",
    "title": "Thor THR-1S Configuration B",
-   "bytes": 1467
+   "bytes": 1499
   },
   {
    "id": "sheet/solaris7-14509-alternate-c",
@@ -4994,7 +4994,7 @@
   {
    "id": "sheet/solaris7-14509-primary",
    "title": "Thor THR-1S Prime",
-   "bytes": 19949
+   "bytes": 20165
   },
   {
    "id": "sheet/solaris7-14513-alternate-a",
@@ -5084,12 +5084,12 @@
   {
    "id": "sheet/solaris7-15074-alternate-d",
    "title": "Lao Hu LHU-3L Configuration D",
-   "bytes": 1353
+   "bytes": 1385
   },
   {
    "id": "sheet/solaris7-15074-primary",
    "title": "Lao Hu LHU-3L Prime",
-   "bytes": 12251
+   "bytes": 12467
   },
   {
    "id": "sheet/solaris7-15075",
@@ -5134,7 +5134,7 @@
   {
    "id": "sheet/solaris7-15105",
    "title": "Grenadier GND-3R",
-   "bytes": 1339
+   "bytes": 1371
   },
   {
    "id": "sheet/solaris7-15108",
@@ -5154,7 +5154,7 @@
   {
    "id": "sheet/solaris7-15110",
    "title": "Quickdraw QKDL-L-4T",
-   "bytes": 1544
+   "bytes": 1560
   },
   {
    "id": "sheet/solaris7-15113",
@@ -5239,17 +5239,17 @@
   {
    "id": "sheet/solaris7-16361-alternate-b",
    "title": "Orion II ON3-M Configuration B",
-   "bytes": 1331
+   "bytes": 1347
   },
   {
    "id": "sheet/solaris7-16361-alternate-c",
    "title": "Orion II ON3-M Configuration C",
-   "bytes": 1294
+   "bytes": 1310
   },
   {
    "id": "sheet/solaris7-16361-alternate-d",
    "title": "Orion II ON3-M Configuration D",
-   "bytes": 1322
+   "bytes": 1354
   },
   {
    "id": "sheet/solaris7-16361-alternate-e",
@@ -5259,7 +5259,7 @@
   {
    "id": "sheet/solaris7-16361-primary",
    "title": "Orion II ON3-M Prime",
-   "bytes": 15940
+   "bytes": 16658
   },
   {
    "id": "sheet/solaris7-16362",
@@ -5319,7 +5319,7 @@
   {
    "id": "sheet/solaris7-17940",
    "title": "Zend-hapet JBM-ZH5",
-   "bytes": 1387
+   "bytes": 1419
   },
   {
    "id": "sheet/solaris7-17943",
@@ -5424,17 +5424,17 @@
   {
    "id": "sheet/solaris7-18454-alternate-d",
    "title": "Daikyu DAI-01K Configuration D",
-   "bytes": 1350
+   "bytes": 1366
   },
   {
    "id": "sheet/solaris7-18454-alternate-e",
    "title": "Daikyu DAI-01K Configuration E",
-   "bytes": 1402
+   "bytes": 1434
   },
   {
    "id": "sheet/solaris7-18454-primary",
    "title": "Daikyu DAI-01K Prime",
-   "bytes": 14621
+   "bytes": 14945
   },
   {
    "id": "sheet/solaris7-18456",
@@ -5694,7 +5694,7 @@
   {
    "id": "sheet/solaris7-19373",
    "title": "Shub-Niggurath",
-   "bytes": 1308
+   "bytes": 1408
   },
   {
    "id": "sheet/solaris7-19376",
@@ -6449,7 +6449,7 @@
   {
    "id": "sheet/solaris7-bay-alces-a",
    "title": "Alces A",
-   "bytes": 1362
+   "bytes": 1387
   },
   {
    "id": "sheet/solaris7-bay-alces-b",
@@ -6469,7 +6469,7 @@
   {
    "id": "sheet/solaris7-bay-alces-prime",
    "title": "Alces Prime",
-   "bytes": 15182
+   "bytes": 15350
   },
   {
    "id": "sheet/solaris7-bay-an-old-pillager-maybe-an-example-of-reverse-engineering",
@@ -6524,12 +6524,12 @@
   {
    "id": "sheet/solaris7-bay-barsark-h",
    "title": "Barsark H",
-   "bytes": 1384
+   "bytes": 1409
   },
   {
    "id": "sheet/solaris7-bay-barsark-prime",
    "title": "Barsark Prime",
-   "bytes": 17951
+   "bytes": 18119
   },
   {
    "id": "sheet/solaris7-bay-black-lion-ii",
@@ -6559,7 +6559,7 @@
   {
    "id": "sheet/solaris7-bay-charybdis-c",
    "title": "Charybdis C",
-   "bytes": 1350
+   "bytes": 1400
   },
   {
    "id": "sheet/solaris7-bay-charybdis-d",
@@ -6574,7 +6574,7 @@
   {
    "id": "sheet/solaris7-bay-charybdis-prime",
    "title": "Charybdis Prime",
-   "bytes": 14580
+   "bytes": 15078
   },
   {
    "id": "sheet/solaris7-bay-chihuahua-a",
@@ -6714,7 +6714,7 @@
   {
    "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-c",
    "title": "Executioner (Snowjeepney Edition) C",
-   "bytes": 1455
+   "bytes": 1480
   },
   {
    "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-d",
@@ -6739,7 +6739,7 @@
   {
    "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-h",
    "title": "Executioner (Snowjeepney Edition) H",
-   "bytes": 1457
+   "bytes": 1482
   },
   {
    "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-i",
@@ -6759,7 +6759,7 @@
   {
    "id": "sheet/solaris7-bay-executioner-snowjeepney-edition-prime",
    "title": "Executioner (Snowjeepney Edition) Prime",
-   "bytes": 28753
+   "bytes": 29089
   },
   {
    "id": "sheet/solaris7-bay-exterminator-ext-xx",
@@ -6879,7 +6879,7 @@
   {
    "id": "sheet/solaris7-bay-king-cobra",
    "title": "King Cobra",
-   "bytes": 1404
+   "bytes": 1454
   },
   {
    "id": "sheet/solaris7-bay-kogge",
@@ -8159,7 +8159,7 @@
   {
    "id": "sheet/solaris7-bay-olcan-b",
    "title": "Olcan B",
-   "bytes": 1335
+   "bytes": 1360
   },
   {
    "id": "sheet/solaris7-bay-olcan-c",
@@ -8179,7 +8179,7 @@
   {
    "id": "sheet/solaris7-bay-olcan-prime",
    "title": "Olcan Prime",
-   "bytes": 14869
+   "bytes": 14981
   },
   {
    "id": "sheet/solaris7-bay-patriarch-pth-081",
@@ -8454,7 +8454,7 @@
   {
    "id": "sheet/solaris7-bay-tro-3050-refit-guide-1",
    "title": "Catapult CPLT-C1c",
-   "bytes": 1213
+   "bytes": 1245
   },
   {
    "id": "sheet/solaris7-bay-tro-3050-refit-guide-2",
@@ -8469,12 +8469,12 @@
   {
    "id": "sheet/solaris7-bay-tro-3050-refit-guide-4",
    "title": "Archer ARC-3R",
-   "bytes": 1259
+   "bytes": 1291
   },
   {
    "id": "sheet/solaris7-bay-tro-3050-refit-guide-5",
    "title": "Thunderbolt TDR-6S",
-   "bytes": 1299
+   "bytes": 1315
   },
   {
    "id": "sheet/solaris7-bay-tro-3050-refit-guide-6",
@@ -8734,17 +8734,17 @@
   {
    "id": "sheet/solaris7-eo-bsn-eo-ii",
    "title": "Bishamon BSN-EO II",
-   "bytes": 1367
+   "bytes": 1392
   },
   {
    "id": "sheet/solaris7-eo-crd-eo",
    "title": "Crusader CRD-EO",
-   "bytes": 1307
+   "bytes": 1357
   },
   {
    "id": "sheet/solaris7-eo-hgn-eo-ii",
    "title": "Highlander HGN-EO II",
-   "bytes": 1399
+   "bytes": 1415
   },
   {
    "id": "sheet/solaris7-eo-st-eo",
@@ -9869,7 +9869,7 @@
   {
    "id": "sheet/solaris7-vehicle-2193-pegasus",
    "title": "S-Series Hovertank Pegasus",
-   "bytes": 5183
+   "bytes": 5209
   },
   {
    "id": "sheet/solaris7-vehicle-2193-regulator",
@@ -9884,7 +9884,7 @@
   {
    "id": "sheet/solaris7-vehicle-2193-saracen",
    "title": "S-Series Hovertank Saracen",
-   "bytes": 576
+   "bytes": 585
   },
   {
    "id": "sheet/solaris7-vehicle-2193-scimitar",
@@ -9954,12 +9954,12 @@
   {
    "id": "sheet/solaris7-vehicle-story-rhino-moon-wyvern",
    "title": "Rhino (Moon Wyvern)",
-   "bytes": 1084
+   "bytes": 1093
   },
   {
    "id": "sheet/solaris7-vehicle-story-von-luckner-moon-wyvern",
    "title": "Von Luckner (Moon Wyvern)",
-   "bytes": 1129
+   "bytes": 1138
   },
   {
    "id": "sheet/solaris7-vehicle-story-zephyr-moon-wyvern",
