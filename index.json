@@ -164,7 +164,7 @@
   {
    "id": "armory/new-112",
    "title": "Bacchus Heavy Industries",
-   "bytes": 9668
+   "bytes": 9650
   },
   {
    "id": "armory/new-1131",
@@ -264,7 +264,7 @@
   {
    "id": "armory/new-1322",
    "title": "RavenWolf Engineering",
-   "bytes": 3563
+   "bytes": 3566
   },
   {
    "id": "armory/new-1362",
@@ -279,7 +279,7 @@
   {
    "id": "armory/new-1388",
    "title": "RavenWolf Archives",
-   "bytes": 10209
+   "bytes": 10277
   },
   {
    "id": "armory/new-1394",
@@ -289,7 +289,7 @@
   {
    "id": "armory/new-1397",
    "title": "Miscellanious UnJunk",
-   "bytes": 32519
+   "bytes": 32688
   },
   {
    "id": "armory/new-1414",
@@ -429,7 +429,7 @@
   {
    "id": "armory/new-1610",
    "title": "Draconis mech works",
-   "bytes": 145321
+   "bytes": 145332
   },
   {
    "id": "armory/new-1618",
@@ -449,7 +449,7 @@
   {
    "id": "armory/new-1644",
    "title": "StarCorp Advanced Battlemech Division",
-   "bytes": 34423
+   "bytes": 34411
   },
   {
    "id": "armory/new-1661",
@@ -559,7 +559,7 @@
   {
    "id": "armory/new-1788",
    "title": "Northwind Armour Solutions",
-   "bytes": 59912
+   "bytes": 60682
   },
   {
    "id": "armory/new-1789",
@@ -579,7 +579,7 @@
   {
    "id": "armory/new-1798",
    "title": "Strelkovy Armour Works",
-   "bytes": 34830
+   "bytes": 35200
   },
   {
    "id": "armory/new-1803",
@@ -594,7 +594,7 @@
   {
    "id": "armory/new-1809",
    "title": "Cosby Battlemech Research Firm",
-   "bytes": 2538
+   "bytes": 2590
   },
   {
    "id": "armory/new-1810",
@@ -814,7 +814,7 @@
   {
    "id": "armory/new-27",
    "title": "Orochi Teppo - Marshdale",
-   "bytes": 20823
+   "bytes": 20991
   },
   {
    "id": "armory/new-2709",
@@ -929,7 +929,7 @@
   {
    "id": "armory/new-400",
    "title": "Celsius Engineering",
-   "bytes": 175146
+   "bytes": 175249
   },
   {
    "id": "armory/new-401",
@@ -1239,7 +1239,7 @@
   {
    "id": "armory/new-771",
    "title": "Lonely Coyote Stables",
-   "bytes": 75072
+   "bytes": 75079
   },
   {
    "id": "armory/new-772",
@@ -5914,12 +5914,12 @@
   {
    "id": "sheet/solaris7-5119",
    "title": "Urbanmech IIC 2",
-   "bytes": 1257
+   "bytes": 1292
   },
   {
    "id": "sheet/solaris7-5285",
    "title": "Battlemaster WD",
-   "bytes": 1376
+   "bytes": 1415
   },
   {
    "id": "sheet/solaris7-5288",
@@ -5954,7 +5954,7 @@
   {
    "id": "sheet/solaris7-5820",
    "title": "Cestus IIC",
-   "bytes": 1289
+   "bytes": 1347
   },
   {
    "id": "sheet/solaris7-5875-configuration-a",
@@ -6019,12 +6019,12 @@
   {
    "id": "sheet/solaris7-6517",
    "title": "UrbanMech IIC 3",
-   "bytes": 1200
+   "bytes": 1249
   },
   {
    "id": "sheet/solaris7-6570",
    "title": "War Dog WD",
-   "bytes": 1403
+   "bytes": 1416
   },
   {
    "id": "sheet/solaris7-6612-configuration-a",
@@ -6069,7 +6069,7 @@
   {
    "id": "sheet/solaris7-6703",
    "title": "Hollander IIC 2",
-   "bytes": 1185
+   "bytes": 1220
   },
   {
    "id": "sheet/solaris7-6706",
@@ -6089,7 +6089,7 @@
   {
    "id": "sheet/solaris7-6888",
    "title": "Thunderbolt IIC 3",
-   "bytes": 1287
+   "bytes": 1310
   },
   {
    "id": "sheet/solaris7-6976",
@@ -6159,7 +6159,7 @@
   {
    "id": "sheet/solaris7-7395",
    "title": "Zeus IIC 5",
-   "bytes": 1333
+   "bytes": 1396
   },
   {
    "id": "sheet/solaris7-7413",
@@ -6219,12 +6219,12 @@
   {
    "id": "sheet/solaris7-7656",
    "title": "Sagittaire IIC 2",
-   "bytes": 1428
+   "bytes": 1484
   },
   {
    "id": "sheet/solaris7-7734",
    "title": "Atlas IIC 3",
-   "bytes": 1393
+   "bytes": 1405
   },
   {
    "id": "sheet/solaris7-808",
@@ -6234,7 +6234,7 @@
   {
    "id": "sheet/solaris7-8220",
    "title": "Falconer IIC",
-   "bytes": 1265
+   "bytes": 1270
   },
   {
    "id": "sheet/solaris7-8268",
@@ -6429,7 +6429,7 @@
   {
    "id": "sheet/solaris7-9876",
    "title": "Snow Crab CR-A8",
-   "bytes": 1247
+   "bytes": 1259
   },
   {
    "id": "sheet/solaris7-9877",
@@ -9137,6 +9137,11 @@
    "bytes": 1285
   },
   {
+   "id": "sheet/solaris7-file-suicide181",
+   "title": "Suicide SUD-3X",
+   "bytes": 1339
+  },
+  {
    "id": "sheet/solaris7-file-tormentor6433",
    "title": "Tormentor TOM-2A1",
    "bytes": 1480
@@ -9167,9 +9172,14 @@
    "bytes": 1230
   },
   {
+   "id": "sheet/solaris7-file-zoomer689",
+   "title": "Zoomer ZM1",
+   "bytes": 1330
+  },
+  {
    "id": "sheet/solaris7-file-zues817",
    "title": "Zeus SOW-mod",
-   "bytes": 1326
+   "bytes": 1327
   },
   {
    "id": "sheet/solaris7-forum-archer-arc-2r-c",
