@@ -6447,6 +6447,11 @@
    "bytes": 1360
   },
   {
+   "id": "sheet/solaris7-article-besshi-bsi-1",
+   "title": "Besshi BSI-1",
+   "bytes": 1326
+  },
+  {
    "id": "sheet/solaris7-article-kriss",
    "title": "Kriss",
    "bytes": 1424
@@ -10010,6 +10015,26 @@
    "id": "sheet/solaris7-vehicle-article-grizzly-avgp-3",
    "title": "Grizzly AVGP 3",
    "bytes": 789
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-hercules-mbt-1",
+   "title": "Hercules MBT-1",
+   "bytes": 712
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-hercules-mov-1",
+   "title": "Hercules MOV-1",
+   "bytes": 707
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-j-27a-tractor",
+   "title": "J-27A Ordnance Transport",
+   "bytes": 616
+  },
+  {
+   "id": "sheet/solaris7-vehicle-article-j-27a-trailer",
+   "title": "J-27A Ordnance Transport (Trailer)",
+   "bytes": 469
   },
   {
    "id": "sheet/solaris7-vehicle-article-militia-unit-ii-apc-flamer",
