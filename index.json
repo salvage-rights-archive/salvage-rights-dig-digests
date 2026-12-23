@@ -89,7 +89,7 @@
   {
    "id": "armory/new-1050",
    "title": "Clan Land Shrike",
-   "bytes": 11036
+   "bytes": 11344
   },
   {
    "id": "armory/new-1053",
@@ -114,7 +114,7 @@
   {
    "id": "armory/new-1062",
    "title": "Clan Willow Moth",
-   "bytes": 1956
+   "bytes": 2688
   },
   {
    "id": "armory/new-1064",
@@ -424,7 +424,7 @@
   {
    "id": "armory/new-16",
    "title": "MadDragon Modifications",
-   "bytes": 8592
+   "bytes": 9452
   },
   {
    "id": "armory/new-1610",
@@ -634,7 +634,7 @@
   {
    "id": "armory/new-1920",
    "title": "Chair of Military History",
-   "bytes": 2971
+   "bytes": 4065
   },
   {
    "id": "armory/new-1928",
@@ -874,7 +874,7 @@
   {
    "id": "armory/new-348",
    "title": "Lars Corp",
-   "bytes": 27336
+   "bytes": 27723
   },
   {
    "id": "armory/new-351",
@@ -1049,7 +1049,7 @@
   {
    "id": "armory/new-58",
    "title": "Clan New Technology Forum",
-   "bytes": 17923
+   "bytes": 18293
   },
   {
    "id": "armory/new-586",
@@ -1229,7 +1229,7 @@
   {
    "id": "armory/new-766",
    "title": "Diemaco",
-   "bytes": 194
+   "bytes": 479
   },
   {
    "id": "armory/new-77",
@@ -1294,7 +1294,7 @@
   {
    "id": "armory/new-818",
    "title": "Quantum-Tech Industries",
-   "bytes": 13098
+   "bytes": 13399
   },
   {
    "id": "armory/new-828",
@@ -1434,7 +1434,7 @@
   {
    "id": "armory/new-917",
    "title": "Specialized Armoured Works",
-   "bytes": 818
+   "bytes": 1161
   },
   {
    "id": "armory/new-921",
@@ -9012,9 +9012,154 @@
    "bytes": 1240
   },
   {
+   "id": "sheet/solaris7-vehicle-1047",
+   "title": "Light Support Vehicle, Wheeled LSVW",
+   "bytes": 384
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1048",
+   "title": "Hammer HMR-1A",
+   "bytes": 434
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1049",
+   "title": "Medium Logistics Vehicle, Wheeled MLVW",
+   "bytes": 453
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1050",
+   "title": "Saber IFV SBR-2B",
+   "bytes": 488
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1065",
+   "title": "Olympic Fury OLF-1A",
+   "bytes": 385
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1161-m7a3",
+   "title": "Bradley M7A3",
+   "bytes": 519
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1161-m8a3",
+   "title": "Bradley M8A3",
+   "bytes": 506
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1284",
+   "title": "Savannah Master IIC",
+   "bytes": 368
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1286",
+   "title": "Mountaineer Tactical Truck MTT-B1",
+   "bytes": 401
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1289",
+   "title": "Tarhe Air Crane TAC-54",
+   "bytes": 369
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1329",
+   "title": "Sturmgeschutz III",
+   "bytes": 531
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1330",
+   "title": "Sturmgeschutz IV",
+   "bytes": 558
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1332",
+   "title": "Chaparral V1",
+   "bytes": 796
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1373",
+   "title": "Scout Tank ST",
+   "bytes": 395
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1374",
+   "title": "Light Tank LT",
+   "bytes": 375
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1375",
+   "title": "Self Propelled Artillery SPA",
+   "bytes": 416
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1376",
+   "title": "Multiple Rocket Launch System MRLS",
+   "bytes": 400
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1377",
+   "title": "Main Battle Tank MBT",
+   "bytes": 409
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1378",
+   "title": "Light Cargo VTOL LCV",
+   "bytes": 385
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1379",
+   "title": "Heavy Lifter VTOL HLV",
+   "bytes": 371
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1380",
+   "title": "Attack VTOL AV",
+   "bytes": 445
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1381",
+   "title": "Light Strike VTOL LSV",
+   "bytes": 383
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1382",
+   "title": "Infantry Transport VTOL ITV",
+   "bytes": 470
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1407",
+   "title": "Light Armored Car LAC-20",
+   "bytes": 386
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1408",
+   "title": "Light Strike Car LSC-20",
+   "bytes": 408
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1409",
+   "title": "Light Armored Car LAC-30",
+   "bytes": 392
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1438",
+   "title": "Stridsvagn Strv-103",
+   "bytes": 499
+  },
+  {
    "id": "sheet/solaris7-vehicle-1580",
    "title": "Tank, Light Multi-role Ranger",
    "bytes": 541
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1726",
+   "title": "Drakkar Battle Tank",
+   "bytes": 513
+  },
+  {
+   "id": "sheet/solaris7-vehicle-1730",
+   "title": "Zafir II Heavy Tank",
+   "bytes": 481
   },
   {
    "id": "sheet/solaris7-vehicle-1847-a",
@@ -9175,6 +9320,31 @@
    "id": "sheet/solaris7-vehicle-2238",
    "title": "PanzerIII PZKF-H",
    "bytes": 490
+  },
+  {
+   "id": "sheet/solaris7-vehicle-278",
+   "title": "FlatBed MFB-25",
+   "bytes": 386
+  },
+  {
+   "id": "sheet/solaris7-vehicle-719-lav-ifv",
+   "title": "Light Attack Vehicle LAV IFV",
+   "bytes": 612
+  },
+  {
+   "id": "sheet/solaris7-vehicle-719-lav-support",
+   "title": "Light Attack Vehicle LAV Support",
+   "bytes": 576
+  },
+  {
+   "id": "sheet/solaris7-vehicle-759",
+   "title": "Cardinal CA-1",
+   "bytes": 483
+  },
+  {
+   "id": "sheet/solaris7-vehicle-943",
+   "title": "Light APC (Wheeled)",
+   "bytes": 456
   },
   {
    "id": "site/pleiades",
