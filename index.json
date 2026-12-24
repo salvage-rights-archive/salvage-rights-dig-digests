@@ -3527,6 +3527,11 @@
    "bytes": 545
   },
   {
+   "id": "lead/cavalier-cavalry",
+   "title": "Cavalier Cavalry Productions",
+   "bytes": 1418
+  },
+  {
    "id": "lead/cbt-italia",
    "title": "CBT Italia",
    "bytes": 122
@@ -5340,6 +5345,11 @@
    "id": "sheet/solaris7-vehicle-forum-kanga-sow",
    "title": "Kanga SoW",
    "bytes": 694
+  },
+  {
+   "id": "site/clan-2830",
+   "title": "Clan 2830 TRO: vehicles",
+   "bytes": 15748
   },
   {
    "id": "site/dragonshobbies",
