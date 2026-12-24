@@ -3787,6 +3787,11 @@
    "bytes": 207
   },
   {
+   "id": "lead/marauder",
+   "title": "Marauder's BattleTech Site",
+   "bytes": 635
+  },
+  {
    "id": "lead/masterful-creations",
    "title": "Masterful Creations",
    "bytes": 128
@@ -5400,6 +5405,11 @@
    "id": "site/live-vehicles",
    "title": "Vehicles of sites still online, from their printed sheets",
    "bytes": 3919
+  },
+  {
+   "id": "site/marauder-ships",
+   "title": "The Vanguard Naval Group's vessels",
+   "bytes": 13439
   },
   {
    "id": "site/pleiades",
