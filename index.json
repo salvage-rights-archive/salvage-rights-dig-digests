@@ -3422,6 +3422,11 @@
    "bytes": 194
   },
   {
+   "id": "lead/atlas7d",
+   "title": "Atlas7D",
+   "bytes": 422
+  },
+  {
    "id": "lead/avatorss",
    "title": "MechWarrior: Mercenaries (avatorss.narod.ru)",
    "bytes": 152
@@ -3540,6 +3545,11 @@
    "id": "lead/conclave-aventura",
    "title": "Conclave da Aventura - BattleTech Brasil",
    "bytes": 367
+  },
+  {
+   "id": "lead/dragonshobbies",
+   "title": "Dragon's Hobbies: BattleTechnical",
+   "bytes": 1288
   },
   {
    "id": "lead/explorers-column",
@@ -5340,6 +5350,11 @@
    "id": "sheet/solaris7-vehicle-forum-kanga-sow",
    "title": "Kanga SoW",
    "bytes": 694
+  },
+  {
+   "id": "site/dragonshobbies",
+   "title": "Dragon's Hobbies",
+   "bytes": 72119
   },
   {
    "id": "site/pleiades",
