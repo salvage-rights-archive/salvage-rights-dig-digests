@@ -3399,12 +3399,12 @@
   {
    "id": "lead/aanhet",
    "title": "Denebola's Warriors and Open-TRO",
-   "bytes": 474
+   "bytes": 472
   },
   {
    "id": "lead/ajfroggie",
    "title": "Froggie's BattleTech Page",
-   "bytes": 125
+   "bytes": 1068
   },
   {
    "id": "lead/anet-spheretech",
@@ -5360,6 +5360,11 @@
    "id": "site/dragonshobbies",
    "title": "Dragon's Hobbies",
    "bytes": 72119
+  },
+  {
+   "id": "site/live-mechs",
+   "title": "Text-only 'Mechs of sites still online",
+   "bytes": 17213
   },
   {
    "id": "site/pleiades",
