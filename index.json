@@ -814,7 +814,7 @@
   {
    "id": "armory/new-27",
    "title": "Orochi Teppo - Marshdale",
-   "bytes": 9760
+   "bytes": 9749
   },
   {
    "id": "armory/new-2709",
@@ -929,7 +929,7 @@
   {
    "id": "armory/new-400",
    "title": "Celsius Engineering",
-   "bytes": 48191
+   "bytes": 82520
   },
   {
    "id": "armory/new-401",
@@ -1219,7 +1219,7 @@
   {
    "id": "armory/new-761",
    "title": "New Terran Republic Military forces",
-   "bytes": 528018
+   "bytes": 657473
   },
   {
    "id": "armory/new-765",
@@ -2024,7 +2024,7 @@
   {
    "id": "armory/old-1425",
    "title": "Zoar Unlimited Industrial",
-   "bytes": 290
+   "bytes": 3071
   },
   {
    "id": "armory/old-1429",
@@ -2049,7 +2049,7 @@
   {
    "id": "armory/old-1443",
    "title": "NeoTech Industries",
-   "bytes": 167
+   "bytes": 20299
   },
   {
    "id": "armory/old-1446",
@@ -2244,7 +2244,7 @@
   {
    "id": "armory/old-1543",
    "title": "Redwood Weapons Industries",
-   "bytes": 290
+   "bytes": 1627
   },
   {
    "id": "armory/old-1546",
@@ -2374,7 +2374,7 @@
   {
    "id": "armory/old-1591",
    "title": "Advanced Wolf Omni Design Bureau",
-   "bytes": 7298
+   "bytes": 8793
   },
   {
    "id": "armory/old-1592",
@@ -3942,19 +3942,9 @@
    "bytes": 1484
   },
   {
-   "id": "sheet/solaris7-11927",
-   "title": "Phoenix Hawk IIC",
-   "bytes": 1362
-  },
-  {
    "id": "sheet/solaris7-12131",
    "title": "Porter PTR-75A",
    "bytes": 1725
-  },
-  {
-   "id": "sheet/solaris7-12178",
-   "title": "Phoenix Hawk IIC",
-   "bytes": 1499
   },
   {
    "id": "sheet/solaris7-12183-configuration-a",
@@ -4922,9 +4912,24 @@
    "bytes": 1366
   },
   {
+   "id": "sheet/solaris7-file-ima6612",
+   "title": "Ima IMA-1T",
+   "bytes": 1283
+  },
+  {
    "id": "sheet/solaris7-file-muscle922",
    "title": "Muscle MSCL 1",
    "bytes": 1364
+  },
+  {
+   "id": "sheet/solaris7-file-obliterator562",
+   "title": "Obliterator alt D",
+   "bytes": 1540
+  },
+  {
+   "id": "sheet/solaris7-file-pirahna6556",
+   "title": "Arbecile Mk 1",
+   "bytes": 1615
   },
   {
    "id": "sheet/solaris7-file-spy2452",
@@ -4932,9 +4937,24 @@
    "bytes": 1216
   },
   {
+   "id": "sheet/solaris7-file-suki1190",
+   "title": "Suki SUK-1K",
+   "bytes": 1542
+  },
+  {
+   "id": "sheet/solaris7-file-tomi1225",
+   "title": "Tomi TOM-1V",
+   "bytes": 1281
+  },
+  {
    "id": "sheet/solaris7-file-warhorse6517",
    "title": "Warhorse WRH-2A",
    "bytes": 1335
+  },
+  {
+   "id": "sheet/solaris7-file-yorei1210",
+   "title": "Yorei YOR-2E",
+   "bytes": 1428
   },
   {
    "id": "sheet/solaris7-forum-bakamech-bkm-01",
