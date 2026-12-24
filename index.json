@@ -3599,7 +3599,7 @@
   {
    "id": "lead/gaussbear",
    "title": "The Gauss Bear",
-   "bytes": 692
+   "bytes": 723
   },
   {
    "id": "lead/geo-battlecalc",
@@ -5385,6 +5385,11 @@
    "id": "site/dragonshobbies",
    "title": "Dragon's Hobbies",
    "bytes": 72119
+  },
+  {
+   "id": "site/gauss-bear-ships",
+   "title": "The Gauss Bear's BattleSpace vessels",
+   "bytes": 73886
   },
   {
    "id": "site/live-mechs",
