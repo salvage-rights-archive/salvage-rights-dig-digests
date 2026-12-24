@@ -3562,6 +3562,11 @@
    "bytes": 367
   },
   {
+   "id": "lead/damageinc",
+   "title": "Damage Inc.",
+   "bytes": 563
+  },
+  {
    "id": "lead/dragonshobbies",
    "title": "Dragon's Hobbies: BattleTechnical",
    "bytes": 1288
@@ -3590,6 +3595,11 @@
    "id": "lead/fnoor-bos",
    "title": "BattleTech Online Sourcebook",
    "bytes": 863
+  },
+  {
+   "id": "lead/gaussbear",
+   "title": "The Gauss Bear",
+   "bytes": 692
   },
   {
    "id": "lead/geo-battlecalc",
