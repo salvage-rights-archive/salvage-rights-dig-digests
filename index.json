@@ -3499,7 +3499,7 @@
   {
    "id": "lead/bcg3025",
    "title": "BCG3025 (Battle Commander Guide 3025)",
-   "bytes": 1663
+   "bytes": 7626
   },
   {
    "id": "lead/bmdframe",
@@ -5355,6 +5355,11 @@
    "id": "site/aber-tro",
    "title": "ABER TRO: vehicles and a 'Mech",
    "bytes": 10949
+  },
+  {
+   "id": "site/bcg3025",
+   "title": "BCG3025: 'Mechs and vehicles",
+   "bytes": 296453
   },
   {
    "id": "site/clan-2830",
