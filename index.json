@@ -3919,7 +3919,7 @@
   {
    "id": "lead/tro42",
    "title": "DropShipCommand Tech Readout",
-   "bytes": 4053
+   "bytes": 3993
   },
   {
    "id": "lead/twobt",
@@ -5414,7 +5414,7 @@
   {
    "id": "site/live-vehicles",
    "title": "Vehicles of sites still online, from their printed sheets",
-   "bytes": 8032
+   "bytes": 21530
   },
   {
    "id": "site/marauder-ships",
