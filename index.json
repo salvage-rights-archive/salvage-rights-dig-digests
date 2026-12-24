@@ -2244,7 +2244,7 @@
   {
    "id": "armory/old-1543",
    "title": "Redwood Weapons Industries",
-   "bytes": 1627
+   "bytes": 290
   },
   {
    "id": "armory/old-1546",
@@ -4910,11 +4910,6 @@
    "id": "sheet/solaris7-file-farseer873",
    "title": "Farseer FAR-1 Primary",
    "bytes": 1366
-  },
-  {
-   "id": "sheet/solaris7-file-ima6612",
-   "title": "Ima IMA-1T",
-   "bytes": 1283
   },
   {
    "id": "sheet/solaris7-file-muscle922",
