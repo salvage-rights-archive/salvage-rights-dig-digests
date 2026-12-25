@@ -16,7 +16,7 @@ None of this is official BattleTech material.
 | `bay/` | One Solaris7 author's works, with links to the originals |
 | `lead/` | The titles of the works found on one other fan site |
 | `site/` | One site or maker in its own words |
-| `list/` | Lists from the old Solaris7 site |
+| `list/` | Lists from the old Solaris7 site; star systems made or settled by fans; and the star map they are shown on |
 
 `index.json` lists every file with its title and size.
 

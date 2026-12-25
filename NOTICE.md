@@ -12,6 +12,14 @@ publishing them here gives nobody else permission to reuse them.
   [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Each entry names its post. The stat tables and play
   rules are left out, the replies have a short heading of ours, and a note in square brackets marks the two places
   where a post's own sentence breaks off.
+- **Star map** (`list/star-map.json`): the names, places and holders of the star systems up to 3062 are from the data files
+  of the [Inner Sphere Cartography Society](https://iscs.teamspam.net/), which state no license. The holders after 3062 and
+  the systems the society did not have are adapted from [MegaMek Data](https://github.com/MegaMek/mm-data), by The MegaMek
+  Team, and stay under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- **Fan planets** (`list/fan-planets.json`): each system names its maker and links to a saved copy of its page. The stars
+  and bodies of official systems are facts looked up in [MegaMek Data](https://github.com/MegaMek/mm-data), by The MegaMek
+  Team, under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); the places of the stars are the
+  society's.
 - **Other sites** (`lead/`): only the titles of the works found there.
 
 BattleTech, BattleMech and 'Mech are trademarks of The Topps Company, Inc. This is an unofficial fan project. It is not
