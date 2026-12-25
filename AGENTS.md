@@ -1,0 +1,12 @@
+# Dig Digests: rules for every AI
+
+This repository is public and live: the app reads these files within minutes of a push. Read `README.md` and `NOTICE.md`. The rules of
+the app's `AGENTS.md` hold here too, above all "BattleTech content" and "Commits".
+
+- Commit as the Salvage Rights Archive Team, with no AI trailer. No real names of private people, e-mail addresses or source files.
+- Never put the text of a site that is still online here: a link and our own words only.
+- Do not rename or remove a file, or change the shape of its `data`: old copies of the app still read it. A new shape needs a new
+  `format` number.
+- After a change run `node check.mjs --write`, then `node check.mjs`; it must report 0 problems.
+- Push `main` to both hosts (`origin` and `gitlab`), then commit the new submodule pointer in the app. Never force a push.
+- Commits before the history rewrite (d5c2dec or older) are never merged or pushed.
