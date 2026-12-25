@@ -3962,6 +3962,11 @@
    "bytes": 263
   },
   {
+   "id": "list/fan-planets",
+   "title": "Star systems made or settled by fans",
+   "bytes": 251346
+  },
+  {
    "id": "list/solaris7-commands",
    "title": "Solaris7 commands",
    "bytes": 47230
@@ -3974,7 +3979,12 @@
   {
    "id": "list/solaris7-writings",
    "title": "Stories and articles of the old Solaris7 site",
-   "bytes": 180022
+   "bytes": 208596
+  },
+  {
+   "id": "list/star-map",
+   "title": "Star map of the Inner Sphere, by the Inner Sphere Cartography Society",
+   "bytes": 244275
   },
   {
    "id": "sheet/solaris7-10020",
