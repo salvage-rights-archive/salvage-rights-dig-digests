@@ -3604,7 +3604,7 @@
   {
    "id": "lead/gaussbear",
    "title": "The Gauss Bear",
-   "bytes": 723
+   "bytes": 786
   },
   {
    "id": "lead/geo-battlecalc",
@@ -3730,6 +3730,11 @@
    "id": "lead/geo-toadsky",
    "title": "Toadsky's Battletech TCG War Campaign",
    "bytes": 154
+  },
+  {
+   "id": "lead/henderson",
+   "title": "Henderson Armaments",
+   "bytes": 528
   },
   {
    "id": "lead/hexening",
@@ -5432,14 +5437,24 @@
    "bytes": 72119
   },
   {
+   "id": "site/gauss-bear-cards",
+   "title": "The Gauss Bear's card game conversion rules",
+   "bytes": 27083
+  },
+  {
    "id": "site/gauss-bear-ships",
    "title": "The Gauss Bear's BattleSpace vessels",
    "bytes": 73886
   },
   {
+   "id": "site/henderson",
+   "title": "The stories of the Henderson Armaments designs",
+   "bytes": 1662
+  },
+  {
    "id": "site/live-mechs",
    "title": "Text-only 'Mechs of sites still online",
-   "bytes": 455586
+   "bytes": 456636
   },
   {
    "id": "site/live-vehicles",
