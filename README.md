@@ -16,6 +16,7 @@ None of this is official BattleTech material.
 | `bay/` | One Solaris7 author's works, with links to the originals |
 | `lead/` | The titles of the works found on one other fan site |
 | `site/` | One site or maker in its own words |
+| `model/` | Printable 3D models (STL) of fan units, made by the team; not digests, so `index.json` leaves them out |
 | `list/` | Lists from the old Solaris7 site; star systems made or settled by fans; and the star map they are shown on |
 
 `index.json` lists every file with its title and size.
@@ -30,7 +31,7 @@ Is something here yours? You can ask us to change your name, correct an entry or
 
 ## The files
 
-Every file is one line of JSON:
+Every file but the models is one line of JSON:
 
 ```json
 { "format": 1, "id": "armory/new-818", "title": "Quantum-Tech Industries", "data": {} }

@@ -20,6 +20,10 @@ publishing them here gives nobody else permission to reuse them.
   and bodies of official systems are facts looked up in [MegaMek Data](https://github.com/MegaMek/mm-data), by The MegaMek
   Team, under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); the places of the stars are the
   society's.
+- **Gremlin models** (`model/gremlin-*.stl`): idea and original design by BeerRunner, in the
+  [DropShipCommand Tech Readout](http://www.tro42.com/TRO/l2is/Gremlin1.html). New 3D models by the Salvage Rights
+  Archive Team, 2026-12-26, based on the picture and the words on that page. The dish on the GR1a is the team's idea.
+  Nobody has test-printed them yet.
 - **Other sites** (`lead/`): only the titles of the works found there.
 
 BattleTech, BattleMech and 'Mech are trademarks of The Topps Company, Inc. This is an unofficial fan project. It is not
