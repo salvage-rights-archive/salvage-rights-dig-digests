@@ -57,6 +57,17 @@ publishing them here gives nobody else permission to reuse them.
   [Serpent](http://www.tro42.com/TRO/l2is/Serpent1.html) by Perrin42, with `serpent` the primary configuration, `serpenta` to
   `serpente` the configurations A to E and `serpent0` the chassis without pods. New 3D models in poses of their own by the Salvage
   Rights Archive Team, 2026-12-27, based on the pictures and the words on those pages. Nobody has test-printed them yet.
+- **Arondight, Beagle, Black Widow, Backlash, Blitz, Aurora, Gecko, Magus, Domino, Antipode, Flanker and Intruder models** (`model/`,
+  the files that start with these names): idea and original designs in the DropShipCommand Tech Readout: the
+  [Arondight](http://www.tro42.com/TRO/l1/ARD-6U_Arondight.html) and [Gecko](http://www.tro42.com/TRO/l2is/GK-7-N_Gecko.html) by Shrike, the
+  [Beagle](http://www.tro42.com/TRO/l2is/Beagle_BGL-4H.html), [Black Widow](http://www.tro42.com/TRO/l2is/Black_Widow_BW-7A.html) and
+  [Flanker](http://www.tro42.com/TRO/l2is/flanker1.html) by Akula, the [Backlash](http://www.tro42.com/TRO/l1/backlash1.html) by WolfCross, the
+  [Blitz](http://www.tro42.com/TRO/l2is/Blitz1.html) by NGTM-1R, the [Aurora](http://www.tro42.com/TRO/l2c/aurora1.html) by Timberwolf, the
+  [Magus](http://www.tro42.com/TRO/l1/magus1.html), [Domino](http://www.tro42.com/TRO/l1/domino1.html) and
+  [Antipode](http://www.tro42.com/TRO/l1/NTP-N2_Antipode1.html) by Snow Cheetah, and the [Intruder](http://www.tro42.com/TRO/l2is/Intruder1.html) by
+  Magic. New 3D models in poses of their own by the Salvage Rights Archive Team, 2026-12-27, based on the pictures and the words on those
+  pages. `blackwidow2`, `blitz3`, `geckol` and `geckor` are versions that the write-ups describe; `domino3`, `antipode3`, `intrudera` and
+  `flankera` to `flankerf` are versions with a sheet of their own there. Nobody has test-printed them yet.
 - **Termite, Sturmklinge, Sturmritter, Geryon, Hades, Bloodhawk and Dragonfly models** (`model/`: the files that start with `termite`,
   `sturmklinge`, `sturmritter`, `geryon`, `hades1`, `hades2`, `bloodhawk`, `bloodhawksu`, `bloodhawksl` and `dragonfly`): idea and
   original designs in the DropShipCommand Tech Readout: the [Termite](http://www.tro42.com/TRO/vehicles/termite1.html) by Snow Cheetah, the
