@@ -57,6 +57,15 @@ publishing them here gives nobody else permission to reuse them.
   [Serpent](http://www.tro42.com/TRO/l2is/Serpent1.html) by Perrin42, with `serpent` the primary configuration, `serpenta` to
   `serpente` the configurations A to E and `serpent0` the chassis without pods. New 3D models in poses of their own by the Salvage
   Rights Archive Team, 2026-12-27, based on the pictures and the words on those pages. Nobody has test-printed them yet.
+- **Chariot, Mangonel, Aura, Crimson Eagle, Wolfling, Phalanx, Rioteer and Mosquito models** (`model/`, the files that start with
+  these names, `crimsoneagle` in one word): idea and original designs in the DropShipCommand Tech Readout: the
+  [Chariot](http://www.tro42.com/TRO/l2is/Chariot1.html) by Snow Cheetah, the
+  [Mangonel](http://www.tro42.com/TRO/l1/Mangonel1.html) by EWRaven, the [Aura](http://www.tro42.com/TRO/l2is/aura1.html),
+  [Crimson Eagle](http://www.tro42.com/TRO/l2is/crimsoneagle1.html) and [Wolfling](http://www.tro42.com/TRO/l2c/wolfling1.html) by
+  Vereth, the [Phalanx](http://www.tro42.com/TRO/l2is/phalanx1.html), [Rioteer](http://www.tro42.com/TRO/l2is/rioteer1.html) and
+  [Mosquito](http://www.tro42.com/TRO/l2is/mosquito1.html) by Akula. New 3D models in poses of their own by the Salvage Rights
+  Archive Team, 2026-12-27, based on the pictures and the words on those pages. `mangonels` is the Mangonel with the SRM 4 racks that
+  its write-up describes. Nobody has test-printed them yet.
 - **Olympian, Onager, Anaconda, Frankenstein, Clydesdale, Thunder Chief, Kestrel and Stormtrooper models** (`model/`, the files
   that start with these names, `thunderchief` in one word): idea and original designs in the DropShipCommand Tech Readout: the
   [Olympian](http://www.tro42.com/TRO/vehicles/Olympian1.html), [Onager](http://www.tro42.com/TRO/vehicles/Onager1.html) and
