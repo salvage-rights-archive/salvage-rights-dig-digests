@@ -3417,6 +3417,11 @@
    "bytes": 949
   },
   {
+   "id": "lead/aol-lordmagnus",
+   "title": "Lord Magnus's Realm (BattleTech card game)",
+   "bytes": 415
+  },
+  {
    "id": "lead/archiveorg-fan",
    "title": "Fan files on the Internet Archive",
    "bytes": 194
@@ -3425,6 +3430,11 @@
    "id": "lead/arjadesrangers",
    "title": "Arjade's Rangers",
    "bytes": 213
+  },
+  {
+   "id": "lead/arpenteurs",
+   "title": "Les Arpenteurs de Rêves: Clan campaign (France)",
+   "bytes": 194
   },
   {
    "id": "lead/atlas7d",
@@ -3447,14 +3457,29 @@
    "bytes": 387
   },
   {
+   "id": "lead/battletech-atwiki-jp",
+   "title": "BattleTech Japanese rules wiki (atwiki)",
+   "bytes": 597
+  },
+  {
    "id": "lead/battletech-force-builder",
    "title": "BattleTech Spreadsheet Force Builder (TaupeLeader)",
    "bytes": 169
   },
   {
+   "id": "lead/battletech-forum",
+   "title": "BattleTech official forum: fan boards",
+   "bytes": 3275
+  },
+  {
    "id": "lead/battletech-info",
    "title": "BattleTech Deutschland",
    "bytes": 158
+  },
+  {
+   "id": "lead/battletech-mercenaries-com",
+   "title": "Battletech-Mercenaries (the first site)",
+   "bytes": 218
   },
   {
    "id": "lead/battletechesp",
@@ -3507,6 +3532,11 @@
    "bytes": 113
   },
   {
+   "id": "lead/bt-rising-hispania",
+   "title": "BattleTech Rising Hispania (Spain)",
+   "bytes": 191
+  },
+  {
    "id": "lead/btbooks-ru",
    "title": "Библиотека Battletech (btbooks.ru) and forum workshop",
    "bytes": 1781
@@ -3515,6 +3545,11 @@
    "id": "lead/btbr-club",
    "title": "Battletech Brasil (btbr.club)",
    "bytes": 1248
+  },
+  {
+   "id": "lead/btengineer",
+   "title": "BattleTech Engineer",
+   "bytes": 105
   },
   {
    "id": "lead/btkurgan",
@@ -3542,6 +3577,11 @@
    "bytes": 122
   },
   {
+   "id": "lead/ci-n",
+   "title": "Confederation of Worlds Military Information Network (TRO 3031)",
+   "bytes": 3536
+  },
+  {
    "id": "lead/clanhall",
    "title": "Clanhall - The Trueborn Information Center",
    "bytes": 134
@@ -3550,6 +3590,11 @@
    "id": "lead/clanwolf-net",
    "title": "ClanWolf Netzwerk (Clan Wolf Germany)",
    "bytes": 158
+  },
+  {
+   "id": "lead/cofradiadragon",
+   "title": "Cofradía del Dragón: Solaris VII league (Spain)",
+   "bytes": 209
   },
   {
    "id": "lead/comstar-home-blog",
@@ -3567,6 +3612,11 @@
    "bytes": 563
   },
   {
+   "id": "lead/dbx",
+   "title": "DBX Industries",
+   "bytes": 1366
+  },
+  {
    "id": "lead/dragons-teeth",
    "title": "Dragon's Teeth Mercenary Division",
    "bytes": 1946
@@ -3575,6 +3625,16 @@
    "id": "lead/dragonshobbies",
    "title": "Dragon's Hobbies: BattleTechnical",
    "bytes": 1288
+  },
+  {
+   "id": "lead/dropship-irregulars",
+   "title": "Dropship Irregulars creative page",
+   "bytes": 262
+  },
+  {
+   "id": "lead/dyrewolfes-den",
+   "title": "Dyrewolfe's Battletech Archive",
+   "bytes": 2423
   },
   {
    "id": "lead/explorers-column",
@@ -3595,6 +3655,11 @@
    "id": "lead/flames-of-vengence",
    "title": "Flames of Vengence (MechForce UK chapter, Crawley)",
    "bytes": 1488
+  },
+  {
+   "id": "lead/flaming-devil-monkeys",
+   "title": "Flaming Devil Monkeys",
+   "bytes": 157
   },
   {
    "id": "lead/fnoor-bos",
@@ -3732,6 +3797,21 @@
    "bytes": 154
   },
   {
+   "id": "lead/habemusludum",
+   "title": "Habemus Ludum BattleTech forum (Spain)",
+   "bytes": 202
+  },
+  {
+   "id": "lead/hangarbay",
+   "title": "Hangar Bay: a BattleTech campaign",
+   "bytes": 115
+  },
+  {
+   "id": "lead/hastaelultimocartucho",
+   "title": "¡Hasta el último cartucho! (Spain)",
+   "bytes": 133
+  },
+  {
    "id": "lead/henderson",
    "title": "Henderson Armaments",
    "bytes": 528
@@ -3740,6 +3820,11 @@
    "id": "lead/hexening",
    "title": "BATTLETECH: The Hexening, a sector atlas for 3025",
    "bytes": 162
+  },
+  {
+   "id": "lead/inner-sphere-tales",
+   "title": "Tales From the Inner Sphere",
+   "bytes": 134
   },
   {
    "id": "lead/irregulars-jp",
@@ -3777,6 +3862,11 @@
    "bytes": 821
   },
   {
+   "id": "lead/kdbx2",
+   "title": "Nice Guy's Battletech Homepage (TRO-3070)",
+   "bytes": 2212
+  },
+  {
    "id": "lead/kerlin-chapters",
    "title": "BT-Chapterhomepage Hamburg Husaren / Death Bringer / The Reivers",
    "bytes": 636
@@ -3790,6 +3880,11 @@
    "id": "lead/klargia-battletech",
    "title": "The Battletech Memorial (old Klargia host)",
    "bytes": 299
+  },
+  {
+   "id": "lead/lordsofthebattlefield",
+   "title": "Lords of the Battlefield",
+   "bytes": 2168
   },
   {
    "id": "lead/lostastronaut",
@@ -3857,6 +3952,11 @@
    "bytes": 717
   },
   {
+   "id": "lead/olenegorsk",
+   "title": "Olenegorsk BattleTech site (Russia)",
+   "bytes": 1372
+  },
+  {
    "id": "lead/operation-lancaster",
    "title": "BattleTech: Operation Lancaster",
    "bytes": 2320
@@ -3870,6 +3970,11 @@
    "id": "lead/outworlds-wastes",
    "title": "BattleTech: Outworlds Wastes",
    "bytes": 562
+  },
+  {
+   "id": "lead/pirate-jump-point",
+   "title": "The Pirate Jump Point (TRO 3025 Revised)",
+   "bytes": 432
   },
   {
    "id": "lead/prideanthology",
@@ -3887,14 +3992,39 @@
    "bytes": 1030
   },
   {
+   "id": "lead/rabidwolverine7",
+   "title": "Wolverine's Den",
+   "bytes": 164
+  },
+  {
+   "id": "lead/rasalhague-libre",
+   "title": "Rasalhague Libre! (Spain)",
+   "bytes": 121
+  },
+  {
    "id": "lead/rdl-nemo",
    "title": "RDL_NEMO BattleTech card page",
    "bytes": 161
   },
   {
+   "id": "lead/reddit-battletech",
+   "title": "r/battletech homebrew threads",
+   "bytes": 490
+  },
+  {
    "id": "lead/reggnet-darkphoenix",
    "title": "ReggNet Dark Phoenix Headquarters",
    "bytes": 272
+  },
+  {
+   "id": "lead/retrotech",
+   "title": "RetroTech: BattleTech in the Pre-Clan Era",
+   "bytes": 934
+  },
+  {
+   "id": "lead/sarna-designs",
+   "title": "Sarna.net forums: BattleTech designs board",
+   "bytes": 14627
   },
   {
    "id": "lead/scottsgameroom",
@@ -3922,6 +4052,26 @@
    "bytes": 139
   },
   {
+   "id": "lead/solaris7net",
+   "title": "Solaris 7: BattleTech por e-mail (Spain)",
+   "bytes": 140
+  },
+  {
+   "id": "lead/solarmech",
+   "title": "Solarmech's Micro-Mechs",
+   "bytes": 154
+  },
+  {
+   "id": "lead/speck2900",
+   "title": "Speck's Website: ToC 3025 by e-mail",
+   "bytes": 149
+  },
+  {
+   "id": "lead/strategiespielefreunde",
+   "title": "Strategiespielefreunde Bad Emstal (Germany)",
+   "bytes": 228
+  },
+  {
    "id": "lead/sunderedepoch",
    "title": "Sundered Epoch: BattleTech",
    "bytes": 518
@@ -3932,14 +4082,29 @@
    "bytes": 340
   },
   {
+   "id": "lead/textfiles-rpg",
+   "title": "BattleTech files on textfiles.com (Omega Technical Readout)",
+   "bytes": 2253
+  },
+  {
    "id": "lead/thedragonstears",
    "title": "The Dragons Tears (MechForce UK chapter)",
    "bytes": 545
   },
   {
+   "id": "lead/tro-legends",
+   "title": "TRO: Legends",
+   "bytes": 3538
+  },
+  {
    "id": "lead/tro42",
    "title": "DropShipCommand Tech Readout",
    "bytes": 4128
+  },
+  {
+   "id": "lead/tukayyid",
+   "title": "Tukayyid Campaign",
+   "bytes": 130
   },
   {
    "id": "lead/twobt",
@@ -3975,6 +4140,11 @@
    "id": "lead/zhukov-au",
    "title": "The Zhukov AU",
    "bytes": 263
+  },
+  {
+   "id": "lead/ziprpg",
+   "title": "Micchi's Fanzine: BattleTech (Brazil)",
+   "bytes": 505
   },
   {
    "id": "list/fan-planets",
