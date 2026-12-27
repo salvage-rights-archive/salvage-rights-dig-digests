@@ -57,6 +57,17 @@ publishing them here gives nobody else permission to reuse them.
   [Serpent](http://www.tro42.com/TRO/l2is/Serpent1.html) by Perrin42, with `serpent` the primary configuration, `serpenta` to
   `serpente` the configurations A to E and `serpent0` the chassis without pods. New 3D models in poses of their own by the Salvage
   Rights Archive Team, 2026-12-27, based on the pictures and the words on those pages. Nobody has test-printed them yet.
+- **Grey Wolf, Mist Hunter, Veloceraptor, Tigershark, Garnet, Nova Wolf, Tomahawk, Prowler, Seeker, Nyx, Mechjager and Gatekeeper
+  models** (`model/`, the files that start with these names): idea and original designs in the DropShipCommand Tech Readout: the
+  [Grey Wolf](http://www.tro42.com/TRO/l2c/greywolf1.html), [Mist Hunter](http://www.tro42.com/TRO/l2c/misthunter1.html),
+  [Veloceraptor](http://www.tro42.com/TRO/l2c/veloceraptor1.html) and [Gatekeeper](http://www.tro42.com/TRO/l2c/gatekeeper1.html) by Snow Cheetah, the
+  [Tigershark](http://www.tro42.com/TRO/l2c/tigershark1.html) and [Nyx](http://www.tro42.com/TRO/l1/NX-1B_Nyx.html) by Shrike, the
+  [Garnet](http://www.tro42.com/TRO/l2is/Garnet_GNT-1O.html), [Prowler](http://www.tro42.com/TRO/l2is/Prowler_PR8-D.html) and
+  [Seeker](http://www.tro42.com/TRO/l2is/Seeker_SKR-3D.html) by Akula, the [Nova Wolf](http://www.tro42.com/TRO/l2c/Nova_Wolf1.html) by WildWeasel, the
+  [Tomahawk](http://www.tro42.com/TRO/l2c/tomahawk1.html) by Timberwolf, and the [Mechjager](http://www.tro42.com/TRO/l1/Mechjager1.html) by NGTM-1R.
+  New 3D models in poses of their own by the Salvage Rights Archive Team, 2026-12-27, based on the pictures and the words on those
+  pages. Each layout with a sheet of its own there has its own model; `novawolfepsilona` and `novawolfepsilonb` are two that the write-up
+  only describes. Nobody has test-printed them yet.
 - **Arondight, Beagle, Black Widow, Backlash, Blitz, Aurora, Gecko, Magus, Domino, Antipode, Flanker and Intruder models** (`model/`,
   the files that start with these names): idea and original designs in the DropShipCommand Tech Readout: the
   [Arondight](http://www.tro42.com/TRO/l1/ARD-6U_Arondight.html) and [Gecko](http://www.tro42.com/TRO/l2is/GK-7-N_Gecko.html) by Shrike, the
