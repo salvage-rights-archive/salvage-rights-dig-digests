@@ -16,7 +16,7 @@ None of this is official BattleTech material.
 | `bay/` | One Solaris7 author's works, with links to the originals |
 | `lead/` | The titles of the works found on one other fan site |
 | `site/` | One site or maker in its own words |
-| `model/` | Printable 3D models (STL) of fan units, made by the team; not digests, so `index.json` leaves them out |
+| `model/` | Printable 3D models (STL) of fan units, made by the team; not digests, so `index.json` leaves them out. `sizes.json` there lists their sizes |
 | `list/` | Lists from the old Solaris7 site; star systems made or settled by fans; and the star map they are shown on |
 
 `index.json` lists every file with its title and size.
@@ -42,4 +42,4 @@ Every file but the models is one line of JSON:
 - Copies of the app stay in use for a long time, so do not rename or remove a file, or change the shape of its
   `data`, unless the app can do without the old one. A new shape needs a new `format` number.
 
-After a change, run `node check.mjs --write`. It checks every file and rebuilds `index.json`.
+After a change, run `node check.mjs --write`. It checks every file and rebuilds `index.json` and `model/sizes.json`.

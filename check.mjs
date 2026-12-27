@@ -1,5 +1,5 @@
-// Checks every digest and the index. `node check.mjs` changes nothing; `node check.mjs --write` rebuilds index.json.
-import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+// Checks every digest and the index. `node check.mjs` changes nothing; `node check.mjs --write` rebuilds index.json and model/sizes.json.
+import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ROOT = import.meta.dirname;
@@ -23,8 +23,14 @@ for (const folder of FOLDERS) {
 }
 digests.sort((a, b) => (a.id < b.id ? -1 : 1));
 const index = `${JSON.stringify({ format: 1, digests }, null, 1)}\n`;
-if (process.argv.includes("--write")) writeFileSync(join(ROOT, "index.json"), index);
-else if (readFileSync(join(ROOT, "index.json"), "utf8") !== index) problems.push("index.json is out of date: run node check.mjs --write");
+// The size of every print file in bytes, so that the app can say how much a download is.
+const stl = readdirSync(join(ROOT, "model")).filter((name) => name.endsWith(".stl")).sort();
+const sizes = `${JSON.stringify({ format: 1, sizes: Object.fromEntries(stl.map((name) => [name, statSync(join(ROOT, "model", name)).size])) }, null, 1)}\n`;
+for (const [name, text] of [["index.json", index], ["model/sizes.json", sizes]]) {
+  const file = join(ROOT, name);
+  if (process.argv.includes("--write")) writeFileSync(file, text);
+  else if (!existsSync(file) || readFileSync(file, "utf8") !== text) problems.push(`${name} is out of date: run node check.mjs --write`);
+}
 for (const problem of problems) console.error(problem);
 console.log(`${String(digests.length)} digests, ${String(problems.length)} problems`);
 process.exit(problems.length === 0 ? 0 : 1);
