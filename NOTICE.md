@@ -57,6 +57,16 @@ publishing them here gives nobody else permission to reuse them.
   [Serpent](http://www.tro42.com/TRO/l2is/Serpent1.html) by Perrin42, with `serpent` the primary configuration, `serpenta` to
   `serpente` the configurations A to E and `serpent0` the chassis without pods. New 3D models in poses of their own by the Salvage
   Rights Archive Team, 2026-12-27, based on the pictures and the words on those pages. Nobody has test-printed them yet.
+- **Tiger Mk. I and II, King Tiger, Hunting Tiger, Rapier, Shilka, Sabre T2-A1, Black Asp and Mastermind models** (`model/`: the files
+  that start with `tiger1`, `tiger2`, `kingtiger`, `huntingtiger`, `rapier`, `shilka`, `sabre`, `sabrelrm`, `blackasp` and
+  `mastermind`): idea and original designs by Akula in the DropShipCommand Tech Readout: the
+  [Tiger Mk. I](http://www.tro42.com/TRO/vehicles/tiger1.html), [Tiger Mk. II](http://www.tro42.com/TRO/vehicles/tiger2.html),
+  [King Tiger](http://www.tro42.com/TRO/vehicles/kingtiger1.html), [Hunting Tiger](http://www.tro42.com/TRO/vehicles/huntingtiger1.html),
+  [Rapier](http://www.tro42.com/TRO/vehicles/rapier1.html), [Shilka](http://www.tro42.com/TRO/vehicles/shilka1.html) (with Perrin42),
+  [Sabre](http://www.tro42.com/TRO/vehicles/Sabre1.html), [Black Asp](http://www.tro42.com/TRO/vehicles/Black_Asp1.html) and
+  [Mastermind](http://www.tro42.com/TRO/vehicles/mastermind1.html). New 3D models in poses of their own by the Salvage Rights
+  Archive Team, 2026-12-27, based on the pictures and the words on those pages. `sabrelrm` is the fire support Sabre that the
+  write-up mentions; its four racks are our reading. Nobody has test-printed them yet.
 - **Chariot, Mangonel, Aura, Crimson Eagle, Wolfling, Phalanx, Rioteer and Mosquito models** (`model/`, the files that start with
   these names, `crimsoneagle` in one word): idea and original designs in the DropShipCommand Tech Readout: the
   [Chariot](http://www.tro42.com/TRO/l2is/Chariot1.html) by Snow Cheetah, the
