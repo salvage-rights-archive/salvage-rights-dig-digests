@@ -57,6 +57,16 @@ publishing them here gives nobody else permission to reuse them.
   [Serpent](http://www.tro42.com/TRO/l2is/Serpent1.html) by Perrin42, with `serpent` the primary configuration, `serpenta` to
   `serpente` the configurations A to E and `serpent0` the chassis without pods. New 3D models in poses of their own by the Salvage
   Rights Archive Team, 2026-12-27, based on the pictures and the words on those pages. Nobody has test-printed them yet.
+- **Sabre M3A70, Kumo, Flail, Black Mamba and Tennyson models** (`model/`: the files that start with `sabre41a` to `sabre41d`,
+  `sabre41r`, `kumo`, `kumo2`, `kumox`, `flail`, `blackmamba` and `tennyson`): idea and original designs in the DropShipCommand Tech
+  Readout: the Sabre [A](http://www.tro42.com/TRO/vehicles/sabre_a1.html), [B](http://www.tro42.com/TRO/vehicles/sabre_b1.html),
+  [C](http://www.tro42.com/TRO/vehicles/sabre_c1.html), [D](http://www.tro42.com/TRO/vehicles/sabre_d1.html) and
+  [R](http://www.tro42.com/TRO/vehicles/sabre_r1.html) and the [Tennyson](http://www.tro42.com/TRO/vehicles/Tennyson1.html) by
+  Billybones, the [Kumo](http://www.tro42.com/TRO/vehicles/Kumo1.html) by WildWeasel, the
+  [Flail](http://www.tro42.com/TRO/vehicles/flail1.html) by Vereth and the [Black Mamba](http://www.tro42.com/TRO/vehicles/blackmamba1.html)
+  by Snow Cheetah. New 3D models in poses of their own by the Salvage Rights Archive Team, 2026-12-27, based on the pictures and the
+  words on those pages. `kumo2` and `kumox` are the Type II and Type I-X that the write-up describes. The Black Mamba is pictured only
+  from the front, so its tail and sides are ours. Nobody has test-printed them yet.
 - **Tracked Prime Mover, Dagger, Nimrod, Bushmaster and Templar models** (`model/`: the files that start with `primemover`,
   `primecrane`, `primetroop`, `primeambulance`, `dagger`, `nimrod`, `bushmaster` and `templar`): idea and original designs in the
   DropShipCommand Tech Readout: the [Tracked Prime Mover](http://www.tro42.com/TRO/vehicles/TrackedPrimeMover1.html) and
