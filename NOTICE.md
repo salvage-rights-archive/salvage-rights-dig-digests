@@ -177,7 +177,8 @@ publishing them here gives nobody else permission to reuse them.
   laser or more missiles), `flyswatter2` (Fly Swatter FS-2), `outback2` (Outback OTB-2SW) and `flyswatterc` (Fly Swatter with fuel cans) are our models of them. The designs belong to the same designers. Where the write-up does not say how a
   weapon looks, its shape is ours.
 - **Bases of the 'Mech models** (`model/`, since 2026-12-27): a flat edge of the hex faces the 'Mech's front and carries its make and
-  model; the underside names the Salvage Rights Archive Team and the unit's designer. `outlandera` (Outlander OL_3067a) and
+  model; the underside names the Salvage Rights Archive Team and the unit's designer (on the Crockett IIC, whose page names no
+  designer, Paul Pounds for the original design art). `outlandera` (Outlander OL_3067a) and
   `crockett2cecm` (Crockett IIC with an ECM suite) look the same as `outlander` and `crockett2c` and differ in the name on the base.
   The lettering is cut from Barlow Condensed, by The Barlow Project Authors, under the SIL Open Font License 1.1.
 - **Other sites** (`lead/`): only the titles of the works found there.
