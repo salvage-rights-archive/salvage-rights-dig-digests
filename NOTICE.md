@@ -57,6 +57,14 @@ publishing them here gives nobody else permission to reuse them.
   [Serpent](http://www.tro42.com/TRO/l2is/Serpent1.html) by Perrin42, with `serpent` the primary configuration, `serpenta` to
   `serpente` the configurations A to E and `serpent0` the chassis without pods. New 3D models in poses of their own by the Salvage
   Rights Archive Team, 2026-12-27, based on the pictures and the words on those pages. Nobody has test-printed them yet.
+- **Tracked Prime Mover, Dagger, Nimrod, Bushmaster and Templar models** (`model/`: the files that start with `primemover`,
+  `primecrane`, `primetroop`, `primeambulance`, `dagger`, `nimrod`, `bushmaster` and `templar`): idea and original designs in the
+  DropShipCommand Tech Readout: the [Tracked Prime Mover](http://www.tro42.com/TRO/vehicles/TrackedPrimeMover1.html) and
+  [Dagger](http://www.tro42.com/TRO/vehicles/dagger1.html) by Akula, the
+  [Nimrod and Bushmaster](http://www.tro42.com/TRO/vehicles/nimrod1.html) and [Templar](http://www.tro42.com/TRO/vehicles/templar1.html)
+  by David Kennerly. New 3D models in poses of their own by the Salvage Rights Archive Team, 2026-12-27, based on the pictures and
+  the words on those pages. The Prime Mover's write-up names a crane, an armored body and an ambulance; only the crane is pictured
+  there, so the other two bodies are ours. Nobody has test-printed them yet.
 - **Tiger Mk. I and II, King Tiger, Hunting Tiger, Rapier, Shilka, Sabre T2-A1, Black Asp and Mastermind models** (`model/`: the files
   that start with `tiger1`, `tiger2`, `kingtiger`, `huntingtiger`, `rapier`, `shilka`, `sabre`, `sabrelrm`, `blackasp` and
   `mastermind`): idea and original designs by Akula in the DropShipCommand Tech Readout: the
