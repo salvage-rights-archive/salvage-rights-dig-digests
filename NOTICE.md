@@ -57,6 +57,14 @@ publishing them here gives nobody else permission to reuse them.
   [Serpent](http://www.tro42.com/TRO/l2is/Serpent1.html) by Perrin42, with `serpent` the primary configuration, `serpenta` to
   `serpente` the configurations A to E and `serpent0` the chassis without pods. New 3D models in poses of their own by the Salvage
   Rights Archive Team, 2026-12-27, based on the pictures and the words on those pages. Nobody has test-printed them yet.
+- **Termite, Sturmklinge, Sturmritter, Geryon, Hades, Bloodhawk and Dragonfly models** (`model/`: the files that start with `termite`,
+  `sturmklinge`, `sturmritter`, `geryon`, `hades1`, `hades2`, `bloodhawk`, `bloodhawksu`, `bloodhawksl` and `dragonfly`): idea and
+  original designs in the DropShipCommand Tech Readout: the [Termite](http://www.tro42.com/TRO/vehicles/termite1.html) by Snow Cheetah, the
+  [Sturmklinge](http://www.tro42.com/TRO/vehicles/Sturmklinge1.html), the [Sturmritter](http://www.tro42.com/TRO/vehicles/Sturmritter1.html) and the
+  [Geryon](http://www.tro42.com/TRO/l3/Geryon1.html) by Shrike, the [Hades Mk. I](http://www.tro42.com/TRO/l3/hadesmk1.html) and [Mk. II](http://www.tro42.com/TRO/l3/hadesmk2.html) by Timberwolf, the
+  [Bloodhawk](http://www.tro42.com/TRO/aerotech/Bloodhawk1.html) by WildWeasel and the [Dragonfly](http://www.tro42.com/TRO/aerotech/Dragonfly1.html) by Momaw. New 3D models
+  in poses of their own by the Salvage Rights Archive Team, 2026-12-27, based on the pictures and the words on those pages.
+  `bloodhawksu` and `bloodhawksl` are the two proposed versions that the write-up describes. Nobody has test-printed them yet.
 - **Sabre M3A70, Kumo, Flail, Black Mamba and Tennyson models** (`model/`: the files that start with `sabre41a` to `sabre41d`,
   `sabre41r`, `kumo`, `kumo2`, `kumox`, `flail`, `blackmamba` and `tennyson`): idea and original designs in the DropShipCommand Tech
   Readout: the Sabre [A](http://www.tro42.com/TRO/vehicles/sabre_a1.html), [B](http://www.tro42.com/TRO/vehicles/sabre_b1.html),
