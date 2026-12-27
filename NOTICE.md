@@ -57,6 +57,18 @@ publishing them here gives nobody else permission to reuse them.
   [Serpent](http://www.tro42.com/TRO/l2is/Serpent1.html) by Perrin42, with `serpent` the primary configuration, `serpenta` to
   `serpente` the configurations A to E and `serpent0` the chassis without pods. New 3D models in poses of their own by the Salvage
   Rights Archive Team, 2026-12-27, based on the pictures and the words on those pages. Nobody has test-printed them yet.
+- **Camelot, Zealot, Crockett IIC, OmniMech Wolverine, UrbanMech II, UrbanMech IIC Omni, UberUrbie, RAC of LAM and Urbie Lite models**
+  (`model/`, the files that start with `camelot`, `zealot`, `crockett2c`, `wolverineomni`, `urban2`, `urbaniic`, `uberurbie`, `racoflam`
+  and `urbielite`): idea and original designs on the DropShipCommand site: the [Camelot](http://www.tro42.com/TRO/l2is/Camelot1.html) by
+  Warder, the [Zealot](http://www.tro42.com/TRO/l2is/Zealot1.html) by WildWeasel, the
+  [Crockett IIC](http://www.tro42.com/TRO/l2c/crockett2c.html), whose drawing is signed Paul Pounds, the
+  [Wolverine WLV-6M](http://www.tro42.com/TRO/l2is/wolverine1.html) by Akula, and the
+  [UrbanMech II](http://www.tro42.com/PUB/umr2-omni.html), [UrbanMech IIC Omni](http://www.tro42.com/PUB/u2c_omni.html),
+  [UberUrbie](http://www.tro42.com/PUB/uberurbie.html), [RAC of LAM](http://www.tro42.com/PUB/rac_of_lam1.html) and
+  [Urbie Lite](http://www.tro42.com/PUB/urb_lite.html) of PaleRider's UberUrbie Brigade. New 3D models in shapes and poses of their own by
+  the Salvage Rights Archive Team, 2026-12-27. The Camelot is made from the words of its page alone. The canon Crockett, Wolverine and
+  UrbanMech gave three of these their names; no official drawing was used. `camelotjump`, `camelotlaser`, `camelotslave`, `zealot6v`,
+  `zealot6w` and `crockett2ctag` are versions that the write-ups only describe. Nobody has test-printed them yet.
 - **Heretic, Gausszilla II, Peacemaker, Pulsar, Rabbit Punch, Ryksein, Sparrow, Tommy Mech, Turquoise, Vanguard, Penguin, Emperor Penguin,
   Furious Penguin, Shaft and Decoy models** (`model/`, the files that start with these names): idea and original designs in the
   DropShipCommand Tech Readout: the [Heretic](http://www.tro42.com/TRO/l2c/heretic1.html),
