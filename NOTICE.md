@@ -40,10 +40,18 @@ publishing them here gives nobody else permission to reuse them.
   [Switch Blade](http://www.tro42.com/TRO/vehicles/Switch_Blade1.html) by BeerRunner. New 3D models in poses of their own by
   the Salvage Rights Archive Team, 2026-12-26, based on the pictures and the words on those pages. Nobody has test-printed
   them yet.
+- **Omen, Cetan, Hotei, Vanth, Sidekick, Scythe and Sustinere models** (`model/`, the files that start with these names): idea
+  and original designs in the DropShipCommand Tech Readout: the [Omen](http://www.tro42.com/TRO/l3/Omen1.html) by BeerRunner;
+  the [Cetan](http://www.tro42.com/TRO/l2is/Cetan1.html) and [Hotei](http://www.tro42.com/TRO/l1/Hotei1.html) by Perrin42; the
+  [Vanth](http://www.tro42.com/TRO/l1/vanth1.html), [Sidekick](http://www.tro42.com/TRO/l2is/35Sidekick.html),
+  [Scythe](http://www.tro42.com/TRO/l2is/25Scythe.html) and
+  [Sustinere](http://www.tro42.com/TRO/vehicles/STN-1SWSustinere1.html) by Brian/Perrin42. New 3D models in poses of their own by
+  the Salvage Rights Archive Team, 2026-12-27, based on the pictures and the words on those pages. Nobody has test-printed them
+  yet.
 - **Variant models** (`model/`): the write-ups on those same pages describe other versions, and the files that start with
   `basilisk2` (Basilisk II), `outlanderb` (Outlander OL-3067b), `croatan` (the 40-ton Croatan), `roadrunnerp` (RoadRunner
-  prototype), `roadrunnersl` (Star League RoadRunner), `cockroachr` (Cockroach field refit) and `switchblade2` (Switch
-  Blade ARMW_SW2) are our models of them. The designs belong to the same designers. Where the write-up does not say how a
+  prototype), `roadrunnersl` (Star League RoadRunner), `cockroachr` (Cockroach field refit), `switchblade2` (Switch
+  Blade ARMW_SW2), `omenb` (Omen O1b) and `cetan2` (Cetan with two large pulse lasers) are our models of them. The designs belong to the same designers. Where the write-up does not say how a
   weapon looks, its shape is ours.
 - **Other sites** (`lead/`): only the titles of the works found there.
 
