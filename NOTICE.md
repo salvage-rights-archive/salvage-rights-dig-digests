@@ -24,6 +24,11 @@ publishing them here gives nobody else permission to reuse them.
   [DropShipCommand Tech Readout](http://www.tro42.com/TRO/l2is/Gremlin1.html). New 3D models by the Salvage Rights
   Archive Team, 2026-12-26, based on the picture and the words on that page. The sensor pod on the GR1a is the team's idea.
   Nobody has test-printed them yet.
+- **Hopper, Cricket, Duster and Slingshot models** (`model/`, the files that start with these names): idea and original designs in
+  the DropShipCommand Tech Readout: the [Hopper](http://www.tro42.com/TRO/l2is/Hopper1.html) by Perrin42, the
+  [Cricket](http://www.tro42.com/TRO/l2is/cricket1.html) by Snow Cheetah, the [Duster](http://www.tro42.com/TRO/l2is/65Duster.html)
+  and the [Slingshot](http://www.tro42.com/TRO/l2is/50Slingshot.html) by Brian/Perrin42. New 3D models in poses of their own by the
+  Salvage Rights Archive Team, 2026-12-26, based on the pictures and the words on those pages. Nobody has test-printed them yet.
 - **Other sites** (`lead/`): only the titles of the works found there.
 
 BattleTech, BattleMech and 'Mech are trademarks of The Topps Company, Inc. This is an unofficial fan project. It is not
