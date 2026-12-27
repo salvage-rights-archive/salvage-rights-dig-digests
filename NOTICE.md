@@ -57,6 +57,17 @@ publishing them here gives nobody else permission to reuse them.
   [Serpent](http://www.tro42.com/TRO/l2is/Serpent1.html) by Perrin42, with `serpent` the primary configuration, `serpenta` to
   `serpente` the configurations A to E and `serpent0` the chassis without pods. New 3D models in poses of their own by the Salvage
   Rights Archive Team, 2026-12-27, based on the pictures and the words on those pages. Nobody has test-printed them yet.
+- **Olympian, Onager, Anaconda, Frankenstein, Clydesdale, Thunder Chief, Kestrel and Stormtrooper models** (`model/`, the files
+  that start with these names, `thunderchief` in one word): idea and original designs in the DropShipCommand Tech Readout: the
+  [Olympian](http://www.tro42.com/TRO/vehicles/Olympian1.html), [Onager](http://www.tro42.com/TRO/vehicles/Onager1.html) and
+  [Anaconda](http://www.tro42.com/TRO/vehicles/Anaconda1.html) by Akula, the
+  [Frankenstein](http://www.tro42.com/TRO/l2c/Frankenstein1.html), [Clydesdale](http://www.tro42.com/TRO/l3/Clydesdale1.html) and
+  [Thunder Chief](http://www.tro42.com/TRO/l3/Thunder_Chief1.html) by BeerRunner, the
+  [Kestrel](http://www.tro42.com/TRO/l2is/kestrel1.html) and
+  [Stormtrooper](http://www.tro42.com/TRO/l2is/stormtrooper1.html) by Snow Cheetah. The models are new work of the Salvage Rights
+  Archive Team (2026-12-27), built in three.js with Claude. `onagera` (Onager ONG-1A), `clydesdalea` (Clydesdale Cly_1a) and
+  `thunderchiefa` (Thunder Chief TC1-a) are variants that the write-ups describe; the designs belong to the same designers, and
+  where a write-up does not say how a weapon looks, its shape is ours.
 - **Hubris, Outback, Hercules, Vigil, Apophis, Preta, Philistine and Short Bow models** (`model/`, the files that start with these
   names, `shortbow` in one word): idea and original designs in the DropShipCommand Tech Readout: the
   [Hubris](http://www.tro42.com/TRO/vehicles/HBR-1SWHubris1.html), [Outback](http://www.tro42.com/TRO/vehicles/OTB-1SWOutback.html),
