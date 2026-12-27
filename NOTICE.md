@@ -40,6 +40,11 @@ publishing them here gives nobody else permission to reuse them.
   [Switch Blade](http://www.tro42.com/TRO/vehicles/Switch_Blade1.html) by BeerRunner. New 3D models in poses of their own by
   the Salvage Rights Archive Team, 2026-12-26, based on the pictures and the words on those pages. Nobody has test-printed
   them yet.
+- **Variant models** (`model/`): the write-ups on those same pages describe other versions, and the files that start with
+  `basilisk2` (Basilisk II), `outlanderb` (Outlander OL-3067b), `croatan` (the 40-ton Croatan), `roadrunnerp` (RoadRunner
+  prototype), `roadrunnersl` (Star League RoadRunner), `cockroachr` (Cockroach field refit) and `switchblade2` (Switch
+  Blade ARMW_SW2) are our models of them. The designs belong to the same designers. Where the write-up does not say how a
+  weapon looks, its shape is ours.
 - **Other sites** (`lead/`): only the titles of the works found there.
 
 BattleTech, BattleMech and 'Mech are trademarks of The Topps Company, Inc. This is an unofficial fan project. It is not
