@@ -57,6 +57,19 @@ publishing them here gives nobody else permission to reuse them.
   [Serpent](http://www.tro42.com/TRO/l2is/Serpent1.html) by Perrin42, with `serpent` the primary configuration, `serpenta` to
   `serpente` the configurations A to E and `serpent0` the chassis without pods. New 3D models in poses of their own by the Salvage
   Rights Archive Team, 2026-12-27, based on the pictures and the words on those pages. Nobody has test-printed them yet.
+- **Heretic, Gausszilla II, Peacemaker, Pulsar, Rabbit Punch, Ryksein, Sparrow, Tommy Mech, Turquoise, Vanguard, Penguin, Emperor Penguin,
+  Furious Penguin, Shaft and Decoy models** (`model/`, the files that start with these names): idea and original designs in the
+  DropShipCommand Tech Readout: the [Heretic](http://www.tro42.com/TRO/l2c/heretic1.html),
+  [Gausszilla II](http://www.tro42.com/TRO/l2c/gausszillaII.html), [Penguin](http://www.tro42.com/TRO/humor/penguin1.html),
+  [Emperor Penguin](http://www.tro42.com/TRO/humor/emperorpenguin1.html) and [Decoy](http://www.tro42.com/TRO/humor/decoy1.html) by
+  Timberwolf, the [Peacemaker](http://www.tro42.com/TRO/l3/peacemaker1.html) by verybad, the [Pulsar](http://www.tro42.com/TRO/l2is/Pulsar1.html)
+  by NGTM-1R, the [Rabbit Punch](http://www.tro42.com/TRO/l2is/rabbitpunch1.html) and [Shaft](http://www.tro42.com/TRO/humor/shaft1.html) by
+  Vereth, the [Ryksein](http://www.tro42.com/TRO/l2is/Ryksein1.html) by WildWeasel, and the
+  [Sparrow](http://www.tro42.com/TRO/l1/SPW-W2_Sparrow.html), [Tommy Mech](http://www.tro42.com/TRO/l1/tommymech1.html),
+  [Turquoise](http://www.tro42.com/TRO/l1/Turquoise1.html), [Vanguard](http://www.tro42.com/TRO/l1/VNG-G4_Vanguard1.html) and
+  [Furious Penguin](http://www.tro42.com/TRO/l2c/furious_penguin1.html) by Snow Cheetah. New 3D models in poses of their own by the Salvage
+  Rights Archive Team, 2026-12-27, based on the pictures and the words on those pages. `ryksein2sm` and `rykseiner` are versions that the
+  write-up only describes. Nobody has test-printed them yet.
 - **Grey Wolf, Mist Hunter, Veloceraptor, Tigershark, Garnet, Nova Wolf, Tomahawk, Prowler, Seeker, Nyx, Mechjager and Gatekeeper
   models** (`model/`, the files that start with these names): idea and original designs in the DropShipCommand Tech Readout: the
   [Grey Wolf](http://www.tro42.com/TRO/l2c/greywolf1.html), [Mist Hunter](http://www.tro42.com/TRO/l2c/misthunter1.html),
