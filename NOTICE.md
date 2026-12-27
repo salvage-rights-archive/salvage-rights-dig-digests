@@ -176,6 +176,12 @@ publishing them here gives nobody else permission to reuse them.
   its rocket launcher), `cockroache` (Cockroach with an extended-range laser), `paganb` and `pagana` (Pagan refits with a third
   laser or more missiles), `flyswatter2` (Fly Swatter FS-2), `outback2` (Outback OTB-2SW) and `flyswatterc` (Fly Swatter with fuel cans) are our models of them. The designs belong to the same designers. Where the write-up does not say how a
   weapon looks, its shape is ours.
+- **The team's own units** (`model/`: `gabion`, `gabiond`, `moat*`, `palisade*`, `bartizan*`, `ravelin*`, `glacis*`, `barbican`, `buttress*`, `redoubt*`,
+  `duke`, `mash` and `perigrine*`): designed and modelled by the Salvage Rights Archive Team, 2026-12-27, from its own write-ups; no
+  earlier picture of them exists. A unit that changes shape has a file for each shape. Three began as another designer's idea: the Duke
+  (Tigershark), the MASH Truck (ammoman) and the Perigrine Falcon (User B.).
+- **UberUrbie and RAC of LAM, fighter and AirMech** (`uberurbief`, `uberurbiea`, `racoflamf`, `racoflama`): the original designs are PaleRider's
+  UberUrbie Brigade's; how they look in these two shapes is ours.
 - **Bases of the models** (`model/`, since 2026-12-27): a flat edge of the hex faces the unit's front and carries its make and
   model; the underside names the Salvage Rights Archive Team and the unit's designer (on the Crockett IIC, whose page names no
   designer, Paul Pounds for the original design art). `outlandera` (Outlander OL_3067a) and
