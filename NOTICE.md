@@ -57,12 +57,21 @@ publishing them here gives nobody else permission to reuse them.
   [Serpent](http://www.tro42.com/TRO/l2is/Serpent1.html) by Perrin42, with `serpent` the primary configuration, `serpenta` to
   `serpente` the configurations A to E and `serpent0` the chassis without pods. New 3D models in poses of their own by the Salvage
   Rights Archive Team, 2026-12-27, based on the pictures and the words on those pages. Nobody has test-printed them yet.
+- **Hubris, Outback, Hercules, Vigil, Apophis, Preta, Philistine and Short Bow models** (`model/`, the files that start with these
+  names, `shortbow` in one word): idea and original designs in the DropShipCommand Tech Readout: the
+  [Hubris](http://www.tro42.com/TRO/vehicles/HBR-1SWHubris1.html), [Outback](http://www.tro42.com/TRO/vehicles/OTB-1SWOutback.html),
+  [Hercules](http://www.tro42.com/TRO/vehicles/HRC-1SWHerculesCargoHauler1.html),
+  [Vigil](http://www.tro42.com/TRO/vehicles/VGL-1SWVigil1.html), [Apophis](http://www.tro42.com/TRO/aerotech/apophis1.html) and
+  [Preta](http://www.tro42.com/TRO/aerotech/preta1.html) by Brian/Perrin42; the
+  [Philistine](http://www.tro42.com/TRO/l2c/Philistine1.html) and [Short Bow](http://www.tro42.com/TRO/l2c/Shortbow1.html) by
+  BeerRunner. New 3D models in poses of their own by the Salvage Rights Archive Team, 2026-12-27, based on the pictures and the words
+  on those pages. The two fighters stand on a post. Nobody has test-printed them yet.
 - **Variant models** (`model/`): the write-ups on those same pages describe other versions, and the files that start with
   `basilisk2` (Basilisk II), `outlanderb` (Outlander OL-3067b), `croatan` (the 40-ton Croatan), `roadrunnerp` (RoadRunner
   prototype), `roadrunnersl` (Star League RoadRunner), `cockroachr` (Cockroach field refit), `switchblade2` (Switch
   Blade ARMW_SW2), `omenb` (Omen O1b), `cetan2` (Cetan with two large pulse lasers), `outlanderc` (the OL-3067b without
   its rocket launcher), `cockroache` (Cockroach with an extended-range laser), `paganb` and `pagana` (Pagan refits with a third
-  laser or more missiles), `flyswatter2` (Fly Swatter FS-2) and `flyswatterc` (Fly Swatter with fuel cans) are our models of them. The designs belong to the same designers. Where the write-up does not say how a
+  laser or more missiles), `flyswatter2` (Fly Swatter FS-2), `outback2` (Outback OTB-2SW) and `flyswatterc` (Fly Swatter with fuel cans) are our models of them. The designs belong to the same designers. Where the write-up does not say how a
   weapon looks, its shape is ours.
 - **Other sites** (`lead/`): only the titles of the works found there.
 
