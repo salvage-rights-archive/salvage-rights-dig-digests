@@ -33,6 +33,13 @@ publishing them here gives nobody else permission to reuse them.
   [Cricket](http://www.tro42.com/TRO/l2is/cricket1.html) by Snow Cheetah; the
   [Outlander](http://www.tro42.com/TRO/l2is/Outlander1.html) by BeerRunner. New 3D models in poses of their own by the Salvage
   Rights Archive Team, 2026-12-26, based on the pictures and the words on those pages. Nobody has test-printed them yet.
+- **Half-Cat, RoadRunner, Cockroach and Switch Blade models** (`model/`, the files that start with `halfcat`, `roadrunner`,
+  `cockroach` and `switchblade`): idea and original designs in the DropShipCommand Tech Readout: the
+  [Half-Cat](http://www.tro42.com/TRO/l1/Half-Cat1.html) by Perrin42; the
+  [RoadRunner](http://www.tro42.com/TRO/l2c/Roadrunner1.html), [Cockroach](http://www.tro42.com/TRO/l3/Cockroach1.html) and
+  [Switch Blade](http://www.tro42.com/TRO/vehicles/Switch_Blade1.html) by BeerRunner. New 3D models in poses of their own by
+  the Salvage Rights Archive Team, 2026-12-26, based on the pictures and the words on those pages. Nobody has test-printed
+  them yet.
 - **Other sites** (`lead/`): only the titles of the works found there.
 
 BattleTech, BattleMech and 'Mech are trademarks of The Topps Company, Inc. This is an unofficial fan project. It is not
