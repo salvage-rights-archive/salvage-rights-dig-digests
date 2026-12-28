@@ -17,7 +17,7 @@ None of this is official BattleTech material.
 | `lead/` | The titles of the works found on one other fan site |
 | `site/` | One site or maker in its own words |
 | `model/` | Printable 3D models (STL) of fan units, made by the team; not digests, so `index.json` leaves them out. `sizes.json` there lists their sizes |
-| `list/` | Lists from the old Solaris7 site; star systems made or settled by fans; and the star map they are shown on |
+| `list/` | Lists from the old Solaris7 site; star systems made or settled by fans; the star map they are shown on; and the titles of every lead in one file, made by `check.mjs --write` for the search of the app's list of sites |
 
 `index.json` lists every file with its title and size.
 

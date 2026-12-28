@@ -1,4 +1,4 @@
-// Checks every digest and the index. `node check.mjs` changes nothing; `node check.mjs --write` rebuilds index.json and model/sizes.json.
+// Checks every digest and the index. `node check.mjs` changes nothing; `node check.mjs --write` rebuilds list/site-titles.json, index.json and model/sizes.json.
 import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -6,6 +6,17 @@ const ROOT = import.meta.dirname;
 const FOLDERS = ["armory", "bay", "lead", "list", "sheet", "site"];
 const problems = [];
 const digests = [];
+// Every title of the leads in one file, by the lead's file name, so that the app's list of sites can be searched by what is on them.
+const titles = Object.fromEntries(
+  readdirSync(join(ROOT, "lead")).filter((name) => name.endsWith(".json")).sort().map((name) => {
+    const { data } = JSON.parse(readFileSync(join(ROOT, "lead", name), "utf8"));
+    return [name.replace(/\.json$/, ""), Object.values(data).flat().join("\n")];
+  }),
+);
+const siteTitles = `${JSON.stringify({ format: 1, id: "list/site-titles", title: "Titles of the works on every site", data: titles })}\n`;
+const titlesFile = join(ROOT, "list", "site-titles.json");
+if (process.argv.includes("--write")) writeFileSync(titlesFile, siteTitles);
+else if (!existsSync(titlesFile) || readFileSync(titlesFile, "utf8") !== siteTitles) problems.push("list/site-titles.json is out of date: run node check.mjs --write");
 for (const folder of FOLDERS) {
   for (const name of readdirSync(join(ROOT, folder))) {
     const id = `${folder}/${name.replace(/\.json$/, "")}`;
