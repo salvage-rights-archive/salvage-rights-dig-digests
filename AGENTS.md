@@ -4,6 +4,9 @@ This repository is public and live: the app reads these files within minutes of 
 the app's `AGENTS.md` hold here too, above all "BattleTech content" and "Commits".
 
 - Commit as the Salvage Rights Archive Team, with no AI trailer. No real names of private people, e-mail addresses or source files.
+- Read a site's policies (terms, `robots.txt`, notices) before you take anything from it. If they forbid crawling, scraping or copying,
+  take nothing directly and tell the owner. Nothing here may come from battletech.com unless archive.org holds a copy, and the entry then
+  names that copy. The whole rule is in the app's `AGENTS.md`, "Before you take anything from a web site".
 - Never put the text of a site that is still online here: a link and our own words only.
 - Do not rename or remove a file, or change the shape of its `data`: old copies of the app still read it. A new shape needs a new
   `format` number.
