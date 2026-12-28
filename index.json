@@ -4084,7 +4084,7 @@
   {
    "id": "lead/sarna-downloads-designs",
    "title": "Sarna Downloads: custom designs",
-   "bytes": 26808
+   "bytes": 27463
   },
   {
    "id": "lead/scottsgameroom",
@@ -4409,12 +4409,12 @@
   {
    "id": "list/makers-sarna-downloads-designs",
    "title": "Designs by designer: sarna_downloads_designs",
-   "bytes": 3764
+   "bytes": 7428
   },
   {
    "id": "list/site-titles",
    "title": "Titles of the works on every site",
-   "bytes": 173766
+   "bytes": 174391
   },
   {
    "id": "list/solaris7-commands",
@@ -5889,12 +5889,12 @@
   {
    "id": "site/live-mechs",
    "title": "Text-only 'Mechs of sites still online",
-   "bytes": 494667
+   "bytes": 505039
   },
   {
    "id": "site/live-vehicles",
    "title": "Vehicles of sites still online, from their printed sheets",
-   "bytes": 24207
+   "bytes": 25527
   },
   {
    "id": "site/marauder-ships",
