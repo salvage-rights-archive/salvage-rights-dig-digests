@@ -35,7 +35,7 @@ for (const folder of FOLDERS) {
 digests.sort((a, b) => (a.id < b.id ? -1 : 1));
 const index = `${JSON.stringify({ format: 1, digests }, null, 1)}\n`;
 // The size of every print file in bytes, so that the app can say how much a download is.
-const stl = readdirSync(join(ROOT, "model")).filter((name) => name.endsWith(".stl")).sort();
+const stl = readdirSync(join(ROOT, "model")).filter((name) => /\.(stl|zip)$/.test(name)).sort();
 const sizes = `${JSON.stringify({ format: 1, sizes: Object.fromEntries(stl.map((name) => [name, statSync(join(ROOT, "model", name)).size])) }, null, 1)}\n`;
 for (const [name, text] of [["index.json", index], ["model/sizes.json", sizes]]) {
   const file = join(ROOT, name);
