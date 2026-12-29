@@ -5004,12 +5004,12 @@
   {
    "id": "sheet/solaris7-bay-menhit-d",
    "title": "Menhit D",
-   "bytes": 783
+   "bytes": 686
   },
   {
    "id": "sheet/solaris7-bay-menhit-prime",
    "title": "Menhit Prime",
-   "bytes": 7769
+   "bytes": 7672
   },
   {
    "id": "sheet/solaris7-bay-metal-storm",
@@ -5959,7 +5959,7 @@
   {
    "id": "site/live-vehicles",
    "title": "Vehicles of sites still online, from their printed sheets",
-   "bytes": 26635
+   "bytes": 46487
   },
   {
    "id": "site/marauder-ships",
