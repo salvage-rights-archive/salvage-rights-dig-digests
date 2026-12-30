@@ -3719,7 +3719,7 @@
   {
    "id": "lead/future-wars",
    "title": "Future Wars",
-   "bytes": 3178
+   "bytes": 3421
   },
   {
    "id": "lead/gaussbear",
@@ -4514,7 +4514,7 @@
   {
    "id": "list/ready-made-mech",
    "title": "Ready-made units: mech",
-   "bytes": 505334
+   "bytes": 505500
   },
   {
    "id": "list/ready-made-protomech",
@@ -4529,12 +4529,12 @@
   {
    "id": "list/ready-made-vehicle",
    "title": "Ready-made units: vehicle",
-   "bytes": 138261
+   "bytes": 138500
   },
   {
    "id": "list/site-titles",
    "title": "Titles of the works on every site",
-   "bytes": 233332
+   "bytes": 233564
   },
   {
    "id": "list/solaris7-commands",
@@ -6329,12 +6329,12 @@
   {
    "id": "site/live-mechs",
    "title": "Text-only 'Mechs of sites still online",
-   "bytes": 1148902
+   "bytes": 1155381
   },
   {
    "id": "site/live-vehicles",
    "title": "Vehicles of sites still online, from their printed sheets",
-   "bytes": 66289
+   "bytes": 67327
   },
   {
    "id": "site/marauder-ships",
