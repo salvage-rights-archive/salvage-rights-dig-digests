@@ -3979,7 +3979,7 @@
   {
    "id": "lead/magistracy",
    "title": "Magistracy Monthly",
-   "bytes": 7676
+   "bytes": 7701
   },
   {
    "id": "lead/magpage-company-store",
@@ -4504,7 +4504,7 @@
   {
    "id": "list/ready-made-aero",
    "title": "Ready-made units: aero",
-   "bytes": 126423
+   "bytes": 126644
   },
   {
    "id": "list/ready-made-battle-armor",
@@ -4539,7 +4539,7 @@
   {
    "id": "list/site-titles",
    "title": "Titles of the works on every site",
-   "bytes": 239146
+   "bytes": 239169
   },
   {
    "id": "list/solaris7-commands",
