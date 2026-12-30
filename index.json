@@ -4499,12 +4499,12 @@
   {
    "id": "list/ready-made-aero",
    "title": "Ready-made units: aero",
-   "bytes": 114310
+   "bytes": 115480
   },
   {
    "id": "list/ready-made-battle-armor",
    "title": "Ready-made units: battle-armor",
-   "bytes": 149772
+   "bytes": 156558
   },
   {
    "id": "list/ready-made-infantry",
@@ -4599,182 +4599,182 @@
   {
    "id": "official/aero-1",
    "title": "Official units, aero, part 1 of 16",
-   "bytes": 131830
+   "bytes": 130736
   },
   {
    "id": "official/aero-10",
    "title": "Official units, aero, part 10 of 16",
-   "bytes": 108871
+   "bytes": 107511
   },
   {
    "id": "official/aero-11",
    "title": "Official units, aero, part 11 of 16",
-   "bytes": 84666
+   "bytes": 82479
   },
   {
    "id": "official/aero-12",
    "title": "Official units, aero, part 12 of 16",
-   "bytes": 70353
+   "bytes": 67688
   },
   {
    "id": "official/aero-13",
    "title": "Official units, aero, part 13 of 16",
-   "bytes": 83343
+   "bytes": 81219
   },
   {
    "id": "official/aero-14",
    "title": "Official units, aero, part 14 of 16",
-   "bytes": 115225
+   "bytes": 114136
   },
   {
    "id": "official/aero-15",
    "title": "Official units, aero, part 15 of 16",
-   "bytes": 95559
+   "bytes": 93956
   },
   {
    "id": "official/aero-16",
    "title": "Official units, aero, part 16 of 16",
-   "bytes": 67106
+   "bytes": 66313
   },
   {
    "id": "official/aero-2",
    "title": "Official units, aero, part 2 of 16",
-   "bytes": 118700
+   "bytes": 117735
   },
   {
    "id": "official/aero-3",
    "title": "Official units, aero, part 3 of 16",
-   "bytes": 114423
+   "bytes": 113076
   },
   {
    "id": "official/aero-4",
    "title": "Official units, aero, part 4 of 16",
-   "bytes": 114608
+   "bytes": 112970
   },
   {
    "id": "official/aero-5",
    "title": "Official units, aero, part 5 of 16",
-   "bytes": 113869
+   "bytes": 112880
   },
   {
    "id": "official/aero-6",
    "title": "Official units, aero, part 6 of 16",
-   "bytes": 91248
+   "bytes": 89784
   },
   {
    "id": "official/aero-7",
    "title": "Official units, aero, part 7 of 16",
-   "bytes": 137150
+   "bytes": 135711
   },
   {
    "id": "official/aero-8",
    "title": "Official units, aero, part 8 of 16",
-   "bytes": 117570
+   "bytes": 117022
   },
   {
    "id": "official/aero-9",
    "title": "Official units, aero, part 9 of 16",
-   "bytes": 141594
+   "bytes": 140010
   },
   {
    "id": "official/battle-armor-1",
    "title": "Official units, battle-armor, part 1 of 20",
-   "bytes": 65948
+   "bytes": 64391
   },
   {
    "id": "official/battle-armor-10",
    "title": "Official units, battle-armor, part 10 of 20",
-   "bytes": 61850
+   "bytes": 60632
   },
   {
    "id": "official/battle-armor-11",
    "title": "Official units, battle-armor, part 11 of 20",
-   "bytes": 66308
+   "bytes": 63318
   },
   {
    "id": "official/battle-armor-12",
    "title": "Official units, battle-armor, part 12 of 20",
-   "bytes": 64415
+   "bytes": 63349
   },
   {
    "id": "official/battle-armor-13",
    "title": "Official units, battle-armor, part 13 of 20",
-   "bytes": 66834
+   "bytes": 65419
   },
   {
    "id": "official/battle-armor-14",
    "title": "Official units, battle-armor, part 14 of 20",
-   "bytes": 62274
+   "bytes": 61676
   },
   {
    "id": "official/battle-armor-15",
    "title": "Official units, battle-armor, part 15 of 20",
-   "bytes": 64236
+   "bytes": 63040
   },
   {
    "id": "official/battle-armor-16",
    "title": "Official units, battle-armor, part 16 of 20",
-   "bytes": 61339
+   "bytes": 62116
   },
   {
    "id": "official/battle-armor-17",
    "title": "Official units, battle-armor, part 17 of 20",
-   "bytes": 65492
+   "bytes": 64668
   },
   {
    "id": "official/battle-armor-18",
    "title": "Official units, battle-armor, part 18 of 20",
-   "bytes": 64738
+   "bytes": 62978
   },
   {
    "id": "official/battle-armor-19",
    "title": "Official units, battle-armor, part 19 of 20",
-   "bytes": 58165
+   "bytes": 57981
   },
   {
    "id": "official/battle-armor-2",
    "title": "Official units, battle-armor, part 2 of 20",
-   "bytes": 61183
+   "bytes": 60144
   },
   {
    "id": "official/battle-armor-20",
    "title": "Official units, battle-armor, part 20 of 20",
-   "bytes": 50698
+   "bytes": 51662
   },
   {
    "id": "official/battle-armor-3",
    "title": "Official units, battle-armor, part 3 of 20",
-   "bytes": 66055
+   "bytes": 65074
   },
   {
    "id": "official/battle-armor-4",
    "title": "Official units, battle-armor, part 4 of 20",
-   "bytes": 61240
+   "bytes": 59997
   },
   {
    "id": "official/battle-armor-5",
    "title": "Official units, battle-armor, part 5 of 20",
-   "bytes": 62215
+   "bytes": 61327
   },
   {
    "id": "official/battle-armor-6",
    "title": "Official units, battle-armor, part 6 of 20",
-   "bytes": 62549
+   "bytes": 61218
   },
   {
    "id": "official/battle-armor-7",
    "title": "Official units, battle-armor, part 7 of 20",
-   "bytes": 62670
+   "bytes": 61402
   },
   {
    "id": "official/battle-armor-8",
    "title": "Official units, battle-armor, part 8 of 20",
-   "bytes": 63886
+   "bytes": 62330
   },
   {
    "id": "official/battle-armor-9",
    "title": "Official units, battle-armor, part 9 of 20",
-   "bytes": 64776
+   "bytes": 63864
   },
   {
    "id": "official/infantry-1",

@@ -16,7 +16,7 @@ The units in `official/` are published designs; nothing else here is official Ba
 | `bay/` | One Solaris7 author's works, with links to the originals |
 | `lead/` | The titles of the works found on one other fan site |
 | `site/` | One site or maker in its own words |
-| `official/` | The unit files of up to 60 official units that mordel.net does not have (.mtf or .blk text by Master Unit List number), from MegaMek Data |
+| `official/` | The unit files of up to 60 official units that mordel.net does not have (.mtf or .blk text by Master Unit List number): written by us from the page of the book that its line in `list/ready-made-*` gives, or else from MegaMek Data |
 | `model/` | Printable 3D models (STL, each in a zip) of fan units, made by the team; not digests, so `index.json` leaves them out. `sizes.json` there lists their sizes |
 | `list/` | Lists from the old Solaris7 site; star systems made or settled by fans; the star map they are shown on; and the titles of every lead in one file, made by `check.mjs --write` for the search of the app's list of sites. `ready-made-*` lists every official unit of one kind, with the figures the app's filters go by; `official/` and these are written by the app's `docs/ready-made-units/build.mjs` |
 
