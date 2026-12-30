@@ -4534,7 +4534,7 @@
   {
    "id": "list/ready-made-vehicle",
    "title": "Ready-made units: vehicle",
-   "bytes": 141314
+   "bytes": 141537
   },
   {
    "id": "list/site-titles",
@@ -4849,7 +4849,7 @@
   {
    "id": "official/vehicle-1",
    "title": "Official units, vehicle, part 1 of 1",
-   "bytes": 47152
+   "bytes": 48960
   },
   {
    "id": "sheet/solaris7-10020",
