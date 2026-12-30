@@ -3479,7 +3479,7 @@
   {
    "id": "lead/battletech-forum",
    "title": "BattleTech official forum: fan boards",
-   "bytes": 47975
+   "bytes": 48030
   },
   {
    "id": "lead/battletech-info",
@@ -4294,7 +4294,7 @@
   {
    "id": "list/makers-battletech-forum",
    "title": "Designs by designer: battletech_forum",
-   "bytes": 405789
+   "bytes": 405937
   },
   {
    "id": "list/makers-battletechfanon-fandom",
@@ -4509,12 +4509,12 @@
   {
    "id": "list/ready-made-vehicle",
    "title": "Ready-made units: vehicle",
-   "bytes": 135492
+   "bytes": 135657
   },
   {
    "id": "list/site-titles",
    "title": "Titles of the works on every site",
-   "bytes": 229591
+   "bytes": 229645
   },
   {
    "id": "list/solaris7-commands",
@@ -6314,7 +6314,7 @@
   {
    "id": "site/live-vehicles",
    "title": "Vehicles of sites still online, from their printed sheets",
-   "bytes": 47889
+   "bytes": 48696
   },
   {
    "id": "site/marauder-ships",
