@@ -4499,7 +4499,7 @@
   {
    "id": "list/ready-made-aero",
    "title": "Ready-made units: aero",
-   "bytes": 115580
+   "bytes": 121616
   },
   {
    "id": "list/ready-made-battle-armor",
@@ -4529,7 +4529,7 @@
   {
    "id": "list/ready-made-vehicle",
    "title": "Ready-made units: vehicle",
-   "bytes": 139710
+   "bytes": 143594
   },
   {
    "id": "list/site-titles",
@@ -4604,7 +4604,7 @@
   {
    "id": "official/aero-10",
    "title": "Official units, aero, part 10 of 16",
-   "bytes": 107511
+   "bytes": 107539
   },
   {
    "id": "official/aero-11",
@@ -4614,22 +4614,22 @@
   {
    "id": "official/aero-12",
    "title": "Official units, aero, part 12 of 16",
-   "bytes": 67688
+   "bytes": 67723
   },
   {
    "id": "official/aero-13",
    "title": "Official units, aero, part 13 of 16",
-   "bytes": 81219
+   "bytes": 81261
   },
   {
    "id": "official/aero-14",
    "title": "Official units, aero, part 14 of 16",
-   "bytes": 114136
+   "bytes": 114114
   },
   {
    "id": "official/aero-15",
    "title": "Official units, aero, part 15 of 16",
-   "bytes": 93956
+   "bytes": 94004
   },
   {
    "id": "official/aero-16",
@@ -4639,37 +4639,37 @@
   {
    "id": "official/aero-2",
    "title": "Official units, aero, part 2 of 16",
-   "bytes": 117735
+   "bytes": 117661
   },
   {
    "id": "official/aero-3",
    "title": "Official units, aero, part 3 of 16",
-   "bytes": 113076
+   "bytes": 113050
   },
   {
    "id": "official/aero-4",
    "title": "Official units, aero, part 4 of 16",
-   "bytes": 112970
+   "bytes": 112954
   },
   {
    "id": "official/aero-5",
    "title": "Official units, aero, part 5 of 16",
-   "bytes": 112880
+   "bytes": 112882
   },
   {
    "id": "official/aero-6",
    "title": "Official units, aero, part 6 of 16",
-   "bytes": 89784
+   "bytes": 89788
   },
   {
    "id": "official/aero-7",
    "title": "Official units, aero, part 7 of 16",
-   "bytes": 135711
+   "bytes": 135702
   },
   {
    "id": "official/aero-8",
    "title": "Official units, aero, part 8 of 16",
-   "bytes": 117022
+   "bytes": 117040
   },
   {
    "id": "official/aero-9",
@@ -4849,22 +4849,22 @@
   {
    "id": "official/vehicle-1",
    "title": "Official units, vehicle, part 1 of 4",
-   "bytes": 64176
+   "bytes": 63488
   },
   {
    "id": "official/vehicle-2",
    "title": "Official units, vehicle, part 2 of 4",
-   "bytes": 59179
+   "bytes": 58078
   },
   {
    "id": "official/vehicle-3",
    "title": "Official units, vehicle, part 3 of 4",
-   "bytes": 57691
+   "bytes": 57028
   },
   {
    "id": "official/vehicle-4",
    "title": "Official units, vehicle, part 4 of 4",
-   "bytes": 41570
+   "bytes": 39963
   },
   {
    "id": "sheet/solaris7-10020",
