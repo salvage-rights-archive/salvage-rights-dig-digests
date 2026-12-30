@@ -3709,7 +3709,7 @@
   {
    "id": "lead/future-wars",
    "title": "Future Wars",
-   "bytes": 476
+   "bytes": 764
   },
   {
    "id": "lead/gaussbear",
@@ -4494,7 +4494,7 @@
   {
    "id": "list/ready-made-mech",
    "title": "Ready-made units: mech",
-   "bytes": 481806
+   "bytes": 482184
   },
   {
    "id": "list/ready-made-protomech",
@@ -4514,7 +4514,7 @@
   {
    "id": "list/site-titles",
    "title": "Titles of the works on every site",
-   "bytes": 229645
+   "bytes": 229918
   },
   {
    "id": "list/solaris7-commands",
@@ -4539,7 +4539,7 @@
   {
    "id": "list/versions-0",
    "title": "Other fan versions by chassis, part 1 of 8",
-   "bytes": 179502
+   "bytes": 179543
   },
   {
    "id": "list/versions-1",
@@ -6309,7 +6309,7 @@
   {
    "id": "site/live-mechs",
    "title": "Text-only 'Mechs of sites still online",
-   "bytes": 1066144
+   "bytes": 1080837
   },
   {
    "id": "site/live-vehicles",
