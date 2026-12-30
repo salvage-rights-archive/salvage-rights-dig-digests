@@ -4474,7 +4474,7 @@
   {
    "id": "list/ready-made-aero",
    "title": "Ready-made units: aero",
-   "bytes": 114154
+   "bytes": 114190
   },
   {
    "id": "list/ready-made-battle-armor",
@@ -4489,7 +4489,7 @@
   {
    "id": "list/ready-made-mech",
    "title": "Ready-made units: mech",
-   "bytes": 480900
+   "bytes": 481241
   },
   {
    "id": "list/ready-made-protomech",
