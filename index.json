@@ -4042,6 +4042,11 @@
    "bytes": 2851
   },
   {
+   "id": "lead/outreach-fanzine",
+   "title": "Outreach Anthology",
+   "bytes": 224
+  },
+  {
    "id": "lead/outworlds-wastes",
    "title": "BattleTech: Outworlds Wastes",
    "bytes": 562
@@ -4449,7 +4454,7 @@
   {
    "id": "list/site-titles",
    "title": "Titles of the works on every site",
-   "bytes": 227683
+   "bytes": 227832
   },
   {
    "id": "list/solaris7-commands",
@@ -4474,42 +4479,42 @@
   {
    "id": "list/versions-0",
    "title": "Other fan versions by chassis, part 1 of 8",
-   "bytes": 178267
+   "bytes": 178457
   },
   {
    "id": "list/versions-1",
    "title": "Other fan versions by chassis, part 2 of 8",
-   "bytes": 119320
+   "bytes": 119762
   },
   {
    "id": "list/versions-2",
    "title": "Other fan versions by chassis, part 3 of 8",
-   "bytes": 93645
+   "bytes": 96932
   },
   {
    "id": "list/versions-3",
    "title": "Other fan versions by chassis, part 4 of 8",
-   "bytes": 84634
+   "bytes": 85048
   },
   {
    "id": "list/versions-4",
    "title": "Other fan versions by chassis, part 5 of 8",
-   "bytes": 40703
+   "bytes": 41091
   },
   {
    "id": "list/versions-5",
    "title": "Other fan versions by chassis, part 6 of 8",
-   "bytes": 100994
+   "bytes": 101422
   },
   {
    "id": "list/versions-6",
    "title": "Other fan versions by chassis, part 7 of 8",
-   "bytes": 78189
+   "bytes": 78251
   },
   {
    "id": "list/versions-7",
    "title": "Other fan versions by chassis, part 8 of 8",
-   "bytes": 91969
+   "bytes": 92226
   },
   {
    "id": "sheet/solaris7-10020",
@@ -5974,7 +5979,7 @@
   {
    "id": "site/live-mechs",
    "title": "Text-only 'Mechs of sites still online",
-   "bytes": 1009713
+   "bytes": 1016302
   },
   {
    "id": "site/live-vehicles",
