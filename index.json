@@ -3634,7 +3634,7 @@
   {
    "id": "lead/comstar-home-blog",
    "title": "ComStar blog - Strategos Level 3 fan blog",
-   "bytes": 2209
+   "bytes": 3154
   },
   {
    "id": "lead/conclave-aventura",
@@ -3719,7 +3719,7 @@
   {
    "id": "lead/future-wars",
    "title": "Future Wars",
-   "bytes": 4372
+   "bytes": 4494
   },
   {
    "id": "lead/gaussbear",
@@ -4044,12 +4044,12 @@
   {
    "id": "lead/mex",
    "title": "meX's design library",
-   "bytes": 196
+   "bytes": 4442
   },
   {
    "id": "lead/mordel-forum",
    "title": "Mordel's Bar & Grill forum",
-   "bytes": 133
+   "bytes": 405
   },
   {
    "id": "lead/oldbattletech",
@@ -4109,7 +4109,7 @@
   {
    "id": "lead/puntonadir",
    "title": "Puntonadir Spanish BattleTech forum",
-   "bytes": 3162
+   "bytes": 3340
   },
   {
    "id": "lead/quantum-tech",
@@ -4134,7 +4134,7 @@
   {
    "id": "lead/rec-games-mecha",
    "title": "The Completely Unofficial Rec.Games.Mecha Archive",
-   "bytes": 2147
+   "bytes": 4405
   },
   {
    "id": "lead/reddit-battletech",
@@ -4539,7 +4539,7 @@
   {
    "id": "list/site-titles",
    "title": "Titles of the works on every site",
-   "bytes": 239169
+   "bytes": 246755
   },
   {
    "id": "list/solaris7-commands",
