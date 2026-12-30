@@ -4509,7 +4509,7 @@
   {
    "id": "list/ready-made-infantry",
    "title": "Ready-made units: infantry",
-   "bytes": 40194
+   "bytes": 40657
   },
   {
    "id": "list/ready-made-mech",
@@ -4524,7 +4524,7 @@
   {
    "id": "list/ready-made-support-vehicle",
    "title": "Ready-made units: support-vehicle",
-   "bytes": 31362
+   "bytes": 32260
   },
   {
    "id": "list/ready-made-vehicle",
@@ -4779,22 +4779,22 @@
   {
    "id": "official/infantry-1",
    "title": "Official units, infantry, part 1 of 7",
-   "bytes": 34562
+   "bytes": 34248
   },
   {
    "id": "official/infantry-2",
    "title": "Official units, infantry, part 2 of 7",
-   "bytes": 34449
+   "bytes": 34296
   },
   {
    "id": "official/infantry-3",
    "title": "Official units, infantry, part 3 of 7",
-   "bytes": 34489
+   "bytes": 34291
   },
   {
    "id": "official/infantry-4",
    "title": "Official units, infantry, part 4 of 7",
-   "bytes": 35551
+   "bytes": 34967
   },
   {
    "id": "official/infantry-5",
@@ -4804,12 +4804,12 @@
   {
    "id": "official/infantry-6",
    "title": "Official units, infantry, part 6 of 7",
-   "bytes": 34513
+   "bytes": 34406
   },
   {
    "id": "official/infantry-7",
    "title": "Official units, infantry, part 7 of 7",
-   "bytes": 11397
+   "bytes": 11120
   },
   {
    "id": "official/mech-1",
@@ -4824,27 +4824,27 @@
   {
    "id": "official/support-vehicle-1",
    "title": "Official units, support-vehicle, part 1 of 5",
-   "bytes": 68777
+   "bytes": 68660
   },
   {
    "id": "official/support-vehicle-2",
    "title": "Official units, support-vehicle, part 2 of 5",
-   "bytes": 70662
+   "bytes": 70842
   },
   {
    "id": "official/support-vehicle-3",
    "title": "Official units, support-vehicle, part 3 of 5",
-   "bytes": 67729
+   "bytes": 67839
   },
   {
    "id": "official/support-vehicle-4",
    "title": "Official units, support-vehicle, part 4 of 5",
-   "bytes": 69696
+   "bytes": 69728
   },
   {
    "id": "official/support-vehicle-5",
    "title": "Official units, support-vehicle, part 5 of 5",
-   "bytes": 19906
+   "bytes": 19948
   },
   {
    "id": "official/vehicle-1",
