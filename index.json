@@ -3479,7 +3479,7 @@
   {
    "id": "lead/battletech-forum",
    "title": "BattleTech official forum: fan boards",
-   "bytes": 47208
+   "bytes": 47895
   },
   {
    "id": "lead/battletech-info",
@@ -3994,7 +3994,7 @@
   {
    "id": "lead/mechstrategen",
    "title": "MechStrategen",
-   "bytes": 1167
+   "bytes": 1426
   },
   {
    "id": "lead/mechwarrior-ru",
@@ -4284,12 +4284,12 @@
   {
    "id": "list/fan-planets",
    "title": "Star systems made or settled by fans",
-   "bytes": 251346
+   "bytes": 266208
   },
   {
    "id": "list/makers-battletech-forum",
    "title": "Designs by designer: battletech_forum",
-   "bytes": 400443
+   "bytes": 405405
   },
   {
    "id": "list/makers-battletechfanon-fandom",
@@ -4509,7 +4509,7 @@
   {
    "id": "list/site-titles",
    "title": "Titles of the works on every site",
-   "bytes": 228199
+   "bytes": 229122
   },
   {
    "id": "list/solaris7-commands",
@@ -4529,7 +4529,7 @@
   {
    "id": "list/star-map",
    "title": "Star map of the Inner Sphere, by the Inner Sphere Cartography Society",
-   "bytes": 244275
+   "bytes": 244307
   },
   {
    "id": "list/versions-0",
