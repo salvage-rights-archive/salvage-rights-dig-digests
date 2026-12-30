@@ -3479,7 +3479,7 @@
   {
    "id": "lead/battletech-forum",
    "title": "BattleTech official forum: fan boards",
-   "bytes": 48030
+   "bytes": 49968
   },
   {
    "id": "lead/battletech-info",
@@ -4309,12 +4309,12 @@
   {
    "id": "list/fan-planets",
    "title": "Star systems made or settled by fans",
-   "bytes": 266208
+   "bytes": 267212
   },
   {
    "id": "list/makers-battletech-forum",
    "title": "Designs by designer: battletech_forum",
-   "bytes": 405937
+   "bytes": 413101
   },
   {
    "id": "list/makers-battletechfanon-fandom",
@@ -4499,7 +4499,7 @@
   {
    "id": "list/ready-made-aero",
    "title": "Ready-made units: aero",
-   "bytes": 114265
+   "bytes": 114310
   },
   {
    "id": "list/ready-made-battle-armor",
@@ -4524,17 +4524,17 @@
   {
    "id": "list/ready-made-support-vehicle",
    "title": "Ready-made units: support-vehicle",
-   "bytes": 31012
+   "bytes": 31362
   },
   {
    "id": "list/ready-made-vehicle",
    "title": "Ready-made units: vehicle",
-   "bytes": 138500
+   "bytes": 138973
   },
   {
    "id": "list/site-titles",
    "title": "Titles of the works on every site",
-   "bytes": 233564
+   "bytes": 235446
   },
   {
    "id": "list/solaris7-commands",
@@ -6334,7 +6334,7 @@
   {
    "id": "site/live-vehicles",
    "title": "Vehicles of sites still online, from their printed sheets",
-   "bytes": 67327
+   "bytes": 71467
   },
   {
    "id": "site/marauder-ships",
