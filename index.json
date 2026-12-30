@@ -4519,7 +4519,7 @@
   {
    "id": "list/ready-made-mech",
    "title": "Ready-made units: mech",
-   "bytes": 506791
+   "bytes": 506716
   },
   {
    "id": "list/ready-made-protomech",
@@ -4534,7 +4534,7 @@
   {
    "id": "list/ready-made-vehicle",
    "title": "Ready-made units: vehicle",
-   "bytes": 143909
+   "bytes": 139761
   },
   {
    "id": "list/site-titles",
@@ -4819,7 +4819,7 @@
   {
    "id": "official/mech-1",
    "title": "Official units, mech, part 1 of 1",
-   "bytes": 84379
+   "bytes": 22746
   },
   {
    "id": "official/protomech-1",
@@ -4853,23 +4853,8 @@
   },
   {
    "id": "official/vehicle-1",
-   "title": "Official units, vehicle, part 1 of 4",
-   "bytes": 63488
-  },
-  {
-   "id": "official/vehicle-2",
-   "title": "Official units, vehicle, part 2 of 4",
-   "bytes": 58078
-  },
-  {
-   "id": "official/vehicle-3",
-   "title": "Official units, vehicle, part 3 of 4",
-   "bytes": 57028
-  },
-  {
-   "id": "official/vehicle-4",
-   "title": "Official units, vehicle, part 4 of 4",
-   "bytes": 39963
+   "title": "Official units, vehicle, part 1 of 1",
+   "bytes": 52085
   },
   {
    "id": "sheet/solaris7-10020",
