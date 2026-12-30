@@ -3,7 +3,7 @@ import { existsSync, readFileSync, readdirSync, statSync, writeFileSync } from "
 import { join } from "node:path";
 
 const ROOT = import.meta.dirname;
-const FOLDERS = ["armory", "bay", "lead", "list", "sheet", "site"];
+const FOLDERS = ["armory", "bay", "lead", "list", "official", "sheet", "site"];
 const problems = [];
 const digests = [];
 // Every title of the leads in one file, by the lead's file name, so that the app's list of sites can be searched by what is on them.

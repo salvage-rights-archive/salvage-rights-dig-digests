@@ -16,6 +16,11 @@ publishing them here gives nobody else permission to reuse them.
   of the [Inner Sphere Cartography Society](https://iscs.teamspam.net/), which state no license. The holders after 3062 and
   the systems the society did not have are adapted from [MegaMek Data](https://github.com/MegaMek/mm-data), by The MegaMek
   Team, and stay under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+- **Official units** (`official/`, `list/ready-made-*.json`): the unit files, years, source books and Master Unit List numbers are adapted from
+  [MegaMek Data](https://github.com/MegaMek/mm-data) (commit 611d880e), by The MegaMek Team, and stay under
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Changes: we took out the write-ups, histories, makers' lists and
+  MegaMek's own bookkeeping, and kept only what builds the unit. The names and numbers of the units on mordel.net are from its list; none of its sheets
+  or cards is here. The tech bases, rules levels and editions are our own work, and so are the figures of the fan units. A unit's file goes once mordel.net has it.
 - **Fan planets** (`list/fan-planets.json`): each system names its maker and links to a saved copy of its page. The stars
   and bodies of official systems are facts looked up in [MegaMek Data](https://github.com/MegaMek/mm-data), by The MegaMek
   Team, under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); the places of the stars are the
