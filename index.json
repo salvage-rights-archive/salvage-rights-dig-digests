@@ -3427,6 +3427,11 @@
    "bytes": 194
   },
   {
+   "id": "lead/argent-fire",
+   "title": "Argent Fire",
+   "bytes": 97
+  },
+  {
    "id": "lead/arjadesrangers",
    "title": "Arjade's Rangers",
    "bytes": 213
@@ -3455,6 +3460,11 @@
    "id": "lead/battleint",
    "title": "BattleInt fan wiki - MFUK and ComNet pages",
    "bytes": 3693
+  },
+  {
+   "id": "lead/battletec",
+   "title": "BattleTec",
+   "bytes": 147
   },
   {
    "id": "lead/battletech-atwiki-jp",
@@ -4257,6 +4267,11 @@
    "bytes": 469
   },
   {
+   "id": "lead/xolara",
+   "title": "Xolara",
+   "bytes": 87
+  },
+  {
    "id": "lead/zhukov-au",
    "title": "The Zhukov AU",
    "bytes": 263
@@ -4459,7 +4474,7 @@
   {
    "id": "list/site-titles",
    "title": "Titles of the works on every site",
-   "bytes": 228055
+   "bytes": 228199
   },
   {
    "id": "list/solaris7-commands",
@@ -4489,7 +4504,7 @@
   {
    "id": "list/versions-1",
    "title": "Other fan versions by chassis, part 2 of 8",
-   "bytes": 119762
+   "bytes": 119996
   },
   {
    "id": "list/versions-2",
@@ -5984,7 +5999,7 @@
   {
    "id": "site/live-mechs",
    "title": "Text-only 'Mechs of sites still online",
-   "bytes": 1030243
+   "bytes": 1041633
   },
   {
    "id": "site/live-vehicles",
