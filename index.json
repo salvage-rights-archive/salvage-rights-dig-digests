@@ -4534,7 +4534,7 @@
   {
    "id": "list/ready-made-vehicle",
    "title": "Ready-made units: vehicle",
-   "bytes": 143694
+   "bytes": 143909
   },
   {
    "id": "list/site-titles",
@@ -6339,7 +6339,7 @@
   {
    "id": "site/live-vehicles",
    "title": "Vehicles of sites still online, from their printed sheets",
-   "bytes": 77284
+   "bytes": 78874
   },
   {
    "id": "site/marauder-ships",
