@@ -4519,7 +4519,7 @@
   {
    "id": "list/ready-made-mech",
    "title": "Ready-made units: mech",
-   "bytes": 506474
+   "bytes": 506758
   },
   {
    "id": "list/ready-made-protomech",
@@ -4534,7 +4534,7 @@
   {
    "id": "list/ready-made-vehicle",
    "title": "Ready-made units: vehicle",
-   "bytes": 143594
+   "bytes": 143694
   },
   {
    "id": "list/site-titles",
