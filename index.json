@@ -3977,6 +3977,11 @@
    "bytes": 323
   },
   {
+   "id": "lead/mechquarterly",
+   "title": "MechQuarterly",
+   "bytes": 840
+  },
+  {
    "id": "lead/mechstrategen",
    "title": "MechStrategen",
    "bytes": 1167
@@ -4444,7 +4449,7 @@
   {
    "id": "list/site-titles",
    "title": "Titles of the works on every site",
-   "bytes": 183925
+   "bytes": 184660
   },
   {
    "id": "list/solaris7-commands",
@@ -4469,17 +4474,17 @@
   {
    "id": "list/versions-0",
    "title": "Other fan versions by chassis, part 1 of 8",
-   "bytes": 178386
+   "bytes": 178267
   },
   {
    "id": "list/versions-1",
    "title": "Other fan versions by chassis, part 2 of 8",
-   "bytes": 116074
+   "bytes": 119320
   },
   {
    "id": "list/versions-2",
    "title": "Other fan versions by chassis, part 3 of 8",
-   "bytes": 91629
+   "bytes": 93645
   },
   {
    "id": "list/versions-3",
@@ -4494,12 +4499,12 @@
   {
    "id": "list/versions-5",
    "title": "Other fan versions by chassis, part 6 of 8",
-   "bytes": 96204
+   "bytes": 100994
   },
   {
    "id": "list/versions-6",
    "title": "Other fan versions by chassis, part 7 of 8",
-   "bytes": 72847
+   "bytes": 78189
   },
   {
    "id": "list/versions-7",
@@ -5969,7 +5974,7 @@
   {
    "id": "site/live-mechs",
    "title": "Text-only 'Mechs of sites still online",
-   "bytes": 975584
+   "bytes": 1009713
   },
   {
    "id": "site/live-vehicles",
