@@ -3642,6 +3642,11 @@
    "bytes": 367
   },
   {
+   "id": "lead/crater",
+   "title": "BattleTech.org.uk",
+   "bytes": 220
+  },
+  {
    "id": "lead/damageinc",
    "title": "Damage Inc.",
    "bytes": 563
@@ -3690,6 +3695,11 @@
    "id": "lead/fanonwiki",
    "title": "BattleTech Fanon Wiki",
    "bytes": 14027
+  },
+  {
+   "id": "lead/fianna-wolf",
+   "title": "Fianna Wolf BattleWorks",
+   "bytes": 917
   },
   {
    "id": "lead/flames-of-vengence",
@@ -3962,6 +3972,11 @@
    "bytes": 175
   },
   {
+   "id": "lead/mad-kow",
+   "title": "Mad Kow's BattleTech 'Mechs",
+   "bytes": 194
+  },
+  {
    "id": "lead/magistracy",
    "title": "Magistracy Monthly",
    "bytes": 7676
@@ -4090,6 +4105,11 @@
    "id": "lead/puntonadir",
    "title": "Puntonadir Spanish BattleTech forum",
    "bytes": 3162
+  },
+  {
+   "id": "lead/quantum-tech",
+   "title": "Quantum-Tech Industries",
+   "bytes": 156
   },
   {
    "id": "lead/rabidwolverine7",
@@ -4494,7 +4514,7 @@
   {
    "id": "list/ready-made-mech",
    "title": "Ready-made units: mech",
-   "bytes": 483198
+   "bytes": 503229
   },
   {
    "id": "list/ready-made-protomech",
@@ -4514,7 +4534,7 @@
   {
    "id": "list/site-titles",
    "title": "Titles of the works on every site",
-   "bytes": 230578
+   "bytes": 231714
   },
   {
    "id": "list/solaris7-commands",
@@ -4539,42 +4559,42 @@
   {
    "id": "list/versions-0",
    "title": "Other fan versions by chassis, part 1 of 8",
-   "bytes": 179830
+   "bytes": 179790
   },
   {
    "id": "list/versions-1",
    "title": "Other fan versions by chassis, part 2 of 8",
-   "bytes": 119996
+   "bytes": 121953
   },
   {
    "id": "list/versions-2",
    "title": "Other fan versions by chassis, part 3 of 8",
-   "bytes": 96932
+   "bytes": 114089
   },
   {
    "id": "list/versions-3",
    "title": "Other fan versions by chassis, part 4 of 8",
-   "bytes": 85048
+   "bytes": 86395
   },
   {
    "id": "list/versions-4",
    "title": "Other fan versions by chassis, part 5 of 8",
-   "bytes": 41210
+   "bytes": 46169
   },
   {
    "id": "list/versions-5",
    "title": "Other fan versions by chassis, part 6 of 8",
-   "bytes": 101530
+   "bytes": 104859
   },
   {
    "id": "list/versions-6",
    "title": "Other fan versions by chassis, part 7 of 8",
-   "bytes": 78251
+   "bytes": 85114
   },
   {
    "id": "list/versions-7",
    "title": "Other fan versions by chassis, part 8 of 8",
-   "bytes": 92226
+   "bytes": 92105
   },
   {
    "id": "official/aero-1",
@@ -6309,7 +6329,7 @@
   {
    "id": "site/live-mechs",
    "title": "Text-only 'Mechs of sites still online",
-   "bytes": 1119442
+   "bytes": 1069991
   },
   {
    "id": "site/live-vehicles",
