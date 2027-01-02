@@ -4034,7 +4034,7 @@
   {
    "id": "lead/mektek",
    "title": "MekTek",
-   "bytes": 362
+   "bytes": 393
   },
   {
    "id": "lead/mercs-star-jp",
@@ -4519,7 +4519,7 @@
   {
    "id": "list/ready-made-mech",
    "title": "Ready-made units: mech",
-   "bytes": 507147
+   "bytes": 507244
   },
   {
    "id": "list/ready-made-protomech",
@@ -4539,7 +4539,7 @@
   {
    "id": "list/site-titles",
    "title": "Titles of the works on every site",
-   "bytes": 246993
+   "bytes": 247021
   },
   {
    "id": "list/solaris7-commands",
@@ -6314,7 +6314,7 @@
   {
    "id": "site/live-mechs",
    "title": "Text-only 'Mechs of sites still online",
-   "bytes": 1199732
+   "bytes": 1202886
   },
   {
    "id": "site/live-vehicles",
